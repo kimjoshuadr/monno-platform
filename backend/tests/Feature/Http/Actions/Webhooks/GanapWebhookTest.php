@@ -12,6 +12,8 @@ use Illuminate\Support\Facades\Crypt;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Event;
 use Illuminate\Testing\TestResponse;
+use Mockery;
+use Psr\Log\LoggerInterface;
 use Tests\TestCase;
 
 class GanapWebhookTest extends TestCase
@@ -259,6 +261,41 @@ class GanapWebhookTest extends TestCase
         $this->assertSame('COMPLETED', $this->orderRow($order)->status);
         $this->assertSame(1, DB::table('ganap_payments')->where('reference_number', self::REFERENCE)->count());
         $this->assertSame(1, $this->completions, 'A redelivered webhook must not complete the order twice.');
+    }
+
+    public function test_a_second_reference_paid_for_an_already_completed_order_is_logged_as_a_double_payment(): void
+    {
+        $logger = Mockery::spy(LoggerInterface::class);
+        $this->app->instance(LoggerInterface::class, $logger);
+
+        $order = $this->makePendingOrderAndPayment();
+
+        $this->postWebhook($this->paidPayload())->assertStatus(200);
+
+        DB::table('ganap_payments')->insert([
+            'order_id' => $order['id'],
+            'organizer_id' => $this->organizerId,
+            'reference_number' => 'GANAP-REF-SECOND',
+            'amount' => 250.00,
+            'status' => 'PENDING',
+            'redirect_kind' => 'url',
+            'redirect_value' => 'https://ganap.net/pay/GANAP-REF-SECOND',
+            'created_at' => now(),
+            'updated_at' => now(),
+        ]);
+
+        $this->postWebhook($this->paidPayload(['referenceNumber' => 'GANAP-REF-SECOND']))->assertStatus(200);
+
+        $this->assertSame('COMPLETED', $this->orderRow($order)->status);
+        $this->assertSame(1, $this->completions, 'A second payment must not complete the order twice.');
+        $this->assertSame('PENDING', $this->paymentRow('GANAP-REF-SECOND')->status);
+
+        $logger->shouldHaveReceived('warning')->withArgs(function (string $message, array $context = []): bool {
+            return $message === 'Ganap was paid twice for an already completed order'
+                && $context['settled_reference_number'] === self::REFERENCE
+                && $context['reference_number'] === 'GANAP-REF-SECOND'
+                && $context['amount'] === 250.0;
+        })->once();
     }
 
     public function test_an_amount_mismatch_does_not_complete_the_order(): void

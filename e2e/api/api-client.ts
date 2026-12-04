@@ -22,6 +22,7 @@ import type {
   EventRecord,
   EventSettings,
   EventStatus,
+  GanapAccount,
   ImageRecord,
   InviteUserPayload,
   Me,
@@ -37,6 +38,7 @@ import type {
   RegisterPayload,
   TaxOrFee,
   UpdateOccurrencePayload,
+  UpsertGanapAccountPayload,
   Webhook,
 } from './types';
 
@@ -374,6 +376,18 @@ export class ApiClient {
   updateOccurrence(eventId: number, occurrenceId: number, payload: UpdateOccurrencePayload): Promise<void> {
     return check(
       this.request.put(`events/${eventId}/occurrences/${occurrenceId}`, { headers: jsonHeaders, data: payload }),
+    );
+  }
+
+  getGanapAccount(organizerId: number): Promise<GanapAccount> {
+    return unwrap<GanapAccount>(
+      this.request.get(`organizers/${organizerId}/ganap/account`, { headers: jsonHeaders }),
+    );
+  }
+
+  updateGanapAccount(organizerId: number, payload: UpsertGanapAccountPayload): Promise<GanapAccount> {
+    return unwrap<GanapAccount>(
+      this.request.put(`organizers/${organizerId}/ganap/account`, { headers: jsonHeaders, data: payload }),
     );
   }
 
