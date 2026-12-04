@@ -41,29 +41,8 @@ class GanapWebhookTest extends TestCase
         $user = User::factory()->create();
         $account = Account::factory()->create();
 
-        $this->organizerId = DB::table('organizers')->insertGetId([
-            'account_id' => $account->id,
-            'name' => 'Manila Events Co',
-            'email' => 'manila-'.uniqid().'@example.com',
-            'currency' => 'PHP',
-            'timezone' => 'Asia/Manila',
-            'created_at' => now(),
-            'updated_at' => now(),
-        ]);
-
-        $this->eventId = DB::table('events')->insertGetId([
-            'title' => 'Ganap webhook test event',
-            'short_id' => 'EVTGANAP',
-            'organizer_id' => $this->organizerId,
-            'account_id' => $account->id,
-            'user_id' => $user->id,
-            'currency' => 'PHP',
-            'status' => 'LIVE',
-            'start_date' => now()->addDay(),
-            'end_date' => now()->addDay()->addHours(3),
-            'created_at' => now(),
-            'updated_at' => now(),
-        ]);
+        $this->organizerId = $this->makeOrganizer($account->id);
+        $this->eventId = $this->makeEvent($this->organizerId, $account->id, $user->id);
 
         DB::table('event_settings')->insert([
             'event_id' => $this->eventId,
@@ -82,13 +61,50 @@ class GanapWebhookTest extends TestCase
         ]);
     }
 
+    private function makeOrganizer(int $accountId, string $name = 'Manila Events Co'): int
+    {
+        return DB::table('organizers')->insertGetId([
+            'account_id' => $accountId,
+            'name' => $name,
+            'email' => 'manila-'.uniqid().'@example.com',
+            'currency' => 'PHP',
+            'timezone' => 'Asia/Manila',
+            'created_at' => now(),
+            'updated_at' => now(),
+        ]);
+    }
+
+    private function makeEvent(int $organizerId, int $accountId, int $userId): int
+    {
+        return DB::table('events')->insertGetId([
+            'title' => 'Ganap webhook test event',
+            'short_id' => 'EVT'.strtoupper(substr(uniqid(), -8)),
+            'organizer_id' => $organizerId,
+            'account_id' => $accountId,
+            'user_id' => $userId,
+            'currency' => 'PHP',
+            'status' => 'LIVE',
+            'start_date' => now()->addDay(),
+            'end_date' => now()->addDay()->addHours(3),
+            'created_at' => now(),
+            'updated_at' => now(),
+        ]);
+    }
+
     /**
      * @return array{id: int, short_id: string}
      */
-    private function makePendingOrderAndPayment(float $amount = 250.00): array
-    {
+    private function makePendingOrderAndPayment(
+        float $amount = 250.00,
+        ?int $organizerId = null,
+        ?int $eventId = null,
+        string $reference = self::REFERENCE,
+    ): array {
+        $organizerId ??= $this->organizerId;
+        $eventId ??= $this->eventId;
+
         $orderId = DB::table('orders')->insertGetId([
-            'event_id' => $this->eventId,
+            'event_id' => $eventId,
             'short_id' => 'ORD'.strtoupper(substr(uniqid(), -8)),
             'public_id' => (string) random_int(100000, 999999),
             'currency' => 'PHP',
@@ -111,12 +127,12 @@ class GanapWebhookTest extends TestCase
 
         DB::table('ganap_payments')->insert([
             'order_id' => $orderId,
-            'organizer_id' => $this->organizerId,
-            'reference_number' => self::REFERENCE,
+            'organizer_id' => $organizerId,
+            'reference_number' => $reference,
             'amount' => $amount,
             'status' => 'PENDING',
             'redirect_kind' => 'url',
-            'redirect_value' => 'https://ganap.net/pay/'.self::REFERENCE,
+            'redirect_value' => 'https://ganap.net/pay/'.$reference,
             'created_at' => now(),
             'updated_at' => now(),
         ]);
@@ -165,9 +181,9 @@ class GanapWebhookTest extends TestCase
         return DB::table('orders')->where('id', $order['id'])->first();
     }
 
-    private function paymentRow(): object
+    private function paymentRow(string $reference = self::REFERENCE): object
     {
-        return DB::table('ganap_payments')->where('reference_number', self::REFERENCE)->first();
+        return DB::table('ganap_payments')->where('reference_number', $reference)->first();
     }
 
     public function test_a_delivery_with_a_bad_signature_is_rejected(): void
@@ -185,6 +201,33 @@ class GanapWebhookTest extends TestCase
         $this->makePendingOrderAndPayment();
 
         $this->postWebhook($this->paidPayload(), organizerId: $this->organizerId + 9999)->assertStatus(401);
+    }
+
+    public function test_a_delivery_signed_by_one_organizer_cannot_settle_another_organizers_payment(): void
+    {
+        $victimOrganizerId = $this->makeOrganizer(Account::factory()->create()->id, 'Cebu Events Co');
+        $victimEventId = $this->makeEvent($victimOrganizerId, Account::factory()->create()->id, User::factory()->create()->id);
+        $victimOrder = $this->makePendingOrderAndPayment(
+            organizerId: $victimOrganizerId,
+            eventId: $victimEventId,
+            reference: 'GANAP-REF-VICTIM',
+        );
+
+        $body = $this->paidPayload([
+            'referenceNumber' => 'GANAP-REF-VICTIM',
+            'externalReference' => $victimOrder['short_id'],
+        ]);
+
+        $this->postWebhook($body, organizerId: $this->organizerId)->assertStatus(200);
+
+        $order = $this->orderRow($victimOrder);
+        $this->assertSame('RESERVED', $order->status);
+        $this->assertSame('AWAITING_PAYMENT', $order->payment_status);
+
+        $payment = $this->paymentRow('GANAP-REF-VICTIM');
+        $this->assertSame('PENDING', $payment->status);
+        $this->assertNull($payment->paid_at);
+        $this->assertSame(0, $this->completions);
     }
 
     public function test_a_signed_paid_delivery_completes_the_order(): void

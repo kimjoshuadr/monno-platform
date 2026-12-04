@@ -38,7 +38,7 @@ class GanapIncomingWebhookAction extends BaseAction
         }
 
         try {
-            $this->webhookHandler->handle($rawBody);
+            $this->webhookHandler->handle($organizerId, $rawBody);
         } catch (Throwable $exception) {
             logger()->error(__('Failed to handle incoming Ganap webhook'), [
                 'exception' => $exception->getMessage(),

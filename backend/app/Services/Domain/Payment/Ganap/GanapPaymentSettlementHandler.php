@@ -53,11 +53,12 @@ class GanapPaymentSettlementHandler
     /**
      * @throws CannotAcceptPaymentException
      */
-    public function handle(string $referenceNumber, array $payload): void
+    public function handle(int $organizerId, string $referenceNumber, array $payload): void
     {
-        $result = $this->databaseManager->transaction(function () use ($referenceNumber, $payload) {
+        $result = $this->databaseManager->transaction(function () use ($organizerId, $referenceNumber, $payload) {
             $payment = $this->ganapPaymentsRepository->findFirstWhereForUpdate([
                 GanapPaymentDomainObjectAbstract::REFERENCE_NUMBER => $referenceNumber,
+                GanapPaymentDomainObjectAbstract::ORGANIZER_ID => $organizerId,
             ]);
 
             if ($payment === null || $payment->getStatus() === GanapPaymentStatus::PAID->value) {
