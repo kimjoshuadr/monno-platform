@@ -153,7 +153,7 @@ msgstr "{chipTime}, elkelt"
 msgid "{chipTime}, Sold Out, waitlist available"
 msgstr "{chipTime}, Elfogyott, várólista elérhető"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:209
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:211
 msgid "{completedCount} of {totalCount} steps complete"
 msgstr "{totalCount} lépésből {completedCount} kész"
 
@@ -207,7 +207,7 @@ msgstr "{minutes} perc és {seconds} másodperc"
 msgid "{organizerName}'s first event"
 msgstr "{organizerName} első eseménye"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:93
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:95
 msgid "{productCount} ticket types configured"
 msgstr "{productCount} jegytípus beállítva"
 
@@ -240,7 +240,12 @@ msgstr "{totalCount} jegytípus"
 msgid "{value}px"
 msgstr ""
 
-#: src/components/layouts/EventRoom/EventRoomChrome.tsx:171
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:144
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:151
+msgid "•••• saved"
+msgstr ""
+
+#: src/components/layouts/EventRoom/EventRoomChrome.tsx:172
 msgid "© 2026 monno. All rights reserved."
 msgstr ""
 
@@ -344,7 +349,7 @@ msgstr "1 jegy"
 msgid "1 ticket type"
 msgstr "1 jegytípus"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:92
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:94
 msgid "1 ticket type configured"
 msgstr "1 jegytípus beállítva"
 
@@ -418,7 +423,7 @@ msgstr "Dátum beviteli mező. Tökéletes születési dátum stb. kérésére."
 msgid "A default {type} is automaticaly applied to all new products. You can override this on a per product basis."
 msgstr "Az összes új termékre automatikusan alkalmazásra kerül egy alapértelmezett {type} típus. Ezt termékenként felülírhatja."
 
-#: src/components/common/WidgetEditor/index.tsx:312
+#: src/components/common/WidgetEditor/index.tsx:331
 msgid "A drop-in component. Render <MonnoEmbed /> where it should appear."
 msgstr ""
 
@@ -430,7 +435,7 @@ msgstr "A legördülő menü csak egy kiválasztást tesz lehetővé"
 msgid "A fee, like a booking fee or a service fee"
 msgstr "Díj, például foglalási díj vagy szolgáltatási díj"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:198
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:200
 msgid "A few quick steps and you're ready to start selling."
 msgstr "Néhány gyors lépés, és már árusíthat is."
 
@@ -442,7 +447,7 @@ msgstr "Fix összeg termékenként. Pl. 0,50 dollár termékenként"
 msgid "A grid of images, each with alt text."
 msgstr ""
 
-#: src/components/layouts/EventRoom/EventRoomChrome.tsx:152
+#: src/components/layouts/EventRoom/EventRoomChrome.tsx:153
 msgid "A home for events worth showing up for. Find what's on, save the rooms you like, and show up knowing exactly where to go."
 msgstr ""
 
@@ -529,7 +534,7 @@ msgstr "Elhagyott"
 
 #: src/components/common/BlockBuilder/registry.ts:43
 #: src/components/layouts/EventHomepage/index.tsx:498
-#: src/components/layouts/OrganizerRoom/index.tsx:160
+#: src/components/layouts/OrganizerRoom/index.tsx:161
 msgid "About"
 msgstr "Rólunk"
 
@@ -546,7 +551,7 @@ msgstr "Díj átvállalása"
 msgid "Absorb Fee"
 msgstr "Díj átvállalása"
 
-#: src/components/common/WidgetEditor/index.tsx:218
+#: src/components/common/WidgetEditor/index.tsx:237
 msgid "Accent"
 msgstr ""
 
@@ -563,9 +568,13 @@ msgstr "Összes elfogadása"
 #~ msgid "Accept bank transfers, checks, or other offline payment methods"
 #~ msgstr "Banki átutalások, csekkek vagy egyéb offline fizetési módok elfogadása"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:89
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:93
 msgid "Accept credit card payments with Stripe"
 msgstr "Hitelkártyás fizetések elfogadása a Stripe-pal"
+
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:112
+msgid "Accept GCash, Maya and QR Ph payments through your own Ganap project. Payments settle to your Ganap account."
+msgstr ""
 
 #: src/components/routes/auth/AcceptInvitation/index.tsx:87
 msgid "Accept invitation"
@@ -575,7 +584,7 @@ msgstr "Meghívó elfogadása"
 msgid "Accept Invitation"
 msgstr "Meghívó elfogadása"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:99
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:108
 msgid "Accept payment outside the platform (bank transfer, invoice, e-wallet) and mark orders as paid manually."
 msgstr ""
 
@@ -741,7 +750,7 @@ msgstr "Tevékenység"
 msgid "Add {0} first"
 msgstr "Először add hozzá: {0}"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:145
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:147
 msgid "Add a cover image"
 msgstr ""
 
@@ -753,7 +762,7 @@ msgstr ""
 msgid "Add a date"
 msgstr "Időpont hozzáadása"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:136
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:138
 msgid "Add a description and venue so attendees know what to expect"
 msgstr "Adjon meg leírást és helyszínt, hogy a résztvevők tudják, mire számíthatnak"
 
@@ -809,7 +818,7 @@ msgstr "Adjon meg legalább egy időpontot"
 msgid "Add connection details for the online event."
 msgstr "Adja meg az online esemény csatlakozási adatait."
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:149
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:151
 msgid "Add cover image"
 msgstr ""
 
@@ -821,7 +830,7 @@ msgstr "Egyedi kérdések hozzáadása további információk gyűjtéséhez a p
 msgid "Add Date"
 msgstr "Időpont hozzáadása"
 
-#: src/components/modals/PublishEventModal/index.tsx:128
+#: src/components/modals/PublishEventModal/index.tsx:133
 msgid "Add dates"
 msgstr "Időpontok hozzáadása"
 
@@ -829,7 +838,7 @@ msgstr "Időpontok hozzáadása"
 msgid "Add Dates"
 msgstr "Időpontok hozzáadása"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:102
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:104
 msgid "Add dates and times for your recurring event"
 msgstr "Adja meg ismétlődő eseményének időpontjait"
 
@@ -837,11 +846,11 @@ msgstr "Adja meg ismétlődő eseményének időpontjait"
 msgid "Add description"
 msgstr "Leírás hozzáadása"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:139
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:141
 msgid "Add details"
 msgstr "Részletek hozzáadása"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:135
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:137
 msgid "Add event details"
 msgstr "Eseményadatok hozzáadása"
 
@@ -849,7 +858,7 @@ msgstr "Eseményadatok hozzáadása"
 #~ msgid "Add image"
 #~ msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:168
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:182
 msgid "Add instructions for offline payments (e.g., bank transfer details, e-wallet details, payment deadlines)"
 msgstr ""
 
@@ -857,7 +866,7 @@ msgstr ""
 #~ msgid "Add instructions for offline payments (e.g., bank transfer details, where to send checks, payment deadlines)"
 #~ msgstr "Adjon hozzá utasításokat az offline fizetésekhez (pl. banki átutalás részletei, hová küldje a csekkeket, fizetési határidők)"
 
-#: src/components/common/WidgetEditor/index.tsx:291
+#: src/components/common/WidgetEditor/index.tsx:310
 msgid "Add it to your site"
 msgstr ""
 
@@ -913,9 +922,9 @@ msgstr "Résztvevő hozzáadása mégis (kapacitás felülbírálása)"
 msgid "Add this event to your calendar"
 msgstr "Adja hozzá ezt az eseményt a naptárához"
 
-#: src/components/modals/PublishEventModal/index.tsx:116
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:89
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:95
+#: src/components/modals/PublishEventModal/index.tsx:121
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:91
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:97
 msgid "Add tickets"
 msgstr "Jegyek hozzáadása"
 
@@ -978,7 +987,7 @@ msgstr "További információk"
 #: src/components/common/OrderDetails/index.tsx:116
 #: src/components/forms/QuestionForm/index.tsx:130
 #: src/components/modals/ManageOrderModal/index.tsx:163
-#: src/components/routes/organizer/Settings/index.tsx:46
+#: src/components/routes/organizer/Settings/index.tsx:47
 #: src/components/routes/organizer/Settings/Sections/AddressSettings/index.tsx:103
 msgid "Address"
 msgstr "Cím"
@@ -1124,11 +1133,11 @@ msgstr "Az esemény összes résztvevője"
 msgid "All attendees of this occurrence"
 msgstr "Ennek az időpontnak az összes résztvevője"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:403
+#: src/components/layouts/OrganizerRoom/index.tsx:404
 msgid "All categories"
 msgstr ""
 
-#: src/components/layouts/OrganizerRoom/index.tsx:418
+#: src/components/layouts/OrganizerRoom/index.tsx:419
 msgid "All cities"
 msgstr ""
 
@@ -1207,7 +1216,7 @@ msgstr "Összes közelgő esemény"
 msgid "All users"
 msgstr "Minden felhasználó"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:181
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:195
 msgid "Allow attendees associated with unpaid orders to check in"
 msgstr "Engedélyezze a be nem fizetett megrendelésekhez társított résztvevők bejelentkezését"
 
@@ -1249,7 +1258,7 @@ msgstr "Már van fiókja? <0>{0}</0>"
 msgid "Already in"
 msgstr "Már hozzáadva"
 
-#: src/components/modals/RefundOrderModal/index.tsx:106
+#: src/components/modals/RefundOrderModal/index.tsx:114
 msgid "Already Refunded"
 msgstr "Már visszatérítve"
 
@@ -1257,7 +1266,7 @@ msgstr "Már visszatérítve"
 msgid "Already use Stripe on another organizer? Reuse that connection."
 msgstr "Használ már Stripe-ot egy másik szervezőnél? Használja újra azt a kapcsolatot."
 
-#: src/components/modals/RefundOrderModal/index.tsx:164
+#: src/components/modals/RefundOrderModal/index.tsx:172
 msgid "Also cancel this order"
 msgstr "A megrendelés lemondása is"
 
@@ -1385,7 +1394,7 @@ msgstr "A fizetéskor megadott válaszok (pl. ételválasztás)"
 msgid "Any dates you've manually customized will be kept."
 msgstr "A kézzel módosított időpontok megmaradnak."
 
-#: src/components/layouts/OrganizerRoom/index.tsx:433
+#: src/components/layouts/OrganizerRoom/index.tsx:434
 msgid "Any price"
 msgstr ""
 
@@ -1397,7 +1406,7 @@ msgstr "A terméktulajdonosoktól érkező bármilyen kérdés erre az e-mail c�
 msgid "Any single date can differ: change its capacity in Edit Date, or a ticket's per-date quantity on that date's Products tab."
 msgstr "Bármelyik dátum eltérhet: módosítsa a kapacitását a Dátum szerkesztése alatt, vagy egy jegy dátumonkénti mennyiségét az adott dátum Termékek fülén."
 
-#: src/components/common/WidgetEditor/index.tsx:203
+#: src/components/common/WidgetEditor/index.tsx:222
 msgid "Appearance"
 msgstr "Megjelenés"
 
@@ -1595,7 +1604,7 @@ msgstr "Biztosan törli ezt a sablont? Ez a művelet nem vonható vissza, és az
 msgid "Are you sure you want to delete this webhook?"
 msgstr "Biztosan törölni szeretné ezt a webhookot?"
 
-#: src/components/layouts/Checkout/index.tsx:442
+#: src/components/layouts/Checkout/index.tsx:449
 msgid "Are you sure you want to leave?"
 msgstr "Biztos, hogy el akarsz menni?"
 
@@ -1911,7 +1920,7 @@ msgstr "A fizetés befejezése után lesz elérhető"
 msgid "Available times on {dayName}"
 msgstr "Elérhető időpontok – {dayName}"
 
-#: src/components/modals/RefundOrderModal/index.tsx:113
+#: src/components/modals/RefundOrderModal/index.tsx:121
 msgid "Available to Refund"
 msgstr "Visszatérítésre elérhető"
 
@@ -1939,7 +1948,7 @@ msgstr "Fizetésre vár"
 
 #: src/components/layouts/CheckIn/AttendeeDetailSheet.tsx:117
 #: src/components/layouts/CheckIn/tabs/SearchTab.tsx:225
-#: src/components/layouts/Checkout/index.tsx:323
+#: src/components/layouts/Checkout/index.tsx:330
 #: src/components/routes/organizer/OrganizerDashboard/index.tsx:434
 msgid "Awaiting payment"
 msgstr "Fizetésre vár"
@@ -1980,8 +1989,8 @@ msgstr "Vissza a fiókokhoz"
 msgid "Back to Event"
 msgstr "Vissza az eseményhez"
 
-#: src/components/layouts/Checkout/index.tsx:309
-#: src/components/layouts/Checkout/index.tsx:310
+#: src/components/layouts/Checkout/index.tsx:316
+#: src/components/layouts/Checkout/index.tsx:317
 msgid "Back to event page"
 msgstr "Vissza az esemény oldalára"
 
@@ -2054,7 +2063,7 @@ msgstr "Alapár"
 msgid "Based on the global sale period above, not per date"
 msgstr "A fenti általános értékesítési időszak alapján, nem időpontonként"
 
-#: src/components/routes/organizer/Settings/index.tsx:34
+#: src/components/routes/organizer/Settings/index.tsx:35
 #: src/components/routes/organizer/Settings/Sections/BasicSettings/index.tsx:65
 msgid "Basic Information"
 msgstr "Alapvető információk"
@@ -2073,7 +2082,7 @@ msgstr "Mivel ehhez a fiókhoz teljesített rendelések tartoznak, a tranzakció
 msgid "Billing Address"
 msgstr "Számlázási cím"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:191
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:205
 msgid "Billing Settings"
 msgstr "Számlázási beállítások"
 
@@ -2151,7 +2160,7 @@ msgstr "Cégnév"
 msgid "Button"
 msgstr ""
 
-#: src/components/common/WidgetEditor/index.tsx:246
+#: src/components/common/WidgetEditor/index.tsx:265
 #: src/components/routes/admin/Announcements/index.tsx:455
 #: src/components/routes/event/Settings/Sections/RegistrationSettings/index.tsx:126
 msgid "Button label"
@@ -2161,7 +2170,7 @@ msgstr "Gombfelirat"
 msgid "Button Label"
 msgstr "Gomb felirat"
 
-#: src/components/common/WidgetEditor/index.tsx:248
+#: src/components/common/WidgetEditor/index.tsx:267
 msgid "Button style"
 msgstr ""
 
@@ -2185,8 +2194,12 @@ msgstr "A vásárlók a fizetéskor hozzáadhatják ezeket a megrendelésükhöz
 #~ msgid "Buyers can now pay with crypto on your events."
 #~ msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:94
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:98
 msgid "Buyers pay in stablecoins on a hosted checkout. Funds settle to your wallet automatically, on-chain, once the payment confirms."
+msgstr ""
+
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:103
+msgid "Buyers scan a QR Ph code with GCash, Maya or their bank app. Payments settle to your own Ganap account."
 msgstr ""
 
 #: src/components/common/PlatformFeesSettings/index.tsx:235
@@ -2198,7 +2211,7 @@ msgid "By adding tracking pixels, you acknowledge that you and this platform are
 msgstr "A követőpixelek hozzáadásával elismeri, hogy Ön és ez a platform közös adatkezelők a gyűjtött adatok tekintetében. Ön felelős azért, hogy jogszerű alappal rendelkezzen ehhez az adatkezeléshez az alkalmazandó adatvédelmi jogszabályok (GDPR, CCPA stb.) szerint."
 
 #: src/components/routes/product-widget/CollectInformation/index.tsx:762
-#: src/components/routes/product-widget/Payment/index.tsx:192
+#: src/components/routes/product-widget/Payment/index.tsx:232
 msgid "By continuing, you agree to the <0>{0} Terms of Service</0>"
 msgstr "A folytatással elfogadja a(z) <0>{0} Szolgáltatási feltételeket</0>"
 
@@ -2219,12 +2232,12 @@ msgid "Calculation Type"
 msgstr "Számítás típusa"
 
 #: src/components/common/WidgetEditor/index.tsx:55
-#: src/components/layouts/OrganizerRoom/index.tsx:367
+#: src/components/layouts/OrganizerRoom/index.tsx:368
 #: src/components/routes/event/OccurrencesTab/index.tsx:501
 msgid "Calendar"
 msgstr "Naptár"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:514
+#: src/components/layouts/OrganizerRoom/index.tsx:515
 msgid "Calendar tools"
 msgstr ""
 
@@ -2265,7 +2278,7 @@ msgstr "A beléptetés nem lehetséges"
 #: src/components/forms/ProductForm/ProductDrawer.tsx:134
 #: src/components/modals/ManageAttendeeModal/index.tsx:184
 #: src/components/modals/ManageOrderModal/index.tsx:209
-#: src/components/modals/PublishEventModal/index.tsx:231
+#: src/components/modals/PublishEventModal/index.tsx:236
 #: src/components/routes/admin/DeletionRequests/index.tsx:178
 #: src/components/routes/event/messages.tsx:80
 #: src/components/routes/event/OccurrencesTab/index.tsx:532
@@ -2287,7 +2300,7 @@ msgstr "Mégsem"
 msgid "Cancel {count} date(s)"
 msgstr "{count} időpont lemondása"
 
-#: src/components/modals/RefundOrderModal/index.tsx:165
+#: src/components/modals/RefundOrderModal/index.tsx:173
 msgid "Cancel all products and release them back to the pool"
 msgstr "Minden termék törlése és visszahelyezése a készletbe"
 
@@ -2412,7 +2425,7 @@ msgstr "kapacitásfrissítések"
 msgid "Capacity Used"
 msgstr "Felhasznált kapacitás"
 
-#: src/components/common/WidgetEditor/index.tsx:267
+#: src/components/common/WidgetEditor/index.tsx:286
 msgid "Cards"
 msgstr ""
 
@@ -2428,7 +2441,7 @@ msgstr "A kategóriák segítenek a termékek rendszerezésében. Ez a cím megj
 msgid "Categories reordered successfully."
 msgstr "Kategóriák sikeresen átrendezve."
 
-#: src/components/layouts/OrganizerRoom/index.tsx:394
+#: src/components/layouts/OrganizerRoom/index.tsx:395
 #: src/components/routes/event/products.tsx:99
 #: src/components/routes/event/Settings/Sections/EventDetailsForm/index.tsx:107
 msgid "Category"
@@ -2505,7 +2518,7 @@ msgstr "Beléptetés visszavonása"
 msgid "Check out this event: {0}"
 msgstr "Nézze meg ezt az eseményt: {0}"
 
-#: src/components/layouts/Checkout/index.tsx:357
+#: src/components/layouts/Checkout/index.tsx:364
 msgid "Check out this event!"
 msgstr "Nézze meg ezt az eseményt!"
 
@@ -2650,9 +2663,17 @@ msgstr "Bejelentkezve"
 msgid "Checkout"
 msgstr "Fizetés"
 
-#: src/components/layouts/Checkout/index.tsx:329
+#: src/components/layouts/Checkout/index.tsx:336
 msgid "Checkout · step {stepNumber} of {stepCount}"
 msgstr "Fizetés · {stepNumber}. lépés a(z) {stepCount}-ből"
+
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:135
+msgid "Checkout project UUID"
+msgstr ""
+
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:142
+msgid "Checkout secret"
+msgstr ""
 
 #: src/components/routes/event/Settings/Sections/HomepageAndCheckoutSettings/index.tsx:84
 msgid "Checkout Settings"
@@ -2686,11 +2707,11 @@ msgstr "Válasszon olyan betűtípust, amely illik a márkájához. A betűtípu
 msgid "Choose an account"
 msgstr "Válasszon fiókot"
 
-#: src/components/common/WidgetEditor/index.tsx:192
+#: src/components/common/WidgetEditor/index.tsx:211
 msgid "Choose an event"
 msgstr ""
 
-#: src/components/common/WidgetEditor/index.tsx:293
+#: src/components/common/WidgetEditor/index.tsx:312
 msgid "Choose an event to get the code."
 msgstr ""
 
@@ -2738,22 +2759,22 @@ msgstr "Válassza ki, ki fizeti a platformdíjat. Ez nem érinti a fiókbeállí
 msgid "Circle"
 msgstr "Körerkély"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:266
+#: src/components/layouts/OrganizerRoom/index.tsx:267
 msgid "cities"
 msgstr ""
 
 #: src/components/layouts/EventRoom/EventRoomChrome.tsx:51
-#: src/components/layouts/OrganizerRoom/index.tsx:542
+#: src/components/layouts/OrganizerRoom/index.tsx:543
 msgid "Cities"
 msgstr ""
 
-#: src/components/layouts/OrganizerRoom/index.tsx:266
+#: src/components/layouts/OrganizerRoom/index.tsx:267
 msgid "city"
 msgstr ""
 
 #: src/components/common/CheckoutQuestion/index.tsx:162
 #: src/components/common/LocationPicker/index.tsx:249
-#: src/components/layouts/OrganizerRoom/index.tsx:409
+#: src/components/layouts/OrganizerRoom/index.tsx:410
 #: src/components/modals/LocationEditModal/index.tsx:148
 #: src/components/routes/product-widget/CollectInformation/index.tsx:575
 #: src/components/routes/product-widget/CollectInformation/index.tsx:576
@@ -2769,7 +2790,7 @@ msgstr "Óra pólóval kiegészítve"
 msgid "Clear"
 msgstr "Törlés"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:450
+#: src/components/layouts/OrganizerRoom/index.tsx:451
 msgid "Clear all"
 msgstr ""
 
@@ -2777,7 +2798,7 @@ msgstr ""
 msgid "Clear day filter"
 msgstr ""
 
-#: src/components/layouts/OrganizerRoom/index.tsx:490
+#: src/components/layouts/OrganizerRoom/index.tsx:491
 msgid "Clear filters"
 msgstr ""
 
@@ -2793,7 +2814,7 @@ msgstr "Keresés törlése"
 msgid "Clear Search Text"
 msgstr "Keresési szöveg törlése"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:486
+#: src/components/layouts/OrganizerRoom/index.tsx:487
 msgid "Clear the day filter to see the rest of the calendar."
 msgstr ""
 
@@ -2831,13 +2852,13 @@ msgstr "bezárás"
 #: src/components/layouts/EventRoom/index.tsx:605
 #: src/components/modals/JoinWaitlistModal/index.tsx:116
 #: src/components/modals/JoinWaitlistModal/index.tsx:143
-#: src/components/modals/RefundOrderModal/index.tsx:199
+#: src/components/modals/RefundOrderModal/index.tsx:207
 #: src/components/routes/event/OccurrencesTab/RecurrenceScheduleDrawer/index.tsx:873
 #: src/components/routes/product-widget/SelectProducts/index.tsx:967
 msgid "Close"
 msgstr "Bezárás"
 
-#: src/components/layouts/EventRoom/EventRoomChrome.tsx:100
+#: src/components/layouts/EventRoom/EventRoomChrome.tsx:101
 msgid "Close menu"
 msgstr ""
 
@@ -2957,7 +2978,7 @@ msgid "Complete Order"
 msgstr "Megrendelés befejezése"
 
 #: src/components/routes/product-widget/CollectInformation/index.tsx:371
-#: src/components/routes/product-widget/Payment/index.tsx:188
+#: src/components/routes/product-widget/Payment/index.tsx:228
 msgid "Complete Payment"
 msgstr "Fizetés befejezése"
 
@@ -3170,6 +3191,10 @@ msgstr "Csatlakozás a Stripe-hoz"
 #~ msgid "Connect your bank to receive ticket sales straight to your account"
 #~ msgstr "Kapcsolja össze a bankját, hogy a jegybevétel közvetlenül a számlájára érkezzen"
 
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:121
+msgid "Connected"
+msgstr ""
+
 #: src/components/routes/organizer/Settings/Sections/PayoutsSettings/index.tsx:298
 msgid "Connected the wrong Stripe account? Disconnect and start over."
 msgstr "Rossz Stripe-fiókot kapcsolt össze? Válassza le, és kezdje elölről."
@@ -3190,7 +3215,7 @@ msgstr "Online eseményekhez kötelező megadni a csatlakozási adatokat"
 
 #: src/components/common/WaitlistTable/index.tsx:152
 #: src/components/layouts/EventHomepage/index.tsx:703
-#: src/components/layouts/OrganizerRoom/index.tsx:277
+#: src/components/layouts/OrganizerRoom/index.tsx:278
 msgid "Contact"
 msgstr "Kapcsolat"
 
@@ -3218,7 +3243,7 @@ msgstr "A tartalom megadása kötelező"
 msgid "Continue"
 msgstr "Folytatás"
 
-#: src/components/common/WidgetEditor/index.tsx:275
+#: src/components/common/WidgetEditor/index.tsx:294
 msgid "Continue button text"
 msgstr ""
 
@@ -3271,7 +3296,7 @@ msgstr "Cookie-beállítások"
 
 #: src/components/common/AttendeeTicket/index.tsx:188
 #: src/components/common/CopyButton/index.tsx:13
-#: src/components/common/WidgetEditor/index.tsx:443
+#: src/components/common/WidgetEditor/index.tsx:464
 #: src/components/modals/CheckInListSuccessModal/index.tsx:42
 #: src/components/modals/EventLiveCelebrationModal/index.tsx:75
 #: src/components/modals/ManageOrderModal/index.tsx:180
@@ -3298,7 +3323,7 @@ msgid "Copied!"
 msgstr "Másolva!"
 
 #: src/components/common/CopyButton/index.tsx:13
-#: src/components/common/WidgetEditor/index.tsx:443
+#: src/components/common/WidgetEditor/index.tsx:464
 #: src/components/modals/CheckInListSuccessModal/index.tsx:42
 #: src/components/modals/EventLiveCelebrationModal/index.tsx:75
 #: src/components/modals/ManageOrderModal/index.tsx:180
@@ -3364,7 +3389,7 @@ msgstr "Vágólapra másolás"
 msgid "Copy URL"
 msgstr "URL másolása"
 
-#: src/components/common/WidgetEditor/index.tsx:232
+#: src/components/common/WidgetEditor/index.tsx:251
 msgid "Corners"
 msgstr ""
 
@@ -3405,7 +3430,7 @@ msgstr "Az időpontot nem sikerült menteni"
 msgid "Could not sign you in automatically. Opening the console — use \"Forgot password\" if you don't have your login."
 msgstr ""
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:76
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:78
 msgid "Couldn't send verification email. Please try again."
 msgstr "Az ellenőrző e-mailt nem sikerült elküldeni. Próbálja újra."
 
@@ -3433,7 +3458,7 @@ msgstr ""
 msgid "Cover Image"
 msgstr "Borítókép"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:147
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:149
 msgid "Cover image added"
 msgstr "Borítókép hozzáadva"
 
@@ -3497,6 +3522,10 @@ msgstr "Promóciós kód létrehozása"
 #: src/components/modals/CreateCheckInListModal/index.tsx:71
 msgid "Create a Ticket"
 msgstr "Jegy létrehozása"
+
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:157
+msgid "Create a Webhook project in Ganap and paste this URL"
+msgstr ""
 
 #: src/components/modals/CreateOrganizerModal/index.tsx:24
 msgid "Create additional organizers to manage separate brands, departments, or event series under one account. Each organizer has its own events, settings, and public page."
@@ -3577,8 +3606,8 @@ msgstr "Időpont létrehozása"
 msgid "Create discounts, access codes for hidden tickets, and special offers."
 msgstr "Kedvezmények, hozzáférési kódok rejtett jegyekhez és különleges ajánlatok létrehozása."
 
-#: src/components/layouts/EventRoom/EventRoomChrome.tsx:93
-#: src/components/layouts/EventRoom/EventRoomChrome.tsx:130
+#: src/components/layouts/EventRoom/EventRoomChrome.tsx:94
+#: src/components/layouts/EventRoom/EventRoomChrome.tsx:131
 #: src/components/routes/organizer/OrganizerDashboard/index.tsx:404
 msgid "Create event"
 msgstr "Esemény létrehozása"
@@ -3699,11 +3728,11 @@ msgstr "Szervezői profil létrehozása, kérjük, várjon."
 msgid "Crowd under red light"
 msgstr ""
 
-#: src/components/routes/product-widget/Payment/index.tsx:157
+#: src/components/routes/product-widget/Payment/index.tsx:185
 msgid "Crypto"
 msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:93
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:97
 msgid "Crypto (USDT / USDC)"
 msgstr ""
 
@@ -3715,11 +3744,11 @@ msgstr ""
 msgid "Crypto payments"
 msgstr ""
 
-#: src/components/routes/organizer/Settings/index.tsx:82
+#: src/components/routes/organizer/Settings/index.tsx:83
 msgid "Crypto Payments"
 msgstr ""
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:127
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:129
 msgid "Crypto payments active"
 msgstr ""
 
@@ -3814,7 +3843,7 @@ msgstr "Ügyfél"
 msgid "Customer link copied to clipboard"
 msgstr "Ügyféllink vágólapra másolva"
 
-#: src/components/modals/RefundOrderModal/index.tsx:158
+#: src/components/modals/RefundOrderModal/index.tsx:166
 msgid "Customer will receive an email confirming the refund"
 msgstr "A vásárló e-mailt kap a visszatérítés megerősítéséről"
 
@@ -3923,16 +3952,16 @@ msgstr "Veszélyzóna"
 #: src/components/routes/account/ManageAccount/sections/DangerZone/index.tsx:80
 #: src/components/routes/event/OccurrencesTab/OccurrenceEditModal/index.tsx:572
 #: src/components/routes/event/Settings/index.tsx:119
-#: src/components/routes/organizer/Settings/index.tsx:88
+#: src/components/routes/organizer/Settings/index.tsx:95
 msgid "Danger Zone"
 msgstr "Veszélyzóna"
 
 #: src/components/common/ThemeColorControls/index.tsx:93
-#: src/components/common/WidgetEditor/index.tsx:211
+#: src/components/common/WidgetEditor/index.tsx:230
 msgid "Dark"
 msgstr "Sötét"
 
-#: src/components/common/WidgetEditor/index.tsx:354
+#: src/components/common/WidgetEditor/index.tsx:373
 msgid "Dark site"
 msgstr ""
 
@@ -4007,7 +4036,7 @@ msgstr "Az időpont újra megnyílt az értékesítés előtt"
 msgid "Date updated successfully"
 msgstr "Az időpont frissítve"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:539
+#: src/components/layouts/OrganizerRoom/index.tsx:540
 #: src/components/routes/event/OccurrencesTab/RecurrenceScheduleDrawer/index.tsx:809
 #: src/components/routes/event/OccurrencesTab/RecurrenceScheduleDrawer/index.tsx:1094
 msgid "dates"
@@ -4017,7 +4046,7 @@ msgstr "alkalom"
 msgid "Dates are managed per occurrence"
 msgstr "Az időpontokat külön-külön kezeljük"
 
-#: src/components/common/WidgetEditor/index.tsx:269
+#: src/components/common/WidgetEditor/index.tsx:288
 msgid "Dates to show"
 msgstr ""
 
@@ -4236,7 +4265,7 @@ msgstr ""
 msgid "Description"
 msgstr "Leírás"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:137
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:139
 msgid "Description and venue added"
 msgstr "Leírás és helyszín hozzáadva"
 
@@ -4252,7 +4281,7 @@ msgstr "Összes kijelölés megszüntetése"
 msgid "Design Elements"
 msgstr "Tervezési elemek"
 
-#: src/components/common/WidgetEditor/index.tsx:345
+#: src/components/common/WidgetEditor/index.tsx:364
 msgid "Desktop"
 msgstr ""
 
@@ -4346,7 +4375,7 @@ msgstr "Bezárás"
 msgid "Dismiss announcement"
 msgstr "Közlemény elvetése"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:185
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:187
 msgid "Dismiss setup checklist"
 msgstr "Beállítási lista elrejtése"
 
@@ -4374,7 +4403,7 @@ msgstr "Megjelenített név"
 msgid "Displayed behind your page. We recommend 1280x720 or larger."
 msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:214
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:228
 msgid "Document Label"
 msgstr "Dokumentum címke"
 
@@ -4414,7 +4443,7 @@ msgstr "CSV letöltése"
 msgid "Download invoice"
 msgstr "Számla letöltése"
 
-#: src/components/layouts/Checkout/index.tsx:377
+#: src/components/layouts/Checkout/index.tsx:384
 msgid "Download Invoice"
 msgstr "Számla letöltése"
 
@@ -4426,7 +4455,7 @@ msgstr "QR kód letöltése"
 msgid "Download sales, attendee, and financial reports for all completed orders."
 msgstr "Értékesítési, résztvevői és pénzügyi jelentések letöltése minden befejezett rendeléshez."
 
-#: src/components/layouts/Checkout/index.tsx:187
+#: src/components/layouts/Checkout/index.tsx:230
 #: src/hooks/useOrderActions.tsx:76
 msgid "Downloading Invoice"
 msgstr "Számla letöltése"
@@ -4823,7 +4852,7 @@ msgid "Email Preview"
 msgstr "E-mail előnézet"
 
 #: src/components/common/EmailTemplateSettings/EmailTemplateSettingsBase.tsx:349
-#: src/components/routes/organizer/Settings/index.tsx:70
+#: src/components/routes/organizer/Settings/index.tsx:71
 msgid "Email Templates"
 msgstr "E-mail sablonok"
 
@@ -4831,7 +4860,7 @@ msgstr "E-mail sablonok"
 msgid "Email Verification Required"
 msgstr "E-mail ellenőrzés szükséges"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:159
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:161
 msgid "Email verified"
 msgstr "E-mail megerősítve"
 
@@ -4848,7 +4877,7 @@ msgstr ""
 #~ msgid "Embed Code"
 #~ msgstr "Beágyazási kód"
 
-#: src/components/common/WidgetEditor/index.tsx:392
+#: src/components/common/WidgetEditor/index.tsx:411
 msgid "Embed preview"
 msgstr ""
 
@@ -4856,7 +4885,7 @@ msgstr ""
 #~ msgid "Embed Script"
 #~ msgstr "Beágyazási szkript"
 
-#: src/components/common/WidgetEditor/index.tsx:171
+#: src/components/common/WidgetEditor/index.tsx:190
 msgid "Embed type"
 msgstr ""
 
@@ -4876,7 +4905,7 @@ msgstr "Beágyazható widget"
 msgid "Embedded content"
 msgstr ""
 
-#: src/components/common/WidgetEditor/index.tsx:163
+#: src/components/common/WidgetEditor/index.tsx:182
 #: src/components/layouts/Event/index.tsx:144
 #: src/components/layouts/OrganizerLayout/index.tsx:134
 msgid "Embeds"
@@ -4898,7 +4927,7 @@ msgstr "Résztvevői önkiszolgálás engedélyezése"
 msgid "Enable attendee self-service by default"
 msgstr "Résztvevői önkiszolgálás alapértelmezett engedélyezése"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:205
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:219
 msgid "Enable Invoicing"
 msgstr "Számlázás engedélyezése"
 
@@ -5039,6 +5068,10 @@ msgstr "Vezetéknév megadása"
 msgid "Enter new password"
 msgstr "Írja be az új jelszót"
 
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:53
+msgid "Enter the checkout project UUID from Ganap"
+msgstr ""
+
 #: src/components/forms/AffiliateForm/index.tsx:39
 msgid "Enter unique affiliate code"
 msgstr "Adjon meg egyedi partnerkódot"
@@ -5082,7 +5115,7 @@ msgid "Entry"
 msgstr ""
 
 #: src/components/common/OrganizerWebhookTable/index.tsx:149
-#: src/components/layouts/Checkout/index.tsx:195
+#: src/components/layouts/Checkout/index.tsx:238
 #: src/hooks/useOrderActions.tsx:84
 msgid "Error"
 msgstr "Hiba"
@@ -5116,7 +5149,7 @@ msgstr "Alapvető"
 msgid "EUR"
 msgstr "EUR"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:440
+#: src/components/layouts/OrganizerRoom/index.tsx:441
 #: src/components/layouts/OrganizerRoom/RoomDayPanel.tsx:42
 #: src/components/layouts/OrganizerRoom/RoomMonthPicker.tsx:129
 #: src/components/layouts/OrganizerRoom/RoomMonthView.tsx:164
@@ -5125,7 +5158,7 @@ msgid "event"
 msgstr ""
 
 #: src/components/common/AdminOrdersTable/index.tsx:72
-#: src/components/common/WidgetEditor/index.tsx:191
+#: src/components/common/WidgetEditor/index.tsx:210
 #: src/components/routes/admin/Dashboard/index.tsx:282
 #: src/components/routes/admin/Dashboard/index.tsx:331
 #: src/components/routes/admin/Messages/index.tsx:163
@@ -5168,7 +5201,7 @@ msgstr "Esemény spamként megerősítve"
 msgid "Event Cover Image"
 msgstr "Esemény borítóképe"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:195
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:197
 msgid "Event created"
 msgstr "Esemény létrehozva"
 
@@ -5191,7 +5224,7 @@ msgid "Event date display"
 msgstr "Esemény dátumának megjelenítése"
 
 #: src/components/routes/account/ManageAccount/sections/EventDefaultsSettings/index.tsx:5
-#: src/components/routes/organizer/Settings/index.tsx:40
+#: src/components/routes/organizer/Settings/index.tsx:41
 #: src/components/routes/organizer/Settings/Sections/EventDefaults/index.tsx:73
 msgid "Event Defaults"
 msgstr "Esemény alapértelmezett beállításai"
@@ -5263,7 +5296,7 @@ msgstr "Esemény beállítások"
 #: src/components/common/EventCard/index.tsx:69
 #: src/components/common/StatusToggle/index.tsx:62
 #: src/components/layouts/Event/index.tsx:199
-#: src/components/modals/PublishEventModal/index.tsx:148
+#: src/components/modals/PublishEventModal/index.tsx:153
 msgid "Event status update failed. Please try again later"
 msgstr "Esemény állapotának frissítése sikertelen. Kérjük, próbálja újra később."
 
@@ -5281,7 +5314,7 @@ msgstr "Esemény címe"
 msgid "Event Too New"
 msgstr "Az esemény túl új"
 
-#: src/components/routes/event/EventDashboard/index.tsx:277
+#: src/components/routes/event/EventDashboard/index.tsx:281
 msgid "Event totals"
 msgstr "Esemény összesítése"
 
@@ -5299,7 +5332,7 @@ msgstr "Esemény frissítve"
 msgid "Event website"
 msgstr ""
 
-#: src/components/layouts/OrganizerRoom/index.tsx:440
+#: src/components/layouts/OrganizerRoom/index.tsx:441
 #: src/components/layouts/OrganizerRoom/RoomDayPanel.tsx:42
 #: src/components/layouts/OrganizerRoom/RoomMonthPicker.tsx:129
 #: src/components/layouts/OrganizerRoom/RoomMonthView.tsx:164
@@ -5429,7 +5462,7 @@ msgstr "Lejárati dátum"
 msgid "Export"
 msgstr "Exportálás"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:557
+#: src/components/layouts/OrganizerRoom/index.tsx:558
 msgid "Export .ics"
 msgstr ""
 
@@ -5492,7 +5525,7 @@ msgstr "Sikertelen időpontja"
 msgid "Failed Jobs"
 msgstr "Sikertelen feladatok"
 
-#: src/components/layouts/Checkout/index.tsx:210
+#: src/components/layouts/Checkout/index.tsx:124
 msgid "Failed to abandon order. Please try again."
 msgstr "A rendelés feladása sikertelen. Kérjük, próbálja újra."
 
@@ -5607,7 +5640,7 @@ msgstr "A kérdés törlése sikertelen"
 msgid "Failed to delete template"
 msgstr "A sablon törlése sikertelen"
 
-#: src/components/layouts/Checkout/index.tsx:196
+#: src/components/layouts/Checkout/index.tsx:239
 #: src/hooks/useOrderActions.tsx:85
 msgid "Failed to download invoice. Please try again."
 msgstr "Nem sikerült letölteni a számlát. Kérjük, próbálja újra."
@@ -5957,7 +5990,7 @@ msgstr "Első 90 nap"
 msgid "First attendee"
 msgstr "Első résztvevő"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:230
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:244
 msgid "First Invoice Number"
 msgstr "Első számla száma"
 
@@ -5997,7 +6030,7 @@ msgstr "A keresztnévnek 1 és 50 karakter között kell lennie."
 msgid "First Used"
 msgstr "Először használva"
 
-#: src/components/common/WidgetEditor/index.tsx:284
+#: src/components/common/WidgetEditor/index.tsx:303
 msgid "Fit height to content"
 msgstr ""
 
@@ -6005,7 +6038,7 @@ msgstr ""
 msgid "Fitness"
 msgstr "Fitness"
 
-#: src/components/modals/PublishEventModal/index.tsx:221
+#: src/components/modals/PublishEventModal/index.tsx:226
 msgid "Fix issues to publish"
 msgstr "A közzétételhez javítsd a problémákat"
 
@@ -6108,7 +6141,7 @@ msgstr "Negyedik"
 #: src/components/layouts/EventRoom/index.tsx:540
 #: src/components/layouts/EventRoom/index.tsx:617
 #: src/components/layouts/EventRoom/index.tsx:741
-#: src/components/layouts/OrganizerRoom/index.tsx:434
+#: src/components/layouts/OrganizerRoom/index.tsx:435
 #: src/components/routes/product-widget/SelectProducts/Prices/Tiered/index.tsx:157
 #: src/components/routes/product-widget/SelectProducts/Prices/Tiered/index.tsx:228
 msgid "Free"
@@ -6165,7 +6198,7 @@ msgstr "Teljes adattulajdon"
 msgid "Full event"
 msgstr "Teljes esemény"
 
-#: src/components/modals/RefundOrderModal/index.tsx:130
+#: src/components/modals/RefundOrderModal/index.tsx:138
 msgid "Full refund"
 msgstr "Teljes visszatérítés"
 
@@ -6184,6 +6217,58 @@ msgstr "A jövőbeli időpontok nulla kapacitással másolódnak"
 #: src/components/common/BlockBuilder/registry.ts:125
 #: src/components/layouts/HomepageBlocks/index.tsx:89
 msgid "Gallery"
+msgstr ""
+
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:111
+msgid "Ganap"
+msgstr ""
+
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:102
+msgid "Ganap (GCash, Maya, QR Ph)"
+msgstr ""
+
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:99
+msgid "Ganap account removed."
+msgstr ""
+
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:58
+msgid "Ganap checkout could not be started. Please try again or pick another payment method."
+msgstr ""
+
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:172
+msgid "Ganap documentation"
+msgstr ""
+
+#: src/components/modals/RefundOrderModal/index.tsx:101
+msgid "Ganap has no refund API — refund the buyer in your Ganap dashboard or directly; this records the refund here."
+msgstr ""
+
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:151
+msgid "Ganap only handles Philippine pesos, and this event is priced in {eventCurrency}. Buyers will not be offered Ganap until the event currency is PHP."
+msgstr ""
+
+#: src/components/routes/organizer/Settings/index.tsx:89
+msgid "Ganap Payments"
+msgstr ""
+
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:129
+msgid "Ganap payments active"
+msgstr ""
+
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:103
+msgid "Ganap payments are not available for this event."
+msgstr ""
+
+#: src/components/modals/RefundOrderModal/index.tsx:67
+msgid "Ganap refund recorded successfully."
+msgstr ""
+
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:86
+msgid "Ganap settings saved."
+msgstr ""
+
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:125
+msgid "Ganap stays hidden at checkout until the project UUID and both secrets are saved."
 msgstr ""
 
 #: src/components/routes/organizer/Settings/Sections/PayRamSettings/index.tsx:231
@@ -6236,7 +6321,7 @@ msgid "Get started"
 msgstr "Kezdés"
 
 #: src/components/common/WidgetEditor/index.tsx:93
-#: src/components/common/WidgetEditor/index.tsx:424
+#: src/components/common/WidgetEditor/index.tsx:445
 #: src/components/layouts/EventRoom/index.tsx:213
 #: src/components/routes/embed/EventCard.tsx:68
 msgid "Get tickets"
@@ -6253,7 +6338,7 @@ msgstr "Jegyek vásárlása"
 #~ msgid "Get Tickets Button Text"
 #~ msgstr "Jegyek vásárlása gomb szövege"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:206
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:208
 msgid "Get your event ready"
 msgstr "Készítse elő eseményét"
 
@@ -6412,7 +6497,7 @@ msgstr ""
 msgid "Hero band"
 msgstr ""
 
-#: src/components/routes/event/EventDashboard/index.tsx:218
+#: src/components/routes/event/EventDashboard/index.tsx:221
 msgid "Hi {0} 👋"
 msgstr "Szia {0} 👋"
 
@@ -6636,7 +6721,7 @@ msgstr ""
 msgid "How VAT is applied to the platform fees we charge you."
 msgstr "Hogyan számítjuk fel az áfát az általunk kiszámlázott platformdíjakra."
 
-#: src/components/common/WidgetEditor/index.tsx:297
+#: src/components/common/WidgetEditor/index.tsx:316
 msgid "HTML"
 msgstr ""
 
@@ -6696,7 +6781,7 @@ msgstr "Ha üres, a cím egy Google Maps link generálásához lesz felhasználv
 msgid "If checked, this category will be hidden from the public."
 msgstr "Ha be van jelölve, ez a kategória rejtve marad a nyilvánosság elől."
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:182
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:196
 msgid "If enabled, check-in staff can either mark attendees as checked in or mark the order as paid and check in the attendees. If disabled, attendees associated with unpaid orders cannot be checked in."
 msgstr "Ha engedélyezve van, a bejelentkezési személyzet bejelentkezettként jelölheti meg a résztvevőket, vagy fizetettként jelölheti meg a megrendelést, és bejelentkezhet a résztvevők. Ha le van tiltva, a fizetetlen megrendelésekhez társított résztvevők nem jelentkezhetnek be."
 
@@ -6740,7 +6825,7 @@ msgstr "Kép URL-címe"
 msgid "Images"
 msgstr "Képek"
 
-#: src/components/routes/organizer/Settings/index.tsx:52
+#: src/components/routes/organizer/Settings/index.tsx:53
 msgid "Images & Branding"
 msgstr ""
 
@@ -6797,7 +6882,7 @@ msgstr "Személyesen – adjon meg helyszínt"
 msgid "In progress"
 msgstr "Folyamatban"
 
-#: src/components/common/WidgetEditor/index.tsx:308
+#: src/components/common/WidgetEditor/index.tsx:327
 msgid "In the block editor add a \"Custom HTML\" block and paste this. Nothing to install."
 msgstr ""
 
@@ -6968,20 +7053,20 @@ msgstr "Meghívva"
 msgid "Invoice"
 msgstr "Számla"
 
-#: src/components/layouts/Checkout/index.tsx:192
+#: src/components/layouts/Checkout/index.tsx:235
 #: src/hooks/useOrderActions.tsx:81
 msgid "Invoice downloaded successfully"
 msgstr "Számla sikeresen letöltve"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:276
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:290
 msgid "Invoice Notes"
 msgstr "Számlamegjegyzések"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:221
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:235
 msgid "Invoice Numbering"
 msgstr "Számlaszámozás"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:201
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:215
 msgid "Invoice Settings"
 msgstr "Számla beállítások"
 
@@ -6997,7 +7082,7 @@ msgstr ""
 msgid "It happens on more than one date"
 msgstr "Több időpontban is megrendezésre kerül"
 
-#: src/components/layouts/ProductWidget/index.tsx:75
+#: src/components/layouts/ProductWidget/index.tsx:85
 msgid "It may have been unpublished or removed. Please check the link and try again."
 msgstr "Elképzelhető, hogy visszavonták a közzétételét vagy törölték. Ellenőrizze a hivatkozást, és próbálja újra."
 
@@ -7087,6 +7172,10 @@ msgstr "épp most"
 #: src/components/routes/event/EventDashboard/NextOccurrenceHero/index.tsx:161
 msgid "Just wrapped"
 msgstr "Épp most ért véget"
+
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:102
+msgid "Keep"
+msgstr ""
 
 #: src/components/routes/organizer/Settings/Sections/PayoutsSettings/index.tsx:120
 msgid "Keep connection"
@@ -7247,7 +7336,7 @@ msgstr "Később"
 msgid "Latest check-ins"
 msgstr "Legutóbbi beléptetések"
 
-#: src/components/common/WidgetEditor/index.tsx:261
+#: src/components/common/WidgetEditor/index.tsx:280
 msgid "Layout"
 msgstr ""
 
@@ -7255,7 +7344,11 @@ msgstr ""
 msgid "Leave “from” as today to start right away."
 msgstr "Hagyja az „Ettől” mezőt a mai napon az azonnali kezdéshez."
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:215
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:165
+msgid "Leave a secret blank to keep the one already saved."
+msgstr ""
+
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:229
 msgid "Leave blank to use the default word \"Invoice\""
 msgstr "Hagyja üresen az alapértelmezett „Számla” szó használatához"
 
@@ -7288,11 +7381,11 @@ msgid "Library"
 msgstr "Könyvtár"
 
 #: src/components/common/ThemeColorControls/index.tsx:84
-#: src/components/common/WidgetEditor/index.tsx:210
+#: src/components/common/WidgetEditor/index.tsx:229
 msgid "Light"
 msgstr "Világos"
 
-#: src/components/common/WidgetEditor/index.tsx:354
+#: src/components/common/WidgetEditor/index.tsx:373
 msgid "Light site"
 msgstr ""
 
@@ -7310,7 +7403,7 @@ msgid "Lineup"
 msgstr ""
 
 #: src/components/common/BlockBuilder/index.tsx:436
-#: src/components/common/WidgetEditor/index.tsx:300
+#: src/components/common/WidgetEditor/index.tsx:319
 msgid "Link"
 msgstr ""
 
@@ -7334,8 +7427,8 @@ msgstr "LinkedIn"
 msgid "Links Allowed"
 msgstr "Linkek engedélyezve"
 
-#: src/components/common/WidgetEditor/index.tsx:267
-#: src/components/layouts/OrganizerRoom/index.tsx:367
+#: src/components/common/WidgetEditor/index.tsx:286
+#: src/components/layouts/OrganizerRoom/index.tsx:368
 #: src/components/routes/event/OccurrencesTab/index.tsx:500
 msgid "List"
 msgstr "Lista"
@@ -7343,7 +7436,7 @@ msgstr "Lista"
 #: src/components/common/EventCard/index.tsx:89
 #: src/components/layouts/Event/index.tsx:225
 #: src/components/layouts/OrganizerLayout/index.tsx:239
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:113
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:115
 msgid "Live"
 msgstr "Élő"
 
@@ -7475,11 +7568,11 @@ msgstr "Jegyeim keresése"
 msgid "Main Office"
 msgstr "Központi iroda"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:194
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:208
 msgid "Make billing address mandatory during checkout"
 msgstr "Tegye kötelezővé a számlázási címet a fizetés során"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:112
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:114
 msgid "Make it visible so people can buy tickets"
 msgstr "Tegye láthatóvá, hogy az emberek jegyet vásárolhassanak"
 
@@ -7525,7 +7618,7 @@ msgstr "Kezelés a Stripe-ban"
 msgid "Manage order"
 msgstr "Megrendelés kezelése"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:107
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:116
 msgid "Manage payment and invoicing settings for this event."
 msgstr "Kezelje az esemény fizetési és számlázási beállításait."
 
@@ -7533,7 +7626,7 @@ msgstr "Kezelje az esemény fizetési és számlázási beállításait."
 msgid "Manage Profile"
 msgstr "Profil kezelése"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:105
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:107
 #: src/components/routes/event/Settings/Sections/EventDetailsForm/index.tsx:134
 msgid "Manage schedule"
 msgstr "Ütemterv kezelése"
@@ -7596,7 +7689,7 @@ msgstr "Fizetettként jelölés"
 msgid "Mark as validated (admin override)"
 msgstr "Megjelölés érvényesítettként (rendszergazdai felülbírálás)"
 
-#: src/components/common/WidgetEditor/index.tsx:212
+#: src/components/common/WidgetEditor/index.tsx:231
 msgid "Match visitor"
 msgstr ""
 
@@ -7736,8 +7829,8 @@ msgstr "Egyéb beállítások"
 msgid "mixed"
 msgstr "vegyes"
 
-#: src/components/common/WidgetEditor/index.tsx:346
-#: src/components/layouts/EventRoom/EventRoomChrome.tsx:123
+#: src/components/common/WidgetEditor/index.tsx:365
+#: src/components/layouts/EventRoom/EventRoomChrome.tsx:124
 msgid "Mobile"
 msgstr ""
 
@@ -7819,7 +7912,7 @@ msgstr "Havonta"
 msgid "months"
 msgstr "hónap"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:504
+#: src/components/layouts/OrganizerRoom/index.tsx:505
 #: src/components/layouts/OrganizerRoom/RoomMonthView.tsx:141
 #: src/components/routes/event/OccurrencesTab/CalendarView/index.tsx:270
 msgid "more"
@@ -7992,8 +8085,8 @@ msgstr "Következő hónap"
 msgid "Next occurrence"
 msgstr "Következő időpont"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:333
-#: src/components/layouts/OrganizerRoom/index.tsx:546
+#: src/components/layouts/OrganizerRoom/index.tsx:334
+#: src/components/layouts/OrganizerRoom/index.tsx:547
 msgid "Next up"
 msgstr ""
 
@@ -8010,7 +8103,7 @@ msgstr "Következik: fizetés"
 #~ msgstr ""
 
 #: src/components/routes/product-widget/CollectInformation/index.tsx:438
-#: src/components/routes/product-widget/Payment/index.tsx:110
+#: src/components/routes/product-widget/Payment/index.tsx:132
 msgid "Next: review your order"
 msgstr "Következik: megrendelés ellenőrzése"
 
@@ -8151,7 +8244,7 @@ msgstr "Egy időpont sem felel meg a szűrőknek"
 msgid "No dates match your search"
 msgstr "Egy időpont sem felel meg a keresésnek"
 
-#: src/components/modals/PublishEventModal/index.tsx:126
+#: src/components/modals/PublishEventModal/index.tsx:131
 msgid "No dates scheduled"
 msgstr "Nincsenek ütemezett időpontok"
 
@@ -8276,7 +8369,7 @@ msgstr "Nincsenek fizetett rendelések"
 #~ msgid "No past events"
 #~ msgstr "Nincsenek múltbeli események"
 
-#: src/components/routes/product-widget/Payment/index.tsx:101
+#: src/components/routes/product-widget/Payment/index.tsx:123
 msgid "No payment methods are currently available. Please contact the event organizer for assistance."
 msgstr "Jelenleg nem állnak rendelkezésre fizetési módok. Kérjük, vegye fel a kapcsolatot az eseményszervezővel segítségért."
 
@@ -8376,7 +8469,7 @@ msgstr "Nem adtak hozzá adókat vagy díjakat."
 msgid "No Tickets Found"
 msgstr "Nem találhatók jegyek"
 
-#: src/components/modals/PublishEventModal/index.tsx:114
+#: src/components/modals/PublishEventModal/index.tsx:119
 msgid "No tickets to sell"
 msgstr "Nincsenek eladható jegyek"
 
@@ -8418,11 +8511,11 @@ msgstr "Ehhez a végponthoz még nem rögzítettek webhook eseményeket. Az esem
 msgid "No Webhooks"
 msgstr "Nincsenek Webhookok"
 
-#: src/components/common/WidgetEditor/index.tsx:316
+#: src/components/common/WidgetEditor/index.tsx:335
 msgid "No website? Share the page — or print the QR code."
 msgstr ""
 
-#: src/components/layouts/Checkout/index.tsx:452
+#: src/components/layouts/Checkout/index.tsx:459
 msgid "No, keep me here"
 msgstr "Nem, maradok itt"
 
@@ -8464,9 +8557,9 @@ msgstr "Nincs beléptetve"
 msgid "Not Checked In"
 msgstr "Nincs bejelentkezve"
 
-#: src/components/routes/organizer/Settings/Sections/PayRamSettings/index.tsx:233
-#~ msgid "Not configured"
-#~ msgstr ""
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:121
+msgid "Not configured"
+msgstr ""
 
 #: src/components/common/CapacityHelp/index.tsx:65
 msgid "Not counted"
@@ -8492,11 +8585,11 @@ msgstr "Még nem kapható"
 msgid "Notes"
 msgstr "Jegyzetek"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:483
+#: src/components/layouts/OrganizerRoom/index.tsx:484
 msgid "Nothing matches that yet"
 msgstr ""
 
-#: src/components/layouts/OrganizerRoom/index.tsx:483
+#: src/components/layouts/OrganizerRoom/index.tsx:484
 msgid "Nothing on that day"
 msgstr ""
 
@@ -8528,11 +8621,11 @@ msgstr "November"
 msgid "Number of dates to create"
 msgstr "Létrehozandó időpontok száma"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:241
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:255
 msgid "Number of days allowed for payment (leave blank to omit payment terms from invoices)"
 msgstr "Engedélyezett napok száma a fizetésre (hagyja üresen a fizetési feltételek kihagyásához a számlákról)"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:223
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:237
 msgid "Number Prefix"
 msgstr "Szám előtag"
 
@@ -8588,7 +8681,7 @@ msgstr "minden hónapban"
 msgid "Off"
 msgstr "Ki"
 
-#: src/components/common/WidgetEditor/index.tsx:285
+#: src/components/common/WidgetEditor/index.tsx:304
 msgid "Off: the embed fills the height of its container."
 msgstr ""
 
@@ -8625,19 +8718,19 @@ msgstr "Az ajánlatok {timeoutHours} óra után lejárnak."
 #: src/components/common/OrdersTable/index.tsx:300
 #: src/components/layouts/CheckIn/index.tsx:573
 #: src/components/layouts/CheckIn/index.tsx:575
-#: src/components/routes/product-widget/Payment/index.tsx:168
+#: src/components/routes/product-widget/Payment/index.tsx:207
 msgid "Offline"
 msgstr "Offline"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:160
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:174
 msgid "Offline orders are not reflected in event statistics until the order is marked as paid."
 msgstr "Az offline megrendelések nem jelennek meg az esemény statisztikáiban, amíg a megrendelés nem kerül fizetettként megjelölésre."
 
-#: src/components/routes/product-widget/Payment/index.tsx:91
+#: src/components/routes/product-widget/Payment/index.tsx:113
 msgid "Offline payment failed. Please try again or contact the event organizer."
 msgstr "Offline fizetés sikertelen. Kérjük, próbálja újra, vagy lépjen kapcsolatba az eseményszervezővel."
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:166
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:180
 msgid "Offline Payment Instructions"
 msgstr "Offline fizetési utasítások"
 
@@ -8645,11 +8738,11 @@ msgstr "Offline fizetési utasítások"
 #~ msgid "Offline Payments"
 #~ msgstr "Offline fizetések"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:154
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:168
 msgid "Offline Payments Information"
 msgstr "Offline fizetési információk"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:149
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:163
 msgid "Offline Payments Settings"
 msgstr "Offline fizetési beállítások"
 
@@ -8739,7 +8832,7 @@ msgstr "Folyamatban"
 #: src/components/routes/product-widget/OccurrenceSelector/index.tsx:122
 #: src/components/routes/product-widget/OccurrenceSelector/index.tsx:248
 #: src/components/routes/product-widget/OccurrenceSelector/index.tsx:346
-#: src/components/routes/product-widget/Payment/index.tsx:146
+#: src/components/routes/product-widget/Payment/index.tsx:174
 msgid "Online"
 msgstr "Online"
 
@@ -8763,7 +8856,7 @@ msgstr "Online és személyesen – lásd az ütemtervet"
 #~ msgid "Online card payments are unavailable in this region. Take payment outside the platform and mark each order as paid once the money arrives. Add your payment instructions below so buyers know how to pay."
 #~ msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:116
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:125
 msgid "Online card payments are unavailable in this region. You can accept crypto payments directly, or take payment outside the platform and mark each order as paid once the money arrives — add your payment instructions below so buyers know how to pay."
 msgstr ""
 
@@ -8866,7 +8959,7 @@ msgstr "Bejelentkezés megnyitása"
 msgid "Open Check-In Page"
 msgstr "Bejelentkezési oldal megnyitása"
 
-#: src/components/layouts/EventRoom/EventRoomChrome.tsx:100
+#: src/components/layouts/EventRoom/EventRoomChrome.tsx:101
 msgid "Open menu"
 msgstr ""
 
@@ -8874,7 +8967,7 @@ msgstr ""
 msgid "Open occurrence"
 msgstr "Időpont megnyitása"
 
-#: src/components/common/WidgetEditor/index.tsx:325
+#: src/components/common/WidgetEditor/index.tsx:344
 msgid "Open page"
 msgstr ""
 
@@ -8882,11 +8975,15 @@ msgstr ""
 msgid "Open sidebar"
 msgstr "Oldalsáv megnyitása"
 
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:149
+msgid "Open test payment page"
+msgstr ""
+
 #: src/components/forms/QuestionForm/index.tsx:45
 msgid "Option {i}"
 msgstr "Opció {i}"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:277
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:291
 msgid "Optional additional information to appear on all invoices (e.g., payment terms, late payment fees, return policy)"
 msgstr "Opcionális további információk, amelyek megjelennek minden számlán (pl. fizetési feltételek, késedelmi díjak, visszatérítési szabályzat)."
 
@@ -8898,7 +8995,7 @@ msgstr "Opcionális cselekvésre ösztönzés"
 msgid "Optional nickname shown in pickers, e.g. \"HQ Conference Room\""
 msgstr "A választókban megjelenő opcionális elnevezés, pl. \"Központi tárgyaló\""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:224
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:238
 msgid "Optional prefix for invoice numbers (e.g., INV-)"
 msgstr "Opcionális előtag a számlaszámokhoz (pl. INV-)"
 
@@ -8922,7 +9019,7 @@ msgstr "vagy"
 msgid "or add a single date"
 msgstr "vagy adjon hozzá egyetlen időpontot"
 
-#: src/components/modals/PublishEventModal/index.tsx:104
+#: src/components/modals/PublishEventModal/index.tsx:109
 msgid "Or configure payment methods in Event Settings"
 msgstr ""
 
@@ -8963,7 +9060,7 @@ msgstr "Rendelés törölve"
 msgid "Order Cancelled"
 msgstr "Megrendelés törölve"
 
-#: src/components/layouts/Checkout/index.tsx:323
+#: src/components/layouts/Checkout/index.tsx:330
 #: src/components/routes/product-widget/CollectInformation/index.tsx:378
 #: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:387
 msgid "Order complete"
@@ -9077,7 +9174,7 @@ msgstr "Megrendelés összefoglaló"
 msgid "Order timeout"
 msgstr "Megrendelés időtúllépés"
 
-#: src/components/modals/RefundOrderModal/index.tsx:99
+#: src/components/modals/RefundOrderModal/index.tsx:107
 msgid "Order Total"
 msgstr "Rendelés összege"
 
@@ -9135,16 +9232,16 @@ msgstr "Rendelések:"
 msgid "Organic Accounts"
 msgstr "Organikus fiókok"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:259
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:273
 msgid "Organization Address"
 msgstr "Szervezet címe"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:250
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:264
 msgid "Organization Details"
 msgstr "Szervezet részletei"
 
 #: src/components/forms/OrganizerForm/index.tsx:28
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:252
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:266
 msgid "Organization Name"
 msgstr "Szervezet neve"
 
@@ -9194,7 +9291,7 @@ msgstr "Szervező nem található"
 msgid "Organizer restored successfully"
 msgstr "A szervező sikeresen visszaállítva"
 
-#: src/components/routes/organizer/Settings/index.tsx:168
+#: src/components/routes/organizer/Settings/index.tsx:175
 msgid "Organizer Settings"
 msgstr "Szervezői beállítások"
 
@@ -9242,7 +9339,7 @@ msgstr "Szabadtéri"
 msgid "Outgoing Messages"
 msgstr "Kimenő üzenetek"
 
-#: src/components/common/WidgetEditor/index.tsx:254
+#: src/components/common/WidgetEditor/index.tsx:273
 msgid "Outline"
 msgstr ""
 
@@ -9303,7 +9400,7 @@ msgid "paid"
 msgstr "fizetett"
 
 #: src/components/forms/ProductForm/index.tsx:288
-#: src/components/layouts/OrganizerRoom/index.tsx:435
+#: src/components/layouts/OrganizerRoom/index.tsx:436
 #: src/components/routes/organizer/OrganizerDashboard/index.tsx:431
 msgid "Paid"
 msgstr "Fizetve"
@@ -9316,7 +9413,7 @@ msgstr "Fizetett fiókok"
 msgid "paid by you"
 msgstr ""
 
-#: src/components/modals/RefundOrderModal/index.tsx:130
+#: src/components/modals/RefundOrderModal/index.tsx:138
 msgid "Partial refund"
 msgstr "Részleges visszatérítés"
 
@@ -9370,7 +9467,7 @@ msgstr "Jelszó sikeresen visszaállítva. Kérjük, jelentkezzen be új jelszav
 msgid "Passwords are not the same"
 msgstr "A jelszavak nem egyeznek."
 
-#: src/components/layouts/OrganizerRoom/index.tsx:389
+#: src/components/layouts/OrganizerRoom/index.tsx:390
 #: src/components/routes/event/OccurrencesTab/index.tsx:514
 #: src/components/routes/organizer/Reports/EventsPerformanceReport/index.tsx:30
 msgid "Past"
@@ -9392,7 +9489,7 @@ msgstr "Lejárt"
 msgid "Paste URL"
 msgstr "URL beillesztése"
 
-#: src/components/common/WidgetEditor/index.tsx:304
+#: src/components/common/WidgetEditor/index.tsx:323
 msgid "Paste where the embed should appear. The script line can go once in your page's <head>."
 msgstr ""
 
@@ -9409,11 +9506,11 @@ msgstr "patrick@acme.com"
 msgid "Paused"
 msgstr "Szüneteltetve"
 
-#: src/components/routes/product-widget/Payment/index.tsx:186
+#: src/components/routes/product-widget/Payment/index.tsx:226
 msgid "Pay"
 msgstr "Fizetés"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:98
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:107
 msgid "Pay via invoice or bank transfer"
 msgstr ""
 
@@ -9425,6 +9522,10 @@ msgstr "Fizess, amennyit szeretnél"
 msgid "Pay with crypto"
 msgstr ""
 
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:163
+msgid "Pay with GCash, Maya or QR Ph"
+msgstr ""
+
 #: src/components/modals/OrganizerWebhookLogsModal/index.tsx:107
 #: src/components/routes/admin/FailedJobs/index.tsx:273
 msgid "Payload"
@@ -9432,7 +9533,7 @@ msgstr "Adattartalom"
 
 #: src/components/common/OrdersTable/index.tsx:286
 #: src/components/common/ProgressStepper/index.tsx:19
-#: src/components/routes/product-widget/Payment/index.tsx:110
+#: src/components/routes/product-widget/Payment/index.tsx:132
 msgid "Payment"
 msgstr "Fizetés"
 
@@ -9440,7 +9541,7 @@ msgstr "Fizetés"
 msgid "Payment & Invoicing"
 msgstr "Fizetés és számlázás"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:106
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:115
 msgid "Payment & Invoicing Settings"
 msgstr "Fizetési és számlázási beállítások"
 
@@ -9448,7 +9549,7 @@ msgstr "Fizetési és számlázási beállítások"
 msgid "Payment Date"
 msgstr "Fizetés dátuma"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:240
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:254
 msgid "Payment Due Period"
 msgstr "Fizetési határidő"
 
@@ -9462,15 +9563,15 @@ msgstr "Fizetés sikertelen"
 msgid "Payment Instructions"
 msgstr "Fizetési utasítások"
 
-#: src/components/routes/product-widget/Payment/index.tsx:136
+#: src/components/routes/product-widget/Payment/index.tsx:164
 msgid "Payment method"
 msgstr "Fizetési mód"
 
-#: src/components/modals/PublishEventModal/index.tsx:100
+#: src/components/modals/PublishEventModal/index.tsx:105
 msgid "Payment method required to publish"
 msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:113
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:122
 msgid "Payment Methods"
 msgstr "Fizetési módok"
 
@@ -9483,7 +9584,7 @@ msgstr "Fizetési módok"
 msgid "Payment provider"
 msgstr "Fizetési szolgáltató"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:127
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:129
 msgid "Payment provider connected"
 msgstr ""
 
@@ -9504,10 +9605,11 @@ msgstr "Fizetési állapot"
 msgid "Payment succeeded!"
 msgstr "Fizetés sikeres!"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:238
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:252
 msgid "Payment Terms"
 msgstr "Fizetési feltételek"
 
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:112
 #: src/components/routes/product-widget/Payment/PaymentMethods/PayRam/index.tsx:54
 msgid "Payment unavailable"
 msgstr ""
@@ -9536,7 +9638,7 @@ msgstr "Fizetések nem elérhetők"
 #~ msgid "Payout wallet not confirmed yet"
 #~ msgstr ""
 
-#: src/components/routes/organizer/Settings/index.tsx:100
+#: src/components/routes/organizer/Settings/index.tsx:107
 #: src/components/routes/organizer/Settings/Sections/PayoutsSettings/index.tsx:407
 #: src/components/routes/organizer/Settings/Sections/PayoutsSettings/index.tsx:463
 msgid "Payouts"
@@ -9561,7 +9663,7 @@ msgstr ""
 msgid "Pending"
 msgstr "Függőben"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:113
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:115
 msgid "Pending review"
 msgstr "Felülvizsgálatra vár"
 
@@ -9725,7 +9827,7 @@ msgstr "{0} platformdíj levonva a kifizetésből"
 #: src/components/routes/event/Settings/index.tsx:130
 #: src/components/routes/event/Settings/Sections/PlatformFeesSettings/index.tsx:48
 #: src/components/routes/organizer/Reports/index.tsx:42
-#: src/components/routes/organizer/Settings/index.tsx:106
+#: src/components/routes/organizer/Settings/index.tsx:113
 #: src/components/routes/organizer/Settings/Sections/PlatformFeesSettings/index.tsx:42
 msgid "Platform Fees"
 msgstr "Platform díjak"
@@ -9817,7 +9919,7 @@ msgstr "Kérjük, adjon meg egy képet."
 msgid "Please restart the checkout process."
 msgstr "Kérjük, indítsa újra a pénztári folyamatot."
 
-#: src/components/layouts/Checkout/index.tsx:421
+#: src/components/layouts/Checkout/index.tsx:428
 msgid "Please return to the event page to start over."
 msgstr "Kérjük, térjen vissza az esemény oldalára az újrakezdéshez."
 
@@ -9859,7 +9961,7 @@ msgstr "Kérjük, várjon, amíg előkészítjük partnereit az exportálásra..
 msgid "Please wait while we prepare your attendees for export..."
 msgstr "Kérjük, várjon, amíg előkészítjük résztvevőit az exportálásra..."
 
-#: src/components/layouts/Checkout/index.tsx:188
+#: src/components/layouts/Checkout/index.tsx:231
 #: src/hooks/useOrderActions.tsx:77
 msgid "Please wait while we prepare your invoice..."
 msgstr "Kérjük, várjon, amíg előkészítjük számláját..."
@@ -9900,12 +10002,16 @@ msgstr "Üzemelteti"
 msgid "Pre Checkout message"
 msgstr "Fizetés előtti üzenet"
 
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:165
+msgid "Press Pay and we'll show you a QR code to scan with GCash, Maya or your bank app."
+msgstr ""
+
 #: src/components/routes/event/CapacityAssignments/index.tsx:33
 msgid "Prevent overselling by sharing inventory across multiple ticket types."
 msgstr "Megelőzheti a túlértékesítést azáltal, hogy megosztja a készletet több jegytípus között."
 
 #: src/components/common/EmailTemplateEditor/EmailTemplateEditor.tsx:143
-#: src/components/common/WidgetEditor/index.tsx:337
+#: src/components/common/WidgetEditor/index.tsx:356
 #: src/components/layouts/Event/index.tsx:305
 #: src/components/routes/admin/Announcements/index.tsx:495
 #: src/components/routes/event/Settings/Sections/RegistrationSettings/index.tsx:134
@@ -9937,7 +10043,7 @@ msgstr "Előző hónap"
 #: src/components/common/ProductsTable/SortableProduct/index.tsx:429
 #: src/components/forms/ProductForm/index.tsx:312
 #: src/components/forms/ProductForm/ProductPriceTierForm.tsx:167
-#: src/components/layouts/OrganizerRoom/index.tsx:424
+#: src/components/layouts/OrganizerRoom/index.tsx:425
 msgid "Price"
 msgstr "Ár"
 
@@ -9965,7 +10071,7 @@ msgstr "Ár szintek"
 msgid "Pricing"
 msgstr "Árazás"
 
-#: src/components/layouts/EventRoom/EventRoomChrome.tsx:66
+#: src/components/layouts/EventRoom/EventRoomChrome.tsx:67
 msgid "Primary"
 msgstr ""
 
@@ -9989,7 +10095,7 @@ msgstr "Nyomtatási előnézet"
 msgid "Print Ticket"
 msgstr "Jegy nyomtatása"
 
-#: src/components/layouts/Checkout/index.tsx:365
+#: src/components/layouts/Checkout/index.tsx:372
 #: src/components/routes/my-tickets/index.tsx:136
 msgid "Print Tickets"
 msgstr "Jegyek nyomtatása"
@@ -10000,7 +10106,7 @@ msgstr "Nyomtatás PDF-be"
 
 #: src/components/common/CookieConsentBanner/index.tsx:82
 #: src/components/layouts/EventHomepage/index.tsx:719
-#: src/components/layouts/EventRoom/EventRoomChrome.tsx:174
+#: src/components/layouts/EventRoom/EventRoomChrome.tsx:175
 #: src/components/layouts/OrganizerRoom/OrganizerRoomFooter.tsx:17
 msgid "Privacy Policy"
 msgstr "Adatvédelmi irányelvek"
@@ -10009,7 +10115,7 @@ msgstr "Adatvédelmi irányelvek"
 msgid "Private — only your team"
 msgstr ""
 
-#: src/components/modals/RefundOrderModal/index.tsx:187
+#: src/components/modals/RefundOrderModal/index.tsx:195
 msgid "Process Refund"
 msgstr "Visszatérítés feldolgozása"
 
@@ -10218,7 +10324,7 @@ msgid "Public URL"
 msgstr ""
 
 #: src/components/common/StatusToggle/index.tsx:107
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:115
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:117
 msgid "Publish"
 msgstr "Közzététel"
 
@@ -10226,15 +10332,15 @@ msgstr "Közzététel"
 msgid "Publish an event to get a public link"
 msgstr ""
 
-#: src/components/modals/PublishEventModal/index.tsx:222
+#: src/components/modals/PublishEventModal/index.tsx:227
 msgid "Publish Anyway"
 msgstr "Közzététel mindenképp"
 
-#: src/components/modals/PublishEventModal/index.tsx:222
+#: src/components/modals/PublishEventModal/index.tsx:227
 msgid "Publish Event"
 msgstr "Esemény közzététele"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:111
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:113
 msgid "Publish your event"
 msgstr "Tegye közzé az eseményét"
 
@@ -10243,7 +10349,7 @@ msgstr "Tegye közzé az eseményét"
 msgid "Published"
 msgstr "Közzétéve"
 
-#: src/components/modals/PublishEventModal/index.tsx:170
+#: src/components/modals/PublishEventModal/index.tsx:175
 msgid "Publishing makes your event page public and opens it up for registrations."
 msgstr "A közzététellel az eseményoldalad nyilvánossá válik, és megnyílik a regisztráció."
 
@@ -10273,6 +10379,18 @@ msgstr "QR kód"
 #: src/components/layouts/AuthLayout/index.tsx:18
 msgid "QR code check-in"
 msgstr "Beléptetés QR-kóddal"
+
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:118
+msgid "QR code expired"
+msgstr ""
+
+#: src/components/routes/product-widget/Payment/index.tsx:196
+msgid "QR Ph"
+msgstr ""
+
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:143
+msgid "QR Ph code"
+msgstr ""
 
 #: src/components/modals/OfferWaitlistModal/index.tsx:170
 msgid "Qty"
@@ -10356,7 +10474,7 @@ msgstr "Túllépte a korlátot. Kérjük, próbálja újra később."
 msgid "Re-offer Spot"
 msgstr "Hely újbóli felajánlása"
 
-#: src/components/common/WidgetEditor/index.tsx:299
+#: src/components/common/WidgetEditor/index.tsx:318
 msgid "React"
 msgstr ""
 
@@ -10369,7 +10487,7 @@ msgstr "Újraaktiválja ezt az időpontot? Újra megnyílik a jövőbeli érték
 msgid "Read-only preview of where your room lives."
 msgstr ""
 
-#: src/components/modals/PublishEventModal/index.tsx:166
+#: src/components/modals/PublishEventModal/index.tsx:171
 msgid "Ready to go live?"
 msgstr "Készen állsz az élesítésre?"
 
@@ -10442,11 +10560,15 @@ msgstr "A címzettek a küldés után érhetők el"
 msgid "Recommended"
 msgstr "Ajánlott"
 
-#: src/components/modals/RefundOrderModal/index.tsx:187
+#: src/components/modals/RefundOrderModal/index.tsx:195
 msgid "Record Crypto Refund"
 msgstr ""
 
-#: src/components/modals/RefundOrderModal/index.tsx:187
+#: src/components/modals/RefundOrderModal/index.tsx:195
+msgid "Record Ganap Refund"
+msgstr ""
+
+#: src/components/modals/RefundOrderModal/index.tsx:195
 msgid "Record Refund"
 msgstr "Visszatérítés rögzítése"
 
@@ -10503,7 +10625,7 @@ msgstr "Az ezekhez az időpontokhoz tartozó összes megrendelés visszatérít�
 msgid "Refund all orders for this date"
 msgstr "Az ehhez az időponthoz tartozó összes megrendelés visszatérítése"
 
-#: src/components/modals/RefundOrderModal/index.tsx:128
+#: src/components/modals/RefundOrderModal/index.tsx:136
 msgid "Refund amount"
 msgstr "Visszatérítés összege"
 
@@ -10523,7 +10645,7 @@ msgstr "Megrendelés visszatérítése"
 #~ msgid "Refund Order {0}"
 #~ msgstr "Rendelés visszatérítése {0}"
 
-#: src/components/modals/RefundOrderModal/index.tsx:230
+#: src/components/modals/RefundOrderModal/index.tsx:238
 msgid "Refund Order {orderPublicId}"
 msgstr ""
 
@@ -10545,7 +10667,7 @@ msgstr "A visszatérítés sikeresen rögzítve."
 msgid "Refund Status"
 msgstr "Visszatérítés állapota"
 
-#: src/components/modals/RefundOrderModal/index.tsx:147
+#: src/components/modals/RefundOrderModal/index.tsx:155
 msgid "Refund transaction hash (optional)"
 msgstr ""
 
@@ -10621,11 +10743,13 @@ msgstr "eltávolítás"
 #: src/components/common/WaitlistTable/index.tsx:79
 #: src/components/common/WaitlistTable/index.tsx:114
 #: src/components/routes/event/Settings/Sections/AgendaSettings/index.tsx:121
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:102
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:185
 #: src/components/routes/product-widget/SelectProducts/index.tsx:936
 msgid "Remove"
 msgstr "Eltávolítás"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:462
+#: src/components/layouts/OrganizerRoom/index.tsx:463
 msgid "Remove filter"
 msgstr ""
 
@@ -10645,6 +10769,10 @@ msgstr ""
 #: src/components/routes/event/Settings/Sections/RecurringEventSettings/index.tsx:67
 msgid "Remove sold out dates and times from the event page entirely. When disabled, they remain visible and are labelled as sold out."
 msgstr "Teljesen eltávolítja az elkelt időpontokat az esemény oldaláról. Ha ki van kapcsolva, láthatóak maradnak, és elkeltként jelennek meg."
+
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:96
+msgid "Remove this organizer's Ganap account? Buyers will no longer be able to pay with GCash, Maya or QR Ph until it is set up again."
+msgstr ""
 
 #: src/components/routes/event/OccurrencesTab/RecurrenceScheduleDrawer/index.tsx:1032
 msgid "Remove time"
@@ -10694,7 +10822,7 @@ msgstr "Kérelmezve"
 msgid "Requested by"
 msgstr "Kérelmező"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:193
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:207
 msgid "Require Billing Address"
 msgstr "Számlázási cím kötelező"
 
@@ -10719,7 +10847,7 @@ msgid "Resend Confirmation Email"
 msgstr "Megerősítő e-mail újraküldése"
 
 #: src/components/layouts/Event/index.tsx:316
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:161
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:163
 msgid "Resend email"
 msgstr "E-mail újraküldése"
 
@@ -10768,7 +10896,7 @@ msgstr "Visszaállítás"
 msgid "Reset password"
 msgstr "Jelszó visszaállítása"
 
-#: src/components/common/WidgetEditor/index.tsx:228
+#: src/components/common/WidgetEditor/index.tsx:247
 msgid "Reset to the event's colour"
 msgstr ""
 
@@ -10832,7 +10960,7 @@ msgstr "Feladat újrapróbálása"
 msgid "Return to Event"
 msgstr "Vissza az eseményhez"
 
-#: src/components/layouts/Checkout/index.tsx:428
+#: src/components/layouts/Checkout/index.tsx:435
 msgid "Return to Event Page"
 msgstr "Vissza az esemény oldalára"
 
@@ -10887,7 +11015,7 @@ msgstr "Ajánlat visszavonása"
 msgid "Role"
 msgstr "Szerep"
 
-#: src/components/common/WidgetEditor/index.tsx:239
+#: src/components/common/WidgetEditor/index.tsx:258
 msgid "Round"
 msgstr ""
 
@@ -10999,7 +11127,7 @@ msgstr "Szombat"
 #: src/components/routes/event/Settings/Sections/HomepageAndCheckoutSettings/index.tsx:141
 #: src/components/routes/event/Settings/Sections/LocationSettings/index.tsx:193
 #: src/components/routes/event/Settings/Sections/MiscSettings/index.tsx:94
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:289
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:303
 #: src/components/routes/event/Settings/Sections/RecurringEventSettings/index.tsx:72
 #: src/components/routes/event/Settings/Sections/RegistrationSettings/index.tsx:145
 #: src/components/routes/event/Settings/Sections/SeoSettings/index.tsx:123
@@ -11007,6 +11135,7 @@ msgstr "Szombat"
 #: src/components/routes/organizer/Settings/Sections/AddressSettings/index.tsx:119
 #: src/components/routes/organizer/Settings/Sections/BasicSettings/index.tsx:152
 #: src/components/routes/organizer/Settings/Sections/EventDefaults/index.tsx:103
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:188
 #: src/components/routes/organizer/Settings/Sections/SeoSettings/index.tsx:109
 #: src/components/routes/organizer/Settings/Sections/TrackingPixelSettings/index.tsx:262
 #: src/components/routes/product-widget/OrderSummaryAndProducts/EditAttendeeModal/index.tsx:86
@@ -11103,6 +11232,14 @@ msgstr "Beolvasás"
 msgid "Scan a ticket to check in an attendee"
 msgstr "Olvasson be egy jegyet a résztvevő beléptetéséhez"
 
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:138
+msgid "Scan to pay"
+msgstr ""
+
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:139
+msgid "Scan with GCash, Maya or your bank app"
+msgstr ""
+
 #: src/components/layouts/CheckIn/tabs/ScanTab.tsx:109
 msgid "Scanned tickets will appear here"
 msgstr "A beolvasott jegyek itt jelennek meg"
@@ -11119,7 +11256,7 @@ msgstr "Példák"
 msgid "Schedule"
 msgstr "Ütemterv"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:103
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:105
 msgid "Schedule added"
 msgstr "Ütemterv hozzáadva"
 
@@ -11256,10 +11393,10 @@ msgstr "Időpontok keresése..."
 msgid "Search dates…"
 msgstr "Időpontok keresése…"
 
-#: src/components/layouts/EventRoom/EventRoomChrome.tsx:83
 #: src/components/layouts/EventRoom/EventRoomChrome.tsx:84
-#: src/components/layouts/EventRoom/EventRoomChrome.tsx:119
+#: src/components/layouts/EventRoom/EventRoomChrome.tsx:85
 #: src/components/layouts/EventRoom/EventRoomChrome.tsx:120
+#: src/components/layouts/EventRoom/EventRoomChrome.tsx:121
 msgid "Search events"
 msgstr ""
 
@@ -11283,8 +11420,8 @@ msgstr "Keresési találatok"
 msgid "Search saved locations or find an address..."
 msgstr "Keressen mentett helyszínek között, vagy találjon meg egy címet..."
 
-#: src/components/layouts/OrganizerRoom/index.tsx:344
-#: src/components/layouts/OrganizerRoom/index.tsx:353
+#: src/components/layouts/OrganizerRoom/index.tsx:345
+#: src/components/layouts/OrganizerRoom/index.tsx:354
 msgid "Search this calendar"
 msgstr ""
 
@@ -11514,7 +11651,7 @@ msgstr "kijelölve"
 msgid "Selected"
 msgstr "Kiválasztva"
 
-#: src/components/common/WidgetEditor/index.tsx:165
+#: src/components/common/WidgetEditor/index.tsx:184
 msgid "Sell from your own website. Checkout opens right on your page, and buyers get monno tickets."
 msgstr ""
 
@@ -11596,7 +11733,7 @@ msgstr "Rendelés visszaigazoló és jegy e-mail küldése"
 msgid "Send real-time order and attendee data to your external systems."
 msgstr "Valós idejű rendelési és résztvevői adatok küldése a külső rendszereibe."
 
-#: src/components/modals/RefundOrderModal/index.tsx:157
+#: src/components/modals/RefundOrderModal/index.tsx:165
 msgid "Send refund notification email"
 msgstr "Visszatérítési értesítő e-mail küldése"
 
@@ -11642,7 +11779,7 @@ msgid "Sent to each attendee with their ticket details"
 msgstr "Elküldve minden résztvevőnek a jegy részleteivel"
 
 #: src/components/routes/event/Settings/index.tsx:89
-#: src/components/routes/organizer/Settings/index.tsx:64
+#: src/components/routes/organizer/Settings/index.tsx:65
 msgid "SEO"
 msgstr "Keresőoptimalizálás"
 
@@ -11682,7 +11819,7 @@ msgstr "Alkalom lemondva"
 msgid "sessions · {dateCount} dates × {timesPerDay} times"
 msgstr "alkalom · {dateCount} nap × {timesPerDay} időpont"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:146
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:148
 msgid "Set a cover image in settings for link previews and listings"
 msgstr ""
 
@@ -11722,7 +11859,7 @@ msgstr "Az időpont címkéjének beállítása vagy törlése"
 msgid "Set the end time of each date to be this long after its start time."
 msgstr "Állítsa be minden időpont záró idejét ennyivel a kezdés utánra."
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:231
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:245
 msgid "Set the starting number for invoice numbering. This cannot be changed once invoices have been generated."
 msgstr "Állítsa be a számlaszámozás kezdő számát. Ez nem módosítható, amint a számlák elkészültek."
 
@@ -11743,11 +11880,12 @@ msgstr "Bejelentkezési listák beállítása különböző bejáratokhoz, munka
 #~ msgstr ""
 
 #: src/components/modals/PublishEventModal/index.tsx:102
-msgid "Set up Crypto payments"
-msgstr ""
+#~ msgid "Set up Crypto payments"
+#~ msgstr ""
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:125
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:129
+#: src/components/modals/PublishEventModal/index.tsx:107
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:127
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:131
 msgid "Set up payments"
 msgstr ""
 
@@ -11755,7 +11893,7 @@ msgstr ""
 msgid "Set up payouts"
 msgstr "Kifizetések beállítása"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:105
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:107
 msgid "Set up schedule"
 msgstr "Ütemterv beállítása"
 
@@ -11764,7 +11902,7 @@ msgstr "Ütemterv beállítása"
 msgid "Set Up Schedule"
 msgstr "Ütemterv beállítása"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:90
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:92
 msgid "Set up the tickets you'll sell and their prices"
 msgstr "Állítsa be az eladni kívánt jegyeket és azok árát"
 
@@ -11776,7 +11914,11 @@ msgstr ""
 msgid "Set up your organization"
 msgstr "Állítsa be szervezetét"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:101
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:128
+msgid "Set up your payment provider to receive ticket sales"
+msgstr ""
+
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:103
 #: src/components/routes/event/OccurrencesTab/RecurrenceScheduleDrawer/index.tsx:867
 msgid "Set up your schedule"
 msgstr "Állítsa be az ütemezést"
@@ -11786,8 +11928,8 @@ msgid "Set up your schedule in the next steps"
 msgstr "Az ütemtervet a következő lépésekben állíthatja be"
 
 #: src/components/routes/event/EventDashboard/SetupChecklist.tsx:126
-msgid "Set up your wallets in the PayRam console to receive ticket sales"
-msgstr ""
+#~ msgid "Set up your wallets in the PayRam console to receive ticket sales"
+#~ msgstr ""
 
 #: src/components/routes/event/OccurrencesTab/OccurrenceBulkEditModal/index.tsx:38
 msgid "Set, change, or remove the date's location or online details"
@@ -11875,7 +12017,7 @@ msgstr "Időpontok eltolása"
 msgid "Shifted times for {count} date(s)"
 msgstr "Az időpontok eltolva {count} időpontnál"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:504
+#: src/components/layouts/OrganizerRoom/index.tsx:505
 #: src/components/routes/event/OccurrencesTab/OccurrenceEditModal/index.tsx:549
 msgid "Show"
 msgstr "Megjelenítés"
@@ -11997,7 +12139,7 @@ msgstr "Gyakori címmezőket mutat, beleértve az országot is."
 msgid "Shows remaining"
 msgstr "Mutatja a hátralévőt"
 
-#: src/components/layouts/EventRoom/EventRoomChrome.tsx:90
+#: src/components/layouts/EventRoom/EventRoomChrome.tsx:91
 msgid "Sign in"
 msgstr ""
 
@@ -12008,6 +12150,10 @@ msgstr ""
 #: src/components/routes/admin/Dashboard/index.tsx:428
 msgid "Signed Up"
 msgstr "Regisztrált"
+
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:143
+msgid "Signs the checkout requests we send to Ganap"
+msgstr ""
 
 #: src/components/modals/ManageAttendeeModal/index.tsx:205
 #: src/components/modals/ManageOrderModal/index.tsx:236
@@ -12047,7 +12193,7 @@ msgstr "Snapchat"
 msgid "Social"
 msgstr "Közösségi"
 
-#: src/components/routes/organizer/Settings/index.tsx:58
+#: src/components/routes/organizer/Settings/index.tsx:59
 msgid "Social Links"
 msgstr "Közösségi linkek"
 
@@ -12055,7 +12201,7 @@ msgstr "Közösségi linkek"
 msgid "Social Links & Website"
 msgstr "Közösségi linkek és weboldal"
 
-#: src/components/common/WidgetEditor/index.tsx:240
+#: src/components/common/WidgetEditor/index.tsx:259
 msgid "Soft"
 msgstr ""
 
@@ -12100,7 +12246,7 @@ msgstr "Elfogyott"
 msgid "Sold Out, waitlist available"
 msgstr "Elfogyott, várólista elérhető"
 
-#: src/components/common/WidgetEditor/index.tsx:254
+#: src/components/common/WidgetEditor/index.tsx:273
 msgid "Solid"
 msgstr ""
 
@@ -12322,7 +12468,7 @@ msgstr "Állapot"
 msgid "Still needed"
 msgstr "Még szükséges"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:506
+#: src/components/layouts/OrganizerRoom/index.tsx:507
 msgid "still to come"
 msgstr ""
 
@@ -12336,7 +12482,7 @@ msgstr ""
 
 #: src/components/common/OrdersTable/index.tsx:295
 #: src/components/routes/admin/Dashboard/index.tsx:450
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:88
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:92
 msgid "Stripe"
 msgstr "Stripe"
 
@@ -12380,7 +12526,7 @@ msgstr "A Stripe-nak hamarosan még néhány adatra lesz szüksége"
 msgid "Stripe will walk you through a few quick questions to finish setup."
 msgstr "A Stripe néhány gyors kérdéssel végigvezeti a beállítás befejezésén."
 
-#: src/components/common/WidgetEditor/index.tsx:202
+#: src/components/common/WidgetEditor/index.tsx:221
 msgid "Style"
 msgstr ""
 
@@ -12403,11 +12549,11 @@ msgstr "A tárgy itt fog megjelenni"
 msgid "Subject:"
 msgstr "Tárgy:"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:294
+#: src/components/layouts/OrganizerRoom/index.tsx:295
 msgid "Subscribe"
 msgstr ""
 
-#: src/components/layouts/OrganizerRoom/index.tsx:290
+#: src/components/layouts/OrganizerRoom/index.tsx:291
 msgid "Subscribed"
 msgstr ""
 
@@ -12417,7 +12563,7 @@ msgid "Subtotal"
 msgstr "Részösszeg"
 
 #: src/components/common/OrganizerWebhookTable/index.tsx:149
-#: src/components/layouts/Checkout/index.tsx:191
+#: src/components/layouts/Checkout/index.tsx:234
 #: src/hooks/useOrderActions.tsx:80
 msgid "Success"
 msgstr "Sikeres"
@@ -12533,7 +12679,7 @@ msgstr "Megrendelés sikeresen frissítve"
 msgid "Successfully Updated Organizer"
 msgstr "Szervező sikeresen frissítve"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:77
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:81
 msgid "Successfully Updated Payment & Invoicing Settings"
 msgstr "Fizetési és számlázási beállítások sikeresen frissítve"
 
@@ -12697,11 +12843,11 @@ msgstr "Adó és díjak"
 msgid "Tax collected grouped by tax type and event"
 msgstr "Beszedett adók adótípus és esemény szerint csoportosítva"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:267
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:281
 msgid "Tax Details"
 msgstr "Adó adatok"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:268
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:282
 msgid "Tax information to appear at the bottom of all invoices (e.g., VAT number, tax registration)"
 msgstr "Adózási információk, amelyek minden számla alján megjelennek (pl. adószám, adóazonosító szám)."
 
@@ -12789,7 +12935,7 @@ msgid "Term"
 msgstr "Kulcsszó"
 
 #: src/components/layouts/EventHomepage/index.tsx:725
-#: src/components/layouts/EventRoom/EventRoomChrome.tsx:177
+#: src/components/layouts/EventRoom/EventRoomChrome.tsx:178
 #: src/components/layouts/OrganizerRoom/OrganizerRoomFooter.tsx:20
 msgid "Terms of Service"
 msgstr "Szolgáltatási feltételek"
@@ -12916,7 +13062,7 @@ msgstr ""
 msgid "The media fills the whole page behind the content"
 msgstr ""
 
-#: src/components/modals/RefundOrderModal/index.tsx:149
+#: src/components/modals/RefundOrderModal/index.tsx:157
 msgid "The on-chain transaction hash for the refund transfer"
 msgstr ""
 
@@ -12956,6 +13102,10 @@ msgstr "Az ügyfélnek megjelenő ár nem tartalmazza az adókat és díjakat. K
 #: src/components/common/ThemeColorControls/index.tsx:52
 msgid "The primary brand color used for buttons and highlights"
 msgstr "Az elsődleges márka szín a gombokhoz és kiemelésekhez"
+
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:136
+msgid "The project UUID from your Ganap checkout project"
+msgstr ""
 
 #: src/components/common/ThemeFontControl/index.tsx:81
 msgid "The quick brown fox jumps over the lazy dog."
@@ -13064,7 +13214,7 @@ msgstr "Nincsenek elérhető termékek ebben a kategóriában."
 msgid "There are no upcoming dates for this event"
 msgstr "Ehhez az eseményhez nincs közelgő időpont"
 
-#: src/components/modals/RefundOrderModal/index.tsx:211
+#: src/components/modals/RefundOrderModal/index.tsx:219
 msgid "There is a refund pending. Please wait for it to complete before requesting another refund."
 msgstr "Függőben lévő visszatérítés van. Kérjük, várja meg a befejezését, mielőtt újabb visszatérítést kérne."
 
@@ -13132,7 +13282,7 @@ msgstr "Ez az esemény minden egyező időpontjára vonatkozik, azokra is, amely
 msgid "This attendee has an unpaid order."
 msgstr "Ennek a résztvevőnek van egy kifizetetlen megrendelése."
 
-#: src/components/layouts/OrganizerRoom/index.tsx:535
+#: src/components/layouts/OrganizerRoom/index.tsx:536
 msgid "This calendar"
 msgstr ""
 
@@ -13210,15 +13360,19 @@ msgstr "Ez leválasztja a(z) {stripeAccountId} fiókot erről a szervezőről. A
 msgid "This event has ended"
 msgstr "Ez az esemény véget ért"
 
-#: src/components/modals/PublishEventModal/index.tsx:115
+#: src/components/modals/PublishEventModal/index.tsx:120
 msgid "This event has no tickets or products yet, so attendees won't be able to register."
 msgstr "Ennek az eseménynek még nincsenek jegyei vagy termékei, így a résztvevők nem tudnak regisztrálni."
 
-#: src/components/modals/PublishEventModal/index.tsx:101
-msgid "This event has paid tickets, but no active payment method (Crypto, Stripe, or Offline Payments) is configured."
+#: src/components/modals/PublishEventModal/index.tsx:106
+msgid "This event has paid tickets, but no active payment method (Crypto, Ganap, Stripe, or Offline Payments) is configured."
 msgstr ""
 
-#: src/components/layouts/ProductWidget/index.tsx:74
+#: src/components/modals/PublishEventModal/index.tsx:101
+#~ msgid "This event has paid tickets, but no active payment method (Crypto, Stripe, or Offline Payments) is configured."
+#~ msgstr ""
+
+#: src/components/layouts/ProductWidget/index.tsx:84
 msgid "This event is not available"
 msgstr "Ez az esemény nem érhető el"
 
@@ -13254,7 +13408,7 @@ msgstr "Erre az eseményre minden jegy elkelt"
 msgid "This event's dates and times are set on the occurrence schedule."
 msgstr "Ennek az eseménynek az időpontjait az időpontok ütemtervében állíthatja be."
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:167
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:181
 msgid "This information will be shown on the payment page, order summary page, and order confirmation email."
 msgstr "Ez az információ megjelenik a fizetési oldalon, a megrendelés összefoglaló oldalán és a megrendelés visszaigazoló e-mailben."
 
@@ -13307,7 +13461,7 @@ msgstr "Ez az időpont betelt"
 msgid "This order has already been paid."
 msgstr "Ez a megrendelés már ki lett fizetve."
 
-#: src/components/modals/RefundOrderModal/index.tsx:215
+#: src/components/modals/RefundOrderModal/index.tsx:223
 msgid "This order has already been refunded."
 msgstr "Ez a megrendelés már visszatérítésre került."
 
@@ -13343,11 +13497,11 @@ msgstr "Ez a rendelés elhagyásra került. Bármikor kezdhet új rendelést."
 msgid "This order was cancelled. You can start a new order anytime."
 msgstr "Ez a rendelés törölve lett. Bármikor kezdhet új rendelést."
 
-#: src/components/modals/RefundOrderModal/index.tsx:88
+#: src/components/modals/RefundOrderModal/index.tsx:91
 msgid "This order was paid offline. Refunding it will only update your reporting — you will need to return the payment to the customer yourself."
 msgstr "Ezt a rendelést offline fizették. A visszatérítés csak a jelentéseit frissíti — a kifizetést Önnek kell visszajuttatnia az ügyfélnek."
 
-#: src/components/modals/RefundOrderModal/index.tsx:93
+#: src/components/modals/RefundOrderModal/index.tsx:96
 msgid "This order was paid with cryptocurrency via PayRam. Funds settled directly to your wallet. Please return the funds to the customer's wallet directly, then record the refund here. Note: If the customer paid from an exchange, confirm their personal receiving wallet address first."
 msgstr ""
 
@@ -13379,7 +13533,11 @@ msgstr "Ez a termék elfogyott"
 msgid "This product won't appear on the event page on its own — buyers only see it as an add-on to the products it's attached to."
 msgstr "Ez a termék önmagában nem jelenik meg az esemény oldalán – a vásárlók csak azoknak a termékeknek a kiegészítőjeként látják, amelyekhez hozzá van rendelve."
 
-#: src/components/modals/PublishEventModal/index.tsx:127
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:121
+msgid "This QR Ph code has expired. Ganap only holds a code for 10 minutes."
+msgstr ""
+
+#: src/components/modals/PublishEventModal/index.tsx:132
 msgid "This recurring event has no dates yet, so there's nothing for attendees to book."
 msgstr "Ennek az ismétlődő eseménynek még nincsenek időpontjai, így a résztvevők nem tudnak foglalni."
 
@@ -13615,7 +13773,7 @@ msgstr "TikTok"
 msgid "Time"
 msgstr "Időpont"
 
-#: src/components/layouts/Checkout/index.tsx:339
+#: src/components/layouts/Checkout/index.tsx:346
 msgid "Time left"
 msgstr "Hátralévő idő"
 
@@ -13798,7 +13956,7 @@ msgstr "Túrák"
 msgid "Track account growth and performance by attribution source"
 msgstr "Kövesse nyomon a fióknövekedést és teljesítményt hozzárendelési forrás szerint"
 
-#: src/components/routes/organizer/Settings/index.tsx:76
+#: src/components/routes/organizer/Settings/index.tsx:77
 #: src/components/routes/organizer/Settings/Sections/TrackingPixelSettings/index.tsx:172
 msgid "Tracking & Analytics"
 msgstr "Követés és elemzés"
@@ -13815,7 +13973,11 @@ msgstr "Próbáljon meg más keresőkifejezést vagy szűrőt"
 msgid "Try adjusting your filters to see more dates."
 msgstr "Módosítsa a szűrőket, hogy több időpontot lásson."
 
-#: src/components/layouts/OrganizerRoom/index.tsx:487
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:129
+msgid "Try again"
+msgstr ""
+
+#: src/components/layouts/OrganizerRoom/index.tsx:488
 msgid "Try another category or city — or clear the filters and start again."
 msgstr ""
 
@@ -14051,18 +14213,18 @@ msgstr "legfeljebb {perDateAllocation} dátumonként"
 
 #: src/components/common/EventsDashboardStatusButtons/index.tsx:20
 #: src/components/common/EventStatusBadge/index.tsx:16
-#: src/components/layouts/OrganizerRoom/index.tsx:381
-#: src/components/layouts/OrganizerRoom/index.tsx:538
+#: src/components/layouts/OrganizerRoom/index.tsx:382
+#: src/components/layouts/OrganizerRoom/index.tsx:539
 #: src/components/routes/event/OccurrencesTab/index.tsx:513
 #: src/components/routes/organizer/Reports/EventsPerformanceReport/index.tsx:33
 msgid "Upcoming"
 msgstr "Közelgő"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:263
+#: src/components/layouts/OrganizerRoom/index.tsx:264
 msgid "upcoming date"
 msgstr ""
 
-#: src/components/layouts/OrganizerRoom/index.tsx:263
+#: src/components/layouts/OrganizerRoom/index.tsx:264
 msgid "upcoming dates"
 msgstr ""
 
@@ -14263,7 +14425,7 @@ msgstr "Cím használata"
 msgid "Used for borders, highlights, and QR code styling"
 msgstr "Határok, kiemelések és QR kód stílusához használva"
 
-#: src/components/common/WidgetEditor/index.tsx:219
+#: src/components/common/WidgetEditor/index.tsx:238
 msgid "Used on the button and selected tickets. Text colour adjusts itself."
 msgstr ""
 
@@ -14424,7 +14586,7 @@ msgstr "Ellenőrzés"
 msgid "Verification code"
 msgstr "Ellenőrző kód"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:75
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:77
 msgid "Verification email sent. Check your inbox."
 msgstr "Ellenőrző e-mail elküldve. Nézze meg a postaládáját."
 
@@ -14442,17 +14604,21 @@ msgstr ""
 #~ msgid "Verified accounts can send messages to attendees and manage email templates. Connecting Stripe verifies an account automatically."
 #~ msgstr "Az ellenőrzött fiókok üzeneteket küldhetnek a résztvevőknek és kezelhetik az e-mail sablonokat. A Stripe csatlakoztatása automatikusan ellenőrzi a fiókot."
 
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:150
+msgid "Verifies the payment notifications Ganap sends us"
+msgstr ""
+
 #: src/components/routes/welcome/index.tsx:212
 msgid "Verify Email"
 msgstr "E-mail ellenőrzése"
 
 #: src/components/layouts/Event/index.tsx:313
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:155
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:157
 #: src/components/routes/verify-email/index.tsx:52
 msgid "Verify your email"
 msgstr "Ellenőrizze e-mail címét"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:158
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:160
 msgid "Verify your email so attendees can receive tickets"
 msgstr "Erősítse meg az e-mail-címét, hogy a résztvevők megkaphassák a jegyeiket"
 
@@ -14472,7 +14638,7 @@ msgstr ""
 msgid "Vietnamese"
 msgstr "Vietnámi"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:358
+#: src/components/layouts/OrganizerRoom/index.tsx:359
 msgid "View"
 msgstr ""
 
@@ -14761,7 +14927,7 @@ msgstr "Javasolt méretek: 1950px x 650px, 3:1 arány, maximális fájlméret: 5
 msgid "We recommend dimensions of 400px by 400px, and a maximum file size of 5MB"
 msgstr "Javasolt méretek: 400px x 400px, maximális fájlméret: 5MB."
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:157
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:159
 msgid "We sent a verification link to {0}"
 msgstr "Ellenőrző hivatkozást küldtünk ide: {0}"
 
@@ -14837,12 +15003,17 @@ msgstr "Webhook-integrációk"
 msgid "Webhook Logs"
 msgstr "Webhook naplók"
 
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:149
+msgid "Webhook secret"
+msgstr ""
+
 #: src/components/modals/CreateOrganizerWebhookModal/index.tsx:61
 #: src/components/modals/CreateWebhookModal/index.tsx:61
 msgid "Webhook Signing Secret"
 msgstr "Webhook aláírási titok"
 
 #: src/components/forms/WebhookForm/index.tsx:144
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:156
 msgid "Webhook URL"
 msgstr "Webhook URL"
 
@@ -14903,7 +15074,7 @@ msgstr "Üdv a fedélzeten! Kérjük, jelentkezzen be a folytatáshoz."
 msgid "Welcome back"
 msgstr "Üdvözöljük újra"
 
-#: src/components/routes/event/EventDashboard/index.tsx:212
+#: src/components/routes/event/EventDashboard/index.tsx:215
 msgid "Welcome back{0} 👋"
 msgstr "Üdv újra, {0} 👋"
 
@@ -14943,7 +15114,7 @@ msgstr "Mely termékekre kell vonatkoznia ennek a kapacitásnak?"
 msgid "What time will you be arriving?"
 msgstr "Mikor érkezik?"
 
-#: src/components/common/WidgetEditor/index.tsx:170
+#: src/components/common/WidgetEditor/index.tsx:189
 msgid "What to embed"
 msgstr ""
 
@@ -14968,7 +15139,7 @@ msgstr ""
 msgid "WhatsApp"
 msgstr "WhatsApp"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:374
+#: src/components/layouts/OrganizerRoom/index.tsx:375
 msgid "When"
 msgstr ""
 
@@ -15064,7 +15235,7 @@ msgstr "Amikor az ügyfelek jegyeket vásárolnak, megrendeléseik itt fognak me
 msgid "When enabled, buyers can copy their own name and email onto all attendees at once. Turn this off to remove the \"All attendees\" option; buyers can still copy to the first attendee, and the rest must be entered individually."
 msgstr "Ha engedélyezve van, a vásárlók egyszerre másolhatják át nevüket és e-mail-címüket az összes résztvevőhöz. Kapcsolja ki, hogy eltávolítsa az \"Összes résztvevő\" lehetőséget; a vásárlók továbbra is átmásolhatják adataikat az első résztvevőhöz, a többit egyenként kell megadni."
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:206
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:220
 msgid "When enabled, invoices will be generated for ticket orders. Invoices will sent along with the order confirmation email. Attendees can also download their invoices from the order confirmation page."
 msgstr "Ha engedélyezve van, számlák készülnek a jegyrendelésekről. A számlákat a rendelés visszaigazoló e-maillel együtt küldjük el. A résztvevők a rendelés visszaigazoló oldaláról is letölthetik számláikat."
 
@@ -15084,7 +15255,7 @@ msgstr "Ha engedélyezve van, az új események marketing opt-in jelölőnégyze
 msgid "When enabled, no application fees will be charged on ticket sales. Use this for countries where application fees are not supported."
 msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:156
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:170
 msgid "When offline payments are enabled, users will be able to complete their orders and receive their tickets. Their tickets will clearly indicate the order is not paid, and the check-in tool will notify the check-in staff if an order requires payment."
 msgstr "Ha az offline fizetések engedélyezve vannak, a felhasználók befejezhetik megrendeléseiket és megkaphatják jegyeiket. Jegyükön egyértelműen fel lesz tüntetve, hogy a megrendelés nincs kifizetve, és a bejelentkezési eszköz értesíti a bejelentkezési személyzetet, ha egy megrendelés fizetést igényel."
 
@@ -15144,7 +15315,7 @@ msgstr ""
 #~ msgid "Widget Settings"
 #~ msgstr "Widget beállítások"
 
-#: src/components/common/WidgetEditor/index.tsx:298
+#: src/components/common/WidgetEditor/index.tsx:317
 msgid "WordPress"
 msgstr ""
 
@@ -15212,7 +15383,7 @@ msgstr "Igen"
 msgid "Yes - I have a valid EU VAT registration number"
 msgstr "Igen - Van érvényes EU ÁFA regisztrációs számom"
 
-#: src/components/layouts/Checkout/index.tsx:460
+#: src/components/layouts/Checkout/index.tsx:467
 msgid "Yes, cancel my order"
 msgstr "Igen, rendelés törlése"
 
@@ -15236,7 +15407,7 @@ msgstr "<0>{0}</0> megszemélyesítése ({1})"
 #~ msgid "You are issuing a partial refund. The customer will be refunded {0} {1}."
 #~ msgstr "Részleges visszatérítést bocsát ki. A vásárló {0} {1} összeget kap vissza."
 
-#: src/components/modals/RefundOrderModal/index.tsx:175
+#: src/components/modals/RefundOrderModal/index.tsx:183
 msgid "You are issuing a partial refund. The customer will be refunded {partialRefundAmount} {orderCurrency}."
 msgstr ""
 
@@ -15286,7 +15457,7 @@ msgstr "Nem törölheti ezt az árszintet, mert már eladtak termékeket ehhez a
 msgid "You cannot edit the role or status of the account owner."
 msgstr "Nem szerkesztheti a fióktulajdonos szerepét vagy állapotát."
 
-#: src/components/modals/RefundOrderModal/index.tsx:206
+#: src/components/modals/RefundOrderModal/index.tsx:214
 msgid "You cannot refund a manually created order."
 msgstr "Nem téríthet vissza manuálisan létrehozott megrendelést."
 
@@ -15310,7 +15481,7 @@ msgstr "Nincs függőben lévő e-mail cím módosítás."
 msgid "You have reached your messaging limit."
 msgstr "Elérte az üzenetküldési korlátot."
 
-#: src/components/layouts/Checkout/index.tsx:418
+#: src/components/layouts/Checkout/index.tsx:425
 msgid "You have run out of time to complete your order."
 msgstr "Kifutott az időből a megrendelés befejezéséhez."
 
@@ -15367,7 +15538,7 @@ msgstr "Ellenőriznie kell fiókja e-mail címét, mielőtt üzeneteket küldhet
 msgid "You receive"
 msgstr "Ön kap"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:158
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:172
 msgid "You will have to mark an order as paid manually. This can be done on the manage order page."
 msgstr "Manuálisan kell fizetettként megjelölnie egy megrendelést. Ez a megrendelés kezelése oldalon tehető meg."
 
@@ -15467,7 +15638,7 @@ msgstr "A bejelentkezési lista sikeresen létrehozva. Ossza meg az alábbi link
 msgid "Your checkout is held for you until"
 msgstr ""
 
-#: src/components/layouts/Checkout/index.tsx:445
+#: src/components/layouts/Checkout/index.tsx:452
 msgid "Your current order will be lost."
 msgstr "A jelenlegi rendelésed el fog veszni."
 
@@ -15519,7 +15690,7 @@ msgstr "A rendelés adatai frissültek. Megerősítő e-mailt küldtünk az új 
 msgid "Your order has been cancelled"
 msgstr "Az Ön megrendelése törölve lett."
 
-#: src/components/layouts/Checkout/index.tsx:213
+#: src/components/layouts/Checkout/index.tsx:127
 msgid "Your order has been cancelled."
 msgstr "A rendelésed törlésre került."
 
@@ -15568,7 +15739,7 @@ msgstr "Az Ön csomagja"
 msgid "Your public room address. Leave blank to derive it from the name."
 msgstr ""
 
-#: src/components/modals/RefundOrderModal/index.tsx:66
+#: src/components/modals/RefundOrderModal/index.tsx:68
 msgid "Your refund is processing."
 msgstr "Visszatérítése feldolgozás alatt áll."
 
@@ -15596,6 +15767,10 @@ msgstr "Jegyéhez:"
 msgid "Your ticket is still valid — no action is needed unless the new time doesn't work for you. Please reply to this email if you have any questions."
 msgstr "A jegye továbbra is érvényes – nincs teendője, hacsak az új időpont nem felel meg Önnek. Ha kérdése van, válaszoljon erre az e-mailre."
 
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:156
+msgid "Your tickets are issued automatically as soon as the payment arrives. Keep this page open."
+msgstr ""
+
 #: src/components/routes/product-widget/CollectInformation/index.tsx:379
 msgid "Your tickets have been confirmed."
 msgstr "A jegyei megerősítésre kerültek."
@@ -15612,7 +15787,7 @@ msgstr "Az ÁFA száma mentéskor lesz érvényesítve"
 msgid "Your waitlist offer has expired and we were unable to complete your order. Please rejoin the waitlist to be notified when more spots become available."
 msgstr "Várólista ajánlata lejárt és nem tudtuk teljesíteni rendelését. Kérjük, csatlakozzon újra a várólistához, hogy értesítést kapjon, amikor több hely szabadul fel."
 
-#: src/components/common/WidgetEditor/index.tsx:362
+#: src/components/common/WidgetEditor/index.tsx:381
 msgid "your-website.com"
 msgstr ""
 

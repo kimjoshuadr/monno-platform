@@ -153,7 +153,7 @@ msgstr "{chipTime}, ausverkauft"
 msgid "{chipTime}, Sold Out, waitlist available"
 msgstr "{chipTime}, Ausverkauft, Warteliste verfügbar"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:209
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:211
 msgid "{completedCount} of {totalCount} steps complete"
 msgstr "{completedCount} von {totalCount} Schritten abgeschlossen"
 
@@ -207,7 +207,7 @@ msgstr "{minutes} Minuten und {seconds} Sekunden"
 msgid "{organizerName}'s first event"
 msgstr "Erste Veranstaltung von {organizerName}"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:93
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:95
 msgid "{productCount} ticket types configured"
 msgstr "{productCount} Tickettypen konfiguriert"
 
@@ -240,7 +240,12 @@ msgstr "{totalCount} Ticketarten"
 msgid "{value}px"
 msgstr ""
 
-#: src/components/layouts/EventRoom/EventRoomChrome.tsx:171
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:144
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:151
+msgid "•••• saved"
+msgstr ""
+
+#: src/components/layouts/EventRoom/EventRoomChrome.tsx:172
 msgid "© 2026 monno. All rights reserved."
 msgstr ""
 
@@ -344,7 +349,7 @@ msgstr "1 Ticket"
 msgid "1 ticket type"
 msgstr "1 Ticketart"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:92
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:94
 msgid "1 ticket type configured"
 msgstr "1 Tickettyp konfiguriert"
 
@@ -418,7 +423,7 @@ msgstr "Ein Datumseingabefeld. Perfekt, um nach einem Geburtsdatum o.ä. zu frag
 msgid "A default {type} is automaticaly applied to all new products. You can override this on a per product basis."
 msgstr "Ein standardmäßiger {type} wird automatisch auf alle neuen Produkte angewendet. Sie können dies für jedes Produkt einzeln überschreiben."
 
-#: src/components/common/WidgetEditor/index.tsx:312
+#: src/components/common/WidgetEditor/index.tsx:331
 msgid "A drop-in component. Render <MonnoEmbed /> where it should appear."
 msgstr ""
 
@@ -430,7 +435,7 @@ msgstr "Eine Dropdown-Eingabe erlaubt nur eine Auswahl"
 msgid "A fee, like a booking fee or a service fee"
 msgstr "Eine Gebühr, beispielsweise eine Buchungsgebühr oder eine Servicegebühr"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:198
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:200
 msgid "A few quick steps and you're ready to start selling."
 msgstr "Nur wenige Schritte, dann können Sie mit dem Verkauf beginnen."
 
@@ -442,7 +447,7 @@ msgstr "Ein fester Betrag pro Produkt. Z.B., 0,50 $ pro Produkt"
 msgid "A grid of images, each with alt text."
 msgstr ""
 
-#: src/components/layouts/EventRoom/EventRoomChrome.tsx:152
+#: src/components/layouts/EventRoom/EventRoomChrome.tsx:153
 msgid "A home for events worth showing up for. Find what's on, save the rooms you like, and show up knowing exactly where to go."
 msgstr ""
 
@@ -529,7 +534,7 @@ msgstr "Abgebrochen"
 
 #: src/components/common/BlockBuilder/registry.ts:43
 #: src/components/layouts/EventHomepage/index.tsx:498
-#: src/components/layouts/OrganizerRoom/index.tsx:160
+#: src/components/layouts/OrganizerRoom/index.tsx:161
 msgid "About"
 msgstr "Über"
 
@@ -546,7 +551,7 @@ msgstr "Gebühr übernehmen"
 msgid "Absorb Fee"
 msgstr "Gebühr übernehmen"
 
-#: src/components/common/WidgetEditor/index.tsx:218
+#: src/components/common/WidgetEditor/index.tsx:237
 msgid "Accent"
 msgstr ""
 
@@ -563,9 +568,13 @@ msgstr "Alle akzeptieren"
 #~ msgid "Accept bank transfers, checks, or other offline payment methods"
 #~ msgstr "Akzeptieren Sie Banküberweisungen, Schecks oder andere Offline-Zahlungsmethoden"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:89
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:93
 msgid "Accept credit card payments with Stripe"
 msgstr "Akzeptieren Sie Kreditkartenzahlungen über Stripe"
+
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:112
+msgid "Accept GCash, Maya and QR Ph payments through your own Ganap project. Payments settle to your Ganap account."
+msgstr ""
 
 #: src/components/routes/auth/AcceptInvitation/index.tsx:87
 msgid "Accept invitation"
@@ -575,7 +584,7 @@ msgstr "Einladung annehmen"
 msgid "Accept Invitation"
 msgstr "Einladung annehmen"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:99
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:108
 msgid "Accept payment outside the platform (bank transfer, invoice, e-wallet) and mark orders as paid manually."
 msgstr ""
 
@@ -741,7 +750,7 @@ msgstr "Aktivität"
 msgid "Add {0} first"
 msgstr "Zuerst {0} hinzufügen"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:145
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:147
 msgid "Add a cover image"
 msgstr ""
 
@@ -753,7 +762,7 @@ msgstr ""
 msgid "Add a date"
 msgstr "Termin hinzufügen"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:136
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:138
 msgid "Add a description and venue so attendees know what to expect"
 msgstr "Fügen Sie eine Beschreibung und einen Veranstaltungsort hinzu, damit Teilnehmer wissen, was sie erwartet"
 
@@ -809,7 +818,7 @@ msgstr "Fügen Sie mindestens eine Uhrzeit hinzu"
 msgid "Add connection details for the online event."
 msgstr "Fügen Sie die Zugangsdaten für die Online-Veranstaltung hinzu."
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:149
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:151
 msgid "Add cover image"
 msgstr ""
 
@@ -821,7 +830,7 @@ msgstr "Fügen Sie benutzerdefinierte Fragen hinzu, um während des Bezahlvorgan
 msgid "Add Date"
 msgstr "Termin hinzufügen"
 
-#: src/components/modals/PublishEventModal/index.tsx:128
+#: src/components/modals/PublishEventModal/index.tsx:133
 msgid "Add dates"
 msgstr "Termine hinzufügen"
 
@@ -829,7 +838,7 @@ msgstr "Termine hinzufügen"
 msgid "Add Dates"
 msgstr "Termine hinzufügen"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:102
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:104
 msgid "Add dates and times for your recurring event"
 msgstr "Termine und Uhrzeiten für Ihre wiederkehrende Veranstaltung hinzufügen"
 
@@ -837,11 +846,11 @@ msgstr "Termine und Uhrzeiten für Ihre wiederkehrende Veranstaltung hinzufügen
 msgid "Add description"
 msgstr "Beschreibung hinzufügen"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:139
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:141
 msgid "Add details"
 msgstr "Details hinzufügen"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:135
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:137
 msgid "Add event details"
 msgstr "Veranstaltungsdetails hinzufügen"
 
@@ -849,7 +858,7 @@ msgstr "Veranstaltungsdetails hinzufügen"
 #~ msgid "Add image"
 #~ msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:168
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:182
 msgid "Add instructions for offline payments (e.g., bank transfer details, e-wallet details, payment deadlines)"
 msgstr ""
 
@@ -857,7 +866,7 @@ msgstr ""
 #~ msgid "Add instructions for offline payments (e.g., bank transfer details, where to send checks, payment deadlines)"
 #~ msgstr "Fügen Sie Anweisungen für Offline-Zahlungen hinzu (z. B. Überweisungsdetails, wo Schecks hingeschickt werden sollen, Zahlungsfristen)"
 
-#: src/components/common/WidgetEditor/index.tsx:291
+#: src/components/common/WidgetEditor/index.tsx:310
 msgid "Add it to your site"
 msgstr ""
 
@@ -913,9 +922,9 @@ msgstr "Teilnehmer trotzdem hinzufügen (Kapazität überschreiben)"
 msgid "Add this event to your calendar"
 msgstr "Fügen Sie dieses Event zu Ihrem Kalender hinzu"
 
-#: src/components/modals/PublishEventModal/index.tsx:116
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:89
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:95
+#: src/components/modals/PublishEventModal/index.tsx:121
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:91
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:97
 msgid "Add tickets"
 msgstr "Tickets hinzufügen"
 
@@ -978,7 +987,7 @@ msgstr "Zusätzliche Informationen"
 #: src/components/common/OrderDetails/index.tsx:116
 #: src/components/forms/QuestionForm/index.tsx:130
 #: src/components/modals/ManageOrderModal/index.tsx:163
-#: src/components/routes/organizer/Settings/index.tsx:46
+#: src/components/routes/organizer/Settings/index.tsx:47
 #: src/components/routes/organizer/Settings/Sections/AddressSettings/index.tsx:103
 msgid "Address"
 msgstr "Adresse"
@@ -1124,11 +1133,11 @@ msgstr "Alle Teilnehmer dieser Veranstaltung"
 msgid "All attendees of this occurrence"
 msgstr "Alle Teilnehmer dieses Termins"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:403
+#: src/components/layouts/OrganizerRoom/index.tsx:404
 msgid "All categories"
 msgstr ""
 
-#: src/components/layouts/OrganizerRoom/index.tsx:418
+#: src/components/layouts/OrganizerRoom/index.tsx:419
 msgid "All cities"
 msgstr ""
 
@@ -1207,7 +1216,7 @@ msgstr "Alle bevorstehenden Veranstaltungen"
 msgid "All users"
 msgstr "Alle Benutzer"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:181
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:195
 msgid "Allow attendees associated with unpaid orders to check in"
 msgstr "Erlauben Sie Teilnehmern, die mit unbezahlten Bestellungen verbunden sind, einzuchecken"
 
@@ -1249,7 +1258,7 @@ msgstr "Haben Sie bereits ein Konto? <0>{0}</0>"
 msgid "Already in"
 msgstr "Bereits vorhanden"
 
-#: src/components/modals/RefundOrderModal/index.tsx:106
+#: src/components/modals/RefundOrderModal/index.tsx:114
 msgid "Already Refunded"
 msgstr "Bereits erstattet"
 
@@ -1257,7 +1266,7 @@ msgstr "Bereits erstattet"
 msgid "Already use Stripe on another organizer? Reuse that connection."
 msgstr "Nutzen Sie Stripe bereits bei einem anderen Veranstalter? Verwenden Sie diese Verbindung erneut."
 
-#: src/components/modals/RefundOrderModal/index.tsx:164
+#: src/components/modals/RefundOrderModal/index.tsx:172
 msgid "Also cancel this order"
 msgstr "Diese Bestellung auch stornieren"
 
@@ -1385,7 +1394,7 @@ msgstr "Beim Checkout gegebene Antworten (z. B. Menüauswahl)"
 msgid "Any dates you've manually customized will be kept."
 msgstr "Manuell angepasste Termine bleiben erhalten."
 
-#: src/components/layouts/OrganizerRoom/index.tsx:433
+#: src/components/layouts/OrganizerRoom/index.tsx:434
 msgid "Any price"
 msgstr ""
 
@@ -1397,7 +1406,7 @@ msgstr "Alle Anfragen von Produktinhabern werden an diese E-Mail-Adresse gesende
 msgid "Any single date can differ: change its capacity in Edit Date, or a ticket's per-date quantity on that date's Products tab."
 msgstr "Jeder einzelne Termin kann abweichen: Ändern Sie seine Kapazität unter Termin bearbeiten oder die Menge pro Termin eines Tickets im Reiter Produkte dieses Termins."
 
-#: src/components/common/WidgetEditor/index.tsx:203
+#: src/components/common/WidgetEditor/index.tsx:222
 msgid "Appearance"
 msgstr "Erscheinungsbild"
 
@@ -1595,7 +1604,7 @@ msgstr "Sind Sie sicher, dass Sie diese Vorlage löschen möchten? Diese Aktion 
 msgid "Are you sure you want to delete this webhook?"
 msgstr "Bist du sicher, dass du diesen Webhook löschen möchtest?"
 
-#: src/components/layouts/Checkout/index.tsx:442
+#: src/components/layouts/Checkout/index.tsx:449
 msgid "Are you sure you want to leave?"
 msgstr "Möchten Sie wirklich gehen?"
 
@@ -1911,7 +1920,7 @@ msgstr "Verfügbar, sobald die Zahlung abgeschlossen ist"
 msgid "Available times on {dayName}"
 msgstr "Verfügbare Uhrzeiten am {dayName}"
 
-#: src/components/modals/RefundOrderModal/index.tsx:113
+#: src/components/modals/RefundOrderModal/index.tsx:121
 msgid "Available to Refund"
 msgstr "Zur Erstattung verfügbar"
 
@@ -1939,7 +1948,7 @@ msgstr "Zahlung ausstehend"
 
 #: src/components/layouts/CheckIn/AttendeeDetailSheet.tsx:117
 #: src/components/layouts/CheckIn/tabs/SearchTab.tsx:225
-#: src/components/layouts/Checkout/index.tsx:323
+#: src/components/layouts/Checkout/index.tsx:330
 #: src/components/routes/organizer/OrganizerDashboard/index.tsx:434
 msgid "Awaiting payment"
 msgstr "Zahlung ausstehend"
@@ -1980,8 +1989,8 @@ msgstr "Zurück zu Konten"
 msgid "Back to Event"
 msgstr "Zurück zum Event"
 
-#: src/components/layouts/Checkout/index.tsx:309
-#: src/components/layouts/Checkout/index.tsx:310
+#: src/components/layouts/Checkout/index.tsx:316
+#: src/components/layouts/Checkout/index.tsx:317
 msgid "Back to event page"
 msgstr "Zurück zur Veranstaltungsseite"
 
@@ -2054,7 +2063,7 @@ msgstr "Grundpreis"
 msgid "Based on the global sale period above, not per date"
 msgstr "Basiert auf dem globalen Verkaufszeitraum oben, nicht pro Termin"
 
-#: src/components/routes/organizer/Settings/index.tsx:34
+#: src/components/routes/organizer/Settings/index.tsx:35
 #: src/components/routes/organizer/Settings/Sections/BasicSettings/index.tsx:65
 msgid "Basic Information"
 msgstr "Grundinformationen"
@@ -2073,7 +2082,7 @@ msgstr "Da dieses Konto abgeschlossene Bestellungen hat, werden Transaktionsdate
 msgid "Billing Address"
 msgstr "Rechnungsadresse"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:191
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:205
 msgid "Billing Settings"
 msgstr "Rechnungseinstellungen"
 
@@ -2151,7 +2160,7 @@ msgstr "Firmenname"
 msgid "Button"
 msgstr ""
 
-#: src/components/common/WidgetEditor/index.tsx:246
+#: src/components/common/WidgetEditor/index.tsx:265
 #: src/components/routes/admin/Announcements/index.tsx:455
 #: src/components/routes/event/Settings/Sections/RegistrationSettings/index.tsx:126
 msgid "Button label"
@@ -2161,7 +2170,7 @@ msgstr "Button-Beschriftung"
 msgid "Button Label"
 msgstr "Schaltflächenbeschriftung"
 
-#: src/components/common/WidgetEditor/index.tsx:248
+#: src/components/common/WidgetEditor/index.tsx:267
 msgid "Button style"
 msgstr ""
 
@@ -2185,8 +2194,12 @@ msgstr "Käufer können diese beim Checkout zu ihrer Bestellung hinzufügen, wen
 #~ msgid "Buyers can now pay with crypto on your events."
 #~ msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:94
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:98
 msgid "Buyers pay in stablecoins on a hosted checkout. Funds settle to your wallet automatically, on-chain, once the payment confirms."
+msgstr ""
+
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:103
+msgid "Buyers scan a QR Ph code with GCash, Maya or their bank app. Payments settle to your own Ganap account."
 msgstr ""
 
 #: src/components/common/PlatformFeesSettings/index.tsx:235
@@ -2198,7 +2211,7 @@ msgid "By adding tracking pixels, you acknowledge that you and this platform are
 msgstr "Durch das Hinzufügen von Tracking-Pixeln bestätigen Sie, dass Sie und diese Plattform gemeinsam Verantwortliche für die erhobenen Daten sind. Sie sind dafür verantwortlich, eine rechtmäßige Grundlage für diese Verarbeitung gemäß den geltenden Datenschutzgesetzen (DSGVO, CCPA usw.) sicherzustellen."
 
 #: src/components/routes/product-widget/CollectInformation/index.tsx:762
-#: src/components/routes/product-widget/Payment/index.tsx:192
+#: src/components/routes/product-widget/Payment/index.tsx:232
 msgid "By continuing, you agree to the <0>{0} Terms of Service</0>"
 msgstr "Durch Fortfahren stimmen Sie den <0>{0} Nutzungsbedingungen</0> zu"
 
@@ -2219,12 +2232,12 @@ msgid "Calculation Type"
 msgstr "Berechnungstyp"
 
 #: src/components/common/WidgetEditor/index.tsx:55
-#: src/components/layouts/OrganizerRoom/index.tsx:367
+#: src/components/layouts/OrganizerRoom/index.tsx:368
 #: src/components/routes/event/OccurrencesTab/index.tsx:501
 msgid "Calendar"
 msgstr "Kalender"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:514
+#: src/components/layouts/OrganizerRoom/index.tsx:515
 msgid "Calendar tools"
 msgstr ""
 
@@ -2265,7 +2278,7 @@ msgstr "Check-in nicht möglich"
 #: src/components/forms/ProductForm/ProductDrawer.tsx:134
 #: src/components/modals/ManageAttendeeModal/index.tsx:184
 #: src/components/modals/ManageOrderModal/index.tsx:209
-#: src/components/modals/PublishEventModal/index.tsx:231
+#: src/components/modals/PublishEventModal/index.tsx:236
 #: src/components/routes/admin/DeletionRequests/index.tsx:178
 #: src/components/routes/event/messages.tsx:80
 #: src/components/routes/event/OccurrencesTab/index.tsx:532
@@ -2287,7 +2300,7 @@ msgstr "Abbrechen"
 msgid "Cancel {count} date(s)"
 msgstr "{count} Termin(e) absagen"
 
-#: src/components/modals/RefundOrderModal/index.tsx:165
+#: src/components/modals/RefundOrderModal/index.tsx:173
 msgid "Cancel all products and release them back to the pool"
 msgstr "Alle Produkte stornieren und in den Pool zurückgeben"
 
@@ -2412,7 +2425,7 @@ msgstr "Kapazitätsänderungen"
 msgid "Capacity Used"
 msgstr "Genutzte Kapazität"
 
-#: src/components/common/WidgetEditor/index.tsx:267
+#: src/components/common/WidgetEditor/index.tsx:286
 msgid "Cards"
 msgstr ""
 
@@ -2428,7 +2441,7 @@ msgstr "Kategorien helfen Ihnen, Ihre Produkte zu organisieren. Dieser Titel wir
 msgid "Categories reordered successfully."
 msgstr "Kategorien erfolgreich neu geordnet."
 
-#: src/components/layouts/OrganizerRoom/index.tsx:394
+#: src/components/layouts/OrganizerRoom/index.tsx:395
 #: src/components/routes/event/products.tsx:99
 #: src/components/routes/event/Settings/Sections/EventDetailsForm/index.tsx:107
 msgid "Category"
@@ -2505,7 +2518,7 @@ msgstr "Auschecken"
 msgid "Check out this event: {0}"
 msgstr "Schauen Sie sich diese Veranstaltung an: {0}"
 
-#: src/components/layouts/Checkout/index.tsx:357
+#: src/components/layouts/Checkout/index.tsx:364
 msgid "Check out this event!"
 msgstr "Schau dir dieses Event an!"
 
@@ -2650,9 +2663,17 @@ msgstr "Eingecheckt"
 msgid "Checkout"
 msgstr "Zur Kasse"
 
-#: src/components/layouts/Checkout/index.tsx:329
+#: src/components/layouts/Checkout/index.tsx:336
 msgid "Checkout · step {stepNumber} of {stepCount}"
 msgstr "Checkout · Schritt {stepNumber} von {stepCount}"
+
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:135
+msgid "Checkout project UUID"
+msgstr ""
+
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:142
+msgid "Checkout secret"
+msgstr ""
 
 #: src/components/routes/event/Settings/Sections/HomepageAndCheckoutSettings/index.tsx:84
 msgid "Checkout Settings"
@@ -2686,11 +2707,11 @@ msgstr "Wählen Sie eine Schriftart, die zu Ihrer Marke passt. Schriften werden 
 msgid "Choose an account"
 msgstr "Wähle einen Account"
 
-#: src/components/common/WidgetEditor/index.tsx:192
+#: src/components/common/WidgetEditor/index.tsx:211
 msgid "Choose an event"
 msgstr ""
 
-#: src/components/common/WidgetEditor/index.tsx:293
+#: src/components/common/WidgetEditor/index.tsx:312
 msgid "Choose an event to get the code."
 msgstr ""
 
@@ -2738,22 +2759,22 @@ msgstr "Wählen Sie, wer die Plattformgebühr zahlt. Dies hat keine Auswirkungen
 msgid "Circle"
 msgstr "Rang"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:266
+#: src/components/layouts/OrganizerRoom/index.tsx:267
 msgid "cities"
 msgstr ""
 
 #: src/components/layouts/EventRoom/EventRoomChrome.tsx:51
-#: src/components/layouts/OrganizerRoom/index.tsx:542
+#: src/components/layouts/OrganizerRoom/index.tsx:543
 msgid "Cities"
 msgstr ""
 
-#: src/components/layouts/OrganizerRoom/index.tsx:266
+#: src/components/layouts/OrganizerRoom/index.tsx:267
 msgid "city"
 msgstr ""
 
 #: src/components/common/CheckoutQuestion/index.tsx:162
 #: src/components/common/LocationPicker/index.tsx:249
-#: src/components/layouts/OrganizerRoom/index.tsx:409
+#: src/components/layouts/OrganizerRoom/index.tsx:410
 #: src/components/modals/LocationEditModal/index.tsx:148
 #: src/components/routes/product-widget/CollectInformation/index.tsx:575
 #: src/components/routes/product-widget/CollectInformation/index.tsx:576
@@ -2769,7 +2790,7 @@ msgstr "Kurs mit T-Shirt-Zusatz"
 msgid "Clear"
 msgstr "Zurücksetzen"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:450
+#: src/components/layouts/OrganizerRoom/index.tsx:451
 msgid "Clear all"
 msgstr ""
 
@@ -2777,7 +2798,7 @@ msgstr ""
 msgid "Clear day filter"
 msgstr ""
 
-#: src/components/layouts/OrganizerRoom/index.tsx:490
+#: src/components/layouts/OrganizerRoom/index.tsx:491
 msgid "Clear filters"
 msgstr ""
 
@@ -2793,7 +2814,7 @@ msgstr "Suche löschen"
 msgid "Clear Search Text"
 msgstr "Suchtext löschen"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:486
+#: src/components/layouts/OrganizerRoom/index.tsx:487
 msgid "Clear the day filter to see the rest of the calendar."
 msgstr ""
 
@@ -2831,13 +2852,13 @@ msgstr "schließen"
 #: src/components/layouts/EventRoom/index.tsx:605
 #: src/components/modals/JoinWaitlistModal/index.tsx:116
 #: src/components/modals/JoinWaitlistModal/index.tsx:143
-#: src/components/modals/RefundOrderModal/index.tsx:199
+#: src/components/modals/RefundOrderModal/index.tsx:207
 #: src/components/routes/event/OccurrencesTab/RecurrenceScheduleDrawer/index.tsx:873
 #: src/components/routes/product-widget/SelectProducts/index.tsx:967
 msgid "Close"
 msgstr "Schließen"
 
-#: src/components/layouts/EventRoom/EventRoomChrome.tsx:100
+#: src/components/layouts/EventRoom/EventRoomChrome.tsx:101
 msgid "Close menu"
 msgstr ""
 
@@ -2957,7 +2978,7 @@ msgid "Complete Order"
 msgstr "Bestellung abschließen"
 
 #: src/components/routes/product-widget/CollectInformation/index.tsx:371
-#: src/components/routes/product-widget/Payment/index.tsx:188
+#: src/components/routes/product-widget/Payment/index.tsx:228
 msgid "Complete Payment"
 msgstr "Jetzt bezahlen"
 
@@ -3170,6 +3191,10 @@ msgstr "Mit Stripe verbinden"
 #~ msgid "Connect your bank to receive ticket sales straight to your account"
 #~ msgstr "Verbinden Sie Ihre Bank, um Ticketeinnahmen direkt auf Ihr Konto zu erhalten"
 
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:121
+msgid "Connected"
+msgstr ""
+
 #: src/components/routes/organizer/Settings/Sections/PayoutsSettings/index.tsx:298
 msgid "Connected the wrong Stripe account? Disconnect and start over."
 msgstr "Falsches Stripe-Konto verbunden? Trennen Sie die Verbindung und beginnen Sie von vorn."
@@ -3190,7 +3215,7 @@ msgstr "Für Online-Veranstaltungen sind Verbindungsdetails erforderlich"
 
 #: src/components/common/WaitlistTable/index.tsx:152
 #: src/components/layouts/EventHomepage/index.tsx:703
-#: src/components/layouts/OrganizerRoom/index.tsx:277
+#: src/components/layouts/OrganizerRoom/index.tsx:278
 msgid "Contact"
 msgstr "Kontakt"
 
@@ -3218,7 +3243,7 @@ msgstr "Inhalt ist erforderlich"
 msgid "Continue"
 msgstr "Weitermachen"
 
-#: src/components/common/WidgetEditor/index.tsx:275
+#: src/components/common/WidgetEditor/index.tsx:294
 msgid "Continue button text"
 msgstr ""
 
@@ -3271,7 +3296,7 @@ msgstr "Cookie-Einstellungen"
 
 #: src/components/common/AttendeeTicket/index.tsx:188
 #: src/components/common/CopyButton/index.tsx:13
-#: src/components/common/WidgetEditor/index.tsx:443
+#: src/components/common/WidgetEditor/index.tsx:464
 #: src/components/modals/CheckInListSuccessModal/index.tsx:42
 #: src/components/modals/EventLiveCelebrationModal/index.tsx:75
 #: src/components/modals/ManageOrderModal/index.tsx:180
@@ -3298,7 +3323,7 @@ msgid "Copied!"
 msgstr "Kopiert!"
 
 #: src/components/common/CopyButton/index.tsx:13
-#: src/components/common/WidgetEditor/index.tsx:443
+#: src/components/common/WidgetEditor/index.tsx:464
 #: src/components/modals/CheckInListSuccessModal/index.tsx:42
 #: src/components/modals/EventLiveCelebrationModal/index.tsx:75
 #: src/components/modals/ManageOrderModal/index.tsx:180
@@ -3364,7 +3389,7 @@ msgstr "In die Zwischenablage kopieren"
 msgid "Copy URL"
 msgstr "URL kopieren"
 
-#: src/components/common/WidgetEditor/index.tsx:232
+#: src/components/common/WidgetEditor/index.tsx:251
 msgid "Corners"
 msgstr ""
 
@@ -3405,7 +3430,7 @@ msgstr "Termin konnte nicht gespeichert werden"
 msgid "Could not sign you in automatically. Opening the console — use \"Forgot password\" if you don't have your login."
 msgstr ""
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:76
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:78
 msgid "Couldn't send verification email. Please try again."
 msgstr "Bestätigungs-E-Mail konnte nicht gesendet werden. Bitte versuchen Sie es erneut."
 
@@ -3433,7 +3458,7 @@ msgstr ""
 msgid "Cover Image"
 msgstr "Titelbild"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:147
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:149
 msgid "Cover image added"
 msgstr "Titelbild hinzugefügt"
 
@@ -3497,6 +3522,10 @@ msgstr "Einen Promo-Code erstellen"
 #: src/components/modals/CreateCheckInListModal/index.tsx:71
 msgid "Create a Ticket"
 msgstr "Ticket erstellen"
+
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:157
+msgid "Create a Webhook project in Ganap and paste this URL"
+msgstr ""
 
 #: src/components/modals/CreateOrganizerModal/index.tsx:24
 msgid "Create additional organizers to manage separate brands, departments, or event series under one account. Each organizer has its own events, settings, and public page."
@@ -3577,8 +3606,8 @@ msgstr "Termin erstellen"
 msgid "Create discounts, access codes for hidden tickets, and special offers."
 msgstr "Erstellen Sie Rabatte, Zugangscodes für versteckte Tickets und Sonderangebote."
 
-#: src/components/layouts/EventRoom/EventRoomChrome.tsx:93
-#: src/components/layouts/EventRoom/EventRoomChrome.tsx:130
+#: src/components/layouts/EventRoom/EventRoomChrome.tsx:94
+#: src/components/layouts/EventRoom/EventRoomChrome.tsx:131
 #: src/components/routes/organizer/OrganizerDashboard/index.tsx:404
 msgid "Create event"
 msgstr "Veranstaltung erstellen"
@@ -3699,11 +3728,11 @@ msgstr "Ihr Veranstalterprofil wird erstellt, bitte warten"
 msgid "Crowd under red light"
 msgstr ""
 
-#: src/components/routes/product-widget/Payment/index.tsx:157
+#: src/components/routes/product-widget/Payment/index.tsx:185
 msgid "Crypto"
 msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:93
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:97
 msgid "Crypto (USDT / USDC)"
 msgstr ""
 
@@ -3715,11 +3744,11 @@ msgstr ""
 msgid "Crypto payments"
 msgstr ""
 
-#: src/components/routes/organizer/Settings/index.tsx:82
+#: src/components/routes/organizer/Settings/index.tsx:83
 msgid "Crypto Payments"
 msgstr ""
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:127
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:129
 msgid "Crypto payments active"
 msgstr ""
 
@@ -3814,7 +3843,7 @@ msgstr "Kunde"
 msgid "Customer link copied to clipboard"
 msgstr "Kundenlink in die Zwischenablage kopiert"
 
-#: src/components/modals/RefundOrderModal/index.tsx:158
+#: src/components/modals/RefundOrderModal/index.tsx:166
 msgid "Customer will receive an email confirming the refund"
 msgstr "Der Kunde erhält eine E-Mail zur Bestätigung der Erstattung"
 
@@ -3923,16 +3952,16 @@ msgstr "Gefahrenzone"
 #: src/components/routes/account/ManageAccount/sections/DangerZone/index.tsx:80
 #: src/components/routes/event/OccurrencesTab/OccurrenceEditModal/index.tsx:572
 #: src/components/routes/event/Settings/index.tsx:119
-#: src/components/routes/organizer/Settings/index.tsx:88
+#: src/components/routes/organizer/Settings/index.tsx:95
 msgid "Danger Zone"
 msgstr "Gefahrenzone"
 
 #: src/components/common/ThemeColorControls/index.tsx:93
-#: src/components/common/WidgetEditor/index.tsx:211
+#: src/components/common/WidgetEditor/index.tsx:230
 msgid "Dark"
 msgstr "Dunkel"
 
-#: src/components/common/WidgetEditor/index.tsx:354
+#: src/components/common/WidgetEditor/index.tsx:373
 msgid "Dark site"
 msgstr ""
 
@@ -4007,7 +4036,7 @@ msgstr "Termin wieder für den Verkauf geöffnet"
 msgid "Date updated successfully"
 msgstr "Termin erfolgreich aktualisiert"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:539
+#: src/components/layouts/OrganizerRoom/index.tsx:540
 #: src/components/routes/event/OccurrencesTab/RecurrenceScheduleDrawer/index.tsx:809
 #: src/components/routes/event/OccurrencesTab/RecurrenceScheduleDrawer/index.tsx:1094
 msgid "dates"
@@ -4017,7 +4046,7 @@ msgstr "Termine"
 msgid "Dates are managed per occurrence"
 msgstr "Termine werden einzeln verwaltet"
 
-#: src/components/common/WidgetEditor/index.tsx:269
+#: src/components/common/WidgetEditor/index.tsx:288
 msgid "Dates to show"
 msgstr ""
 
@@ -4236,7 +4265,7 @@ msgstr ""
 msgid "Description"
 msgstr "Beschreibung"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:137
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:139
 msgid "Description and venue added"
 msgstr "Beschreibung und Veranstaltungsort hinzugefügt"
 
@@ -4252,7 +4281,7 @@ msgstr "Alle abwählen"
 msgid "Design Elements"
 msgstr "Designelemente"
 
-#: src/components/common/WidgetEditor/index.tsx:345
+#: src/components/common/WidgetEditor/index.tsx:364
 msgid "Desktop"
 msgstr ""
 
@@ -4346,7 +4375,7 @@ msgstr "Schließen"
 msgid "Dismiss announcement"
 msgstr "Ankündigung ausblenden"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:185
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:187
 msgid "Dismiss setup checklist"
 msgstr "Einrichtungs-Checkliste ausblenden"
 
@@ -4374,7 +4403,7 @@ msgstr "Anzeigename"
 msgid "Displayed behind your page. We recommend 1280x720 or larger."
 msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:214
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:228
 msgid "Document Label"
 msgstr "Dokumentenbeschriftung"
 
@@ -4414,7 +4443,7 @@ msgstr "CSV herunterladen"
 msgid "Download invoice"
 msgstr "Rechnung herunterladen"
 
-#: src/components/layouts/Checkout/index.tsx:377
+#: src/components/layouts/Checkout/index.tsx:384
 msgid "Download Invoice"
 msgstr "Rechnung herunterladen"
 
@@ -4426,7 +4455,7 @@ msgstr "QR-Code herunterladen"
 msgid "Download sales, attendee, and financial reports for all completed orders."
 msgstr "Laden Sie Verkaufs-, Teilnehmer- und Finanzberichte für alle abgeschlossenen Bestellungen herunter."
 
-#: src/components/layouts/Checkout/index.tsx:187
+#: src/components/layouts/Checkout/index.tsx:230
 #: src/hooks/useOrderActions.tsx:76
 msgid "Downloading Invoice"
 msgstr "Rechnung wird heruntergeladen"
@@ -4823,7 +4852,7 @@ msgid "Email Preview"
 msgstr "E-Mail-Vorschau"
 
 #: src/components/common/EmailTemplateSettings/EmailTemplateSettingsBase.tsx:349
-#: src/components/routes/organizer/Settings/index.tsx:70
+#: src/components/routes/organizer/Settings/index.tsx:71
 msgid "Email Templates"
 msgstr "E-Mail-Vorlagen"
 
@@ -4831,7 +4860,7 @@ msgstr "E-Mail-Vorlagen"
 msgid "Email Verification Required"
 msgstr "E-Mail-Verifizierung erforderlich"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:159
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:161
 msgid "Email verified"
 msgstr "E-Mail bestätigt"
 
@@ -4848,7 +4877,7 @@ msgstr ""
 #~ msgid "Embed Code"
 #~ msgstr "Einbettungscode"
 
-#: src/components/common/WidgetEditor/index.tsx:392
+#: src/components/common/WidgetEditor/index.tsx:411
 msgid "Embed preview"
 msgstr ""
 
@@ -4856,7 +4885,7 @@ msgstr ""
 #~ msgid "Embed Script"
 #~ msgstr "Einbettungsskript"
 
-#: src/components/common/WidgetEditor/index.tsx:171
+#: src/components/common/WidgetEditor/index.tsx:190
 msgid "Embed type"
 msgstr ""
 
@@ -4876,7 +4905,7 @@ msgstr "Einbettbares Widget"
 msgid "Embedded content"
 msgstr ""
 
-#: src/components/common/WidgetEditor/index.tsx:163
+#: src/components/common/WidgetEditor/index.tsx:182
 #: src/components/layouts/Event/index.tsx:144
 #: src/components/layouts/OrganizerLayout/index.tsx:134
 msgid "Embeds"
@@ -4898,7 +4927,7 @@ msgstr "Teilnehmer-Selbstbedienung aktivieren"
 msgid "Enable attendee self-service by default"
 msgstr "Teilnehmer-Selbstbedienung standardmäßig aktivieren"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:205
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:219
 msgid "Enable Invoicing"
 msgstr "Rechnungsstellung aktivieren"
 
@@ -5039,6 +5068,10 @@ msgstr "Nachnamen eingeben"
 msgid "Enter new password"
 msgstr "Neues Passwort eingeben"
 
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:53
+msgid "Enter the checkout project UUID from Ganap"
+msgstr ""
+
 #: src/components/forms/AffiliateForm/index.tsx:39
 msgid "Enter unique affiliate code"
 msgstr "Eindeutigen Partnercode eingeben"
@@ -5082,7 +5115,7 @@ msgid "Entry"
 msgstr ""
 
 #: src/components/common/OrganizerWebhookTable/index.tsx:149
-#: src/components/layouts/Checkout/index.tsx:195
+#: src/components/layouts/Checkout/index.tsx:238
 #: src/hooks/useOrderActions.tsx:84
 msgid "Error"
 msgstr "Fehler"
@@ -5116,7 +5149,7 @@ msgstr "Notwendig"
 msgid "EUR"
 msgstr "EUR"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:440
+#: src/components/layouts/OrganizerRoom/index.tsx:441
 #: src/components/layouts/OrganizerRoom/RoomDayPanel.tsx:42
 #: src/components/layouts/OrganizerRoom/RoomMonthPicker.tsx:129
 #: src/components/layouts/OrganizerRoom/RoomMonthView.tsx:164
@@ -5125,7 +5158,7 @@ msgid "event"
 msgstr ""
 
 #: src/components/common/AdminOrdersTable/index.tsx:72
-#: src/components/common/WidgetEditor/index.tsx:191
+#: src/components/common/WidgetEditor/index.tsx:210
 #: src/components/routes/admin/Dashboard/index.tsx:282
 #: src/components/routes/admin/Dashboard/index.tsx:331
 #: src/components/routes/admin/Messages/index.tsx:163
@@ -5168,7 +5201,7 @@ msgstr "Veranstaltung als Spam bestätigt"
 msgid "Event Cover Image"
 msgstr "Veranstaltungs-Titelbild"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:195
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:197
 msgid "Event created"
 msgstr "Veranstaltung erstellt"
 
@@ -5191,7 +5224,7 @@ msgid "Event date display"
 msgstr "Anzeige des Veranstaltungsdatums"
 
 #: src/components/routes/account/ManageAccount/sections/EventDefaultsSettings/index.tsx:5
-#: src/components/routes/organizer/Settings/index.tsx:40
+#: src/components/routes/organizer/Settings/index.tsx:41
 #: src/components/routes/organizer/Settings/Sections/EventDefaults/index.tsx:73
 msgid "Event Defaults"
 msgstr "Ereignisstandards"
@@ -5263,7 +5296,7 @@ msgstr "Veranstaltungseinstellungen"
 #: src/components/common/EventCard/index.tsx:69
 #: src/components/common/StatusToggle/index.tsx:62
 #: src/components/layouts/Event/index.tsx:199
-#: src/components/modals/PublishEventModal/index.tsx:148
+#: src/components/modals/PublishEventModal/index.tsx:153
 msgid "Event status update failed. Please try again later"
 msgstr "Die Aktualisierung des Ereignisstatus ist fehlgeschlagen. Bitte versuchen Sie es später erneut"
 
@@ -5281,7 +5314,7 @@ msgstr "Veranstaltungstitel"
 msgid "Event Too New"
 msgstr "Event zu neu"
 
-#: src/components/routes/event/EventDashboard/index.tsx:277
+#: src/components/routes/event/EventDashboard/index.tsx:281
 msgid "Event totals"
 msgstr "Gesamtwerte der Veranstaltung"
 
@@ -5299,7 +5332,7 @@ msgstr "Veranstaltung aktualisiert"
 msgid "Event website"
 msgstr ""
 
-#: src/components/layouts/OrganizerRoom/index.tsx:440
+#: src/components/layouts/OrganizerRoom/index.tsx:441
 #: src/components/layouts/OrganizerRoom/RoomDayPanel.tsx:42
 #: src/components/layouts/OrganizerRoom/RoomMonthPicker.tsx:129
 #: src/components/layouts/OrganizerRoom/RoomMonthView.tsx:164
@@ -5429,7 +5462,7 @@ msgstr "Verfallsdatum"
 msgid "Export"
 msgstr "Export"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:557
+#: src/components/layouts/OrganizerRoom/index.tsx:558
 msgid "Export .ics"
 msgstr ""
 
@@ -5492,7 +5525,7 @@ msgstr "Fehlgeschlagen am"
 msgid "Failed Jobs"
 msgstr "Fehlgeschlagene Jobs"
 
-#: src/components/layouts/Checkout/index.tsx:210
+#: src/components/layouts/Checkout/index.tsx:124
 msgid "Failed to abandon order. Please try again."
 msgstr "Bestellung konnte nicht abgebrochen werden. Bitte versuchen Sie es erneut."
 
@@ -5607,7 +5640,7 @@ msgstr "Frage konnte nicht gelöscht werden"
 msgid "Failed to delete template"
 msgstr "Vorlage konnte nicht gelöscht werden"
 
-#: src/components/layouts/Checkout/index.tsx:196
+#: src/components/layouts/Checkout/index.tsx:239
 #: src/hooks/useOrderActions.tsx:85
 msgid "Failed to download invoice. Please try again."
 msgstr "Rechnung konnte nicht heruntergeladen werden. Bitte versuchen Sie es erneut."
@@ -5957,7 +5990,7 @@ msgstr "Erste 90 Tage"
 msgid "First attendee"
 msgstr "Ersten Teilnehmer"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:230
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:244
 msgid "First Invoice Number"
 msgstr "Erste Rechnungsnummer"
 
@@ -5997,7 +6030,7 @@ msgstr "Der Vorname muss zwischen 1 und 50 Zeichen lang sein"
 msgid "First Used"
 msgstr "Erstmals verwendet"
 
-#: src/components/common/WidgetEditor/index.tsx:284
+#: src/components/common/WidgetEditor/index.tsx:303
 msgid "Fit height to content"
 msgstr ""
 
@@ -6005,7 +6038,7 @@ msgstr ""
 msgid "Fitness"
 msgstr "Fitness"
 
-#: src/components/modals/PublishEventModal/index.tsx:221
+#: src/components/modals/PublishEventModal/index.tsx:226
 msgid "Fix issues to publish"
 msgstr "Beheben Sie die Probleme, um zu veröffentlichen"
 
@@ -6108,7 +6141,7 @@ msgstr "Vierter"
 #: src/components/layouts/EventRoom/index.tsx:540
 #: src/components/layouts/EventRoom/index.tsx:617
 #: src/components/layouts/EventRoom/index.tsx:741
-#: src/components/layouts/OrganizerRoom/index.tsx:434
+#: src/components/layouts/OrganizerRoom/index.tsx:435
 #: src/components/routes/product-widget/SelectProducts/Prices/Tiered/index.tsx:157
 #: src/components/routes/product-widget/SelectProducts/Prices/Tiered/index.tsx:228
 msgid "Free"
@@ -6165,7 +6198,7 @@ msgstr "Volle Datenhoheit"
 msgid "Full event"
 msgstr "Gesamte Veranstaltung"
 
-#: src/components/modals/RefundOrderModal/index.tsx:130
+#: src/components/modals/RefundOrderModal/index.tsx:138
 msgid "Full refund"
 msgstr "Vollständige Erstattung"
 
@@ -6184,6 +6217,58 @@ msgstr "Zukünftige Termine werden kopiert, die Kapazität wird auf null zurück
 #: src/components/common/BlockBuilder/registry.ts:125
 #: src/components/layouts/HomepageBlocks/index.tsx:89
 msgid "Gallery"
+msgstr ""
+
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:111
+msgid "Ganap"
+msgstr ""
+
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:102
+msgid "Ganap (GCash, Maya, QR Ph)"
+msgstr ""
+
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:99
+msgid "Ganap account removed."
+msgstr ""
+
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:58
+msgid "Ganap checkout could not be started. Please try again or pick another payment method."
+msgstr ""
+
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:172
+msgid "Ganap documentation"
+msgstr ""
+
+#: src/components/modals/RefundOrderModal/index.tsx:101
+msgid "Ganap has no refund API — refund the buyer in your Ganap dashboard or directly; this records the refund here."
+msgstr ""
+
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:151
+msgid "Ganap only handles Philippine pesos, and this event is priced in {eventCurrency}. Buyers will not be offered Ganap until the event currency is PHP."
+msgstr ""
+
+#: src/components/routes/organizer/Settings/index.tsx:89
+msgid "Ganap Payments"
+msgstr ""
+
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:129
+msgid "Ganap payments active"
+msgstr ""
+
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:103
+msgid "Ganap payments are not available for this event."
+msgstr ""
+
+#: src/components/modals/RefundOrderModal/index.tsx:67
+msgid "Ganap refund recorded successfully."
+msgstr ""
+
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:86
+msgid "Ganap settings saved."
+msgstr ""
+
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:125
+msgid "Ganap stays hidden at checkout until the project UUID and both secrets are saved."
 msgstr ""
 
 #: src/components/routes/organizer/Settings/Sections/PayRamSettings/index.tsx:231
@@ -6236,7 +6321,7 @@ msgid "Get started"
 msgstr "Erste Schritte"
 
 #: src/components/common/WidgetEditor/index.tsx:93
-#: src/components/common/WidgetEditor/index.tsx:424
+#: src/components/common/WidgetEditor/index.tsx:445
 #: src/components/layouts/EventRoom/index.tsx:213
 #: src/components/routes/embed/EventCard.tsx:68
 msgid "Get tickets"
@@ -6253,7 +6338,7 @@ msgstr "Tickets erhalten"
 #~ msgid "Get Tickets Button Text"
 #~ msgstr "Text für „Tickets erhalten“-Schaltfläche"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:206
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:208
 msgid "Get your event ready"
 msgstr "Bereiten Sie Ihre Veranstaltung vor"
 
@@ -6412,7 +6497,7 @@ msgstr ""
 msgid "Hero band"
 msgstr ""
 
-#: src/components/routes/event/EventDashboard/index.tsx:218
+#: src/components/routes/event/EventDashboard/index.tsx:221
 msgid "Hi {0} 👋"
 msgstr "Hallo {0} 👋"
 
@@ -6636,7 +6721,7 @@ msgstr ""
 msgid "How VAT is applied to the platform fees we charge you."
 msgstr "Wie die Mehrwertsteuer auf die von uns berechneten Plattformgebühren angewendet wird."
 
-#: src/components/common/WidgetEditor/index.tsx:297
+#: src/components/common/WidgetEditor/index.tsx:316
 msgid "HTML"
 msgstr ""
 
@@ -6696,7 +6781,7 @@ msgstr "Wenn leer, wird die Adresse verwendet, um einen Google Maps-Link zu erst
 msgid "If checked, this category will be hidden from the public."
 msgstr "Wenn aktiviert, wird diese Kategorie öffentlich nicht angezeigt."
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:182
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:196
 msgid "If enabled, check-in staff can either mark attendees as checked in or mark the order as paid and check in the attendees. If disabled, attendees associated with unpaid orders cannot be checked in."
 msgstr "Wenn aktiviert, kann das Check-in-Personal Teilnehmer entweder als eingecheckt markieren oder die Bestellung als bezahlt markieren und die Teilnehmer einchecken. Wenn deaktiviert, können Teilnehmer mit unbezahlten Bestellungen nicht eingecheckt werden."
 
@@ -6740,7 +6825,7 @@ msgstr "Bild-URL"
 msgid "Images"
 msgstr "Bilder"
 
-#: src/components/routes/organizer/Settings/index.tsx:52
+#: src/components/routes/organizer/Settings/index.tsx:53
 msgid "Images & Branding"
 msgstr ""
 
@@ -6797,7 +6882,7 @@ msgstr "Vor Ort – Veranstaltungsort festlegen"
 msgid "In progress"
 msgstr "Läuft gerade"
 
-#: src/components/common/WidgetEditor/index.tsx:308
+#: src/components/common/WidgetEditor/index.tsx:327
 msgid "In the block editor add a \"Custom HTML\" block and paste this. Nothing to install."
 msgstr ""
 
@@ -6968,20 +7053,20 @@ msgstr "Eingeladen"
 msgid "Invoice"
 msgstr "Rechnung"
 
-#: src/components/layouts/Checkout/index.tsx:192
+#: src/components/layouts/Checkout/index.tsx:235
 #: src/hooks/useOrderActions.tsx:81
 msgid "Invoice downloaded successfully"
 msgstr "Rechnung erfolgreich heruntergeladen"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:276
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:290
 msgid "Invoice Notes"
 msgstr "Rechnungsnotizen"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:221
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:235
 msgid "Invoice Numbering"
 msgstr "Rechnungsnummerierung"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:201
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:215
 msgid "Invoice Settings"
 msgstr "Rechnungseinstellungen"
 
@@ -6997,7 +7082,7 @@ msgstr ""
 msgid "It happens on more than one date"
 msgstr "Sie findet an mehreren Terminen statt"
 
-#: src/components/layouts/ProductWidget/index.tsx:75
+#: src/components/layouts/ProductWidget/index.tsx:85
 msgid "It may have been unpublished or removed. Please check the link and try again."
 msgstr "Möglicherweise wurde sie zurückgezogen oder entfernt. Bitte prüfen Sie den Link und versuchen Sie es erneut."
 
@@ -7087,6 +7172,10 @@ msgstr "gerade eben"
 #: src/components/routes/event/EventDashboard/NextOccurrenceHero/index.tsx:161
 msgid "Just wrapped"
 msgstr "Gerade beendet"
+
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:102
+msgid "Keep"
+msgstr ""
 
 #: src/components/routes/organizer/Settings/Sections/PayoutsSettings/index.tsx:120
 msgid "Keep connection"
@@ -7247,7 +7336,7 @@ msgstr "Später"
 msgid "Latest check-ins"
 msgstr "Neueste Check-ins"
 
-#: src/components/common/WidgetEditor/index.tsx:261
+#: src/components/common/WidgetEditor/index.tsx:280
 msgid "Layout"
 msgstr ""
 
@@ -7255,7 +7344,11 @@ msgstr ""
 msgid "Leave “from” as today to start right away."
 msgstr "Lassen Sie „Vom“ auf heute, um sofort zu starten."
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:215
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:165
+msgid "Leave a secret blank to keep the one already saved."
+msgstr ""
+
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:229
 msgid "Leave blank to use the default word \"Invoice\""
 msgstr "Leer lassen, um das Standardwort \"Rechnung\" zu verwenden"
 
@@ -7288,11 +7381,11 @@ msgid "Library"
 msgstr "Bibliothek"
 
 #: src/components/common/ThemeColorControls/index.tsx:84
-#: src/components/common/WidgetEditor/index.tsx:210
+#: src/components/common/WidgetEditor/index.tsx:229
 msgid "Light"
 msgstr "Hell"
 
-#: src/components/common/WidgetEditor/index.tsx:354
+#: src/components/common/WidgetEditor/index.tsx:373
 msgid "Light site"
 msgstr ""
 
@@ -7310,7 +7403,7 @@ msgid "Lineup"
 msgstr ""
 
 #: src/components/common/BlockBuilder/index.tsx:436
-#: src/components/common/WidgetEditor/index.tsx:300
+#: src/components/common/WidgetEditor/index.tsx:319
 msgid "Link"
 msgstr ""
 
@@ -7334,8 +7427,8 @@ msgstr "LinkedIn"
 msgid "Links Allowed"
 msgstr "Links erlaubt"
 
-#: src/components/common/WidgetEditor/index.tsx:267
-#: src/components/layouts/OrganizerRoom/index.tsx:367
+#: src/components/common/WidgetEditor/index.tsx:286
+#: src/components/layouts/OrganizerRoom/index.tsx:368
 #: src/components/routes/event/OccurrencesTab/index.tsx:500
 msgid "List"
 msgstr "Liste"
@@ -7343,7 +7436,7 @@ msgstr "Liste"
 #: src/components/common/EventCard/index.tsx:89
 #: src/components/layouts/Event/index.tsx:225
 #: src/components/layouts/OrganizerLayout/index.tsx:239
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:113
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:115
 msgid "Live"
 msgstr "Live"
 
@@ -7475,11 +7568,11 @@ msgstr "Meine Tickets nachschlagen"
 msgid "Main Office"
 msgstr "Hauptbüro"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:194
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:208
 msgid "Make billing address mandatory during checkout"
 msgstr "Rechnungsadresse beim Checkout erforderlich machen"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:112
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:114
 msgid "Make it visible so people can buy tickets"
 msgstr "Machen Sie sie sichtbar, damit Tickets gekauft werden können"
 
@@ -7525,7 +7618,7 @@ msgstr "In Stripe verwalten"
 msgid "Manage order"
 msgstr "Bestellung verwalten"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:107
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:116
 msgid "Manage payment and invoicing settings for this event."
 msgstr "Zahlungs- und Rechnungseinstellungen für diese Veranstaltung verwalten."
 
@@ -7533,7 +7626,7 @@ msgstr "Zahlungs- und Rechnungseinstellungen für diese Veranstaltung verwalten.
 msgid "Manage Profile"
 msgstr "Profil verwalten"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:105
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:107
 #: src/components/routes/event/Settings/Sections/EventDetailsForm/index.tsx:134
 msgid "Manage schedule"
 msgstr "Terminplan verwalten"
@@ -7596,7 +7689,7 @@ msgstr "Als bezahlt markieren"
 msgid "Mark as validated (admin override)"
 msgstr "Als geprüft markieren (Admin-Überschreibung)"
 
-#: src/components/common/WidgetEditor/index.tsx:212
+#: src/components/common/WidgetEditor/index.tsx:231
 msgid "Match visitor"
 msgstr ""
 
@@ -7736,8 +7829,8 @@ msgstr "Verschiedene Einstellungen"
 msgid "mixed"
 msgstr "gemischt"
 
-#: src/components/common/WidgetEditor/index.tsx:346
-#: src/components/layouts/EventRoom/EventRoomChrome.tsx:123
+#: src/components/common/WidgetEditor/index.tsx:365
+#: src/components/layouts/EventRoom/EventRoomChrome.tsx:124
 msgid "Mobile"
 msgstr ""
 
@@ -7819,7 +7912,7 @@ msgstr "Monatlich"
 msgid "months"
 msgstr "Monate"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:504
+#: src/components/layouts/OrganizerRoom/index.tsx:505
 #: src/components/layouts/OrganizerRoom/RoomMonthView.tsx:141
 #: src/components/routes/event/OccurrencesTab/CalendarView/index.tsx:270
 msgid "more"
@@ -7992,8 +8085,8 @@ msgstr "Nächster Monat"
 msgid "Next occurrence"
 msgstr "Nächster Termin"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:333
-#: src/components/layouts/OrganizerRoom/index.tsx:546
+#: src/components/layouts/OrganizerRoom/index.tsx:334
+#: src/components/layouts/OrganizerRoom/index.tsx:547
 msgid "Next up"
 msgstr ""
 
@@ -8010,7 +8103,7 @@ msgstr "Weiter: Zahlung"
 #~ msgstr ""
 
 #: src/components/routes/product-widget/CollectInformation/index.tsx:438
-#: src/components/routes/product-widget/Payment/index.tsx:110
+#: src/components/routes/product-widget/Payment/index.tsx:132
 msgid "Next: review your order"
 msgstr "Weiter: Bestellung prüfen"
 
@@ -8151,7 +8244,7 @@ msgstr "Keine Termine entsprechen Ihren Filtern"
 msgid "No dates match your search"
 msgstr "Keine Termine entsprechen Ihrer Suche"
 
-#: src/components/modals/PublishEventModal/index.tsx:126
+#: src/components/modals/PublishEventModal/index.tsx:131
 msgid "No dates scheduled"
 msgstr "Keine Termine geplant"
 
@@ -8276,7 +8369,7 @@ msgstr "Keine bezahlten Bestellungen"
 #~ msgid "No past events"
 #~ msgstr "Keine vergangenen Veranstaltungen"
 
-#: src/components/routes/product-widget/Payment/index.tsx:101
+#: src/components/routes/product-widget/Payment/index.tsx:123
 msgid "No payment methods are currently available. Please contact the event organizer for assistance."
 msgstr "Derzeit sind keine Zahlungsmethoden verfügbar. Bitte wenden Sie sich an den Veranstalter, um Unterstützung zu erhalten."
 
@@ -8376,7 +8469,7 @@ msgstr "Es wurden keine Steuern oder Gebühren hinzugefügt."
 msgid "No Tickets Found"
 msgstr "Keine Tickets gefunden"
 
-#: src/components/modals/PublishEventModal/index.tsx:114
+#: src/components/modals/PublishEventModal/index.tsx:119
 msgid "No tickets to sell"
 msgstr "Keine Tickets zum Verkauf"
 
@@ -8418,11 +8511,11 @@ msgstr "Für diesen Endpunkt wurden noch keine Webhook-Ereignisse aufgezeichnet.
 msgid "No Webhooks"
 msgstr "Keine Webhooks"
 
-#: src/components/common/WidgetEditor/index.tsx:316
+#: src/components/common/WidgetEditor/index.tsx:335
 msgid "No website? Share the page — or print the QR code."
 msgstr ""
 
-#: src/components/layouts/Checkout/index.tsx:452
+#: src/components/layouts/Checkout/index.tsx:459
 msgid "No, keep me here"
 msgstr "Nein, hier bleiben"
 
@@ -8464,9 +8557,9 @@ msgstr "Nicht eingecheckt"
 msgid "Not Checked In"
 msgstr "Nicht Eingecheckt"
 
-#: src/components/routes/organizer/Settings/Sections/PayRamSettings/index.tsx:233
-#~ msgid "Not configured"
-#~ msgstr ""
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:121
+msgid "Not configured"
+msgstr ""
 
 #: src/components/common/CapacityHelp/index.tsx:65
 msgid "Not counted"
@@ -8492,11 +8585,11 @@ msgstr "Noch nicht im Verkauf"
 msgid "Notes"
 msgstr "Notizen"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:483
+#: src/components/layouts/OrganizerRoom/index.tsx:484
 msgid "Nothing matches that yet"
 msgstr ""
 
-#: src/components/layouts/OrganizerRoom/index.tsx:483
+#: src/components/layouts/OrganizerRoom/index.tsx:484
 msgid "Nothing on that day"
 msgstr ""
 
@@ -8528,11 +8621,11 @@ msgstr "November"
 msgid "Number of dates to create"
 msgstr "Anzahl der zu erstellenden Termine"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:241
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:255
 msgid "Number of days allowed for payment (leave blank to omit payment terms from invoices)"
 msgstr "Anzahl der für die Zahlung zulässigen Tage (leer lassen, um Zahlungsbedingungen auf Rechnungen wegzulassen)"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:223
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:237
 msgid "Number Prefix"
 msgstr "Nummernpräfix"
 
@@ -8588,7 +8681,7 @@ msgstr "jedes Monats"
 msgid "Off"
 msgstr "Aus"
 
-#: src/components/common/WidgetEditor/index.tsx:285
+#: src/components/common/WidgetEditor/index.tsx:304
 msgid "Off: the embed fills the height of its container."
 msgstr ""
 
@@ -8625,19 +8718,19 @@ msgstr "Angebote verfallen nach {timeoutHours} Stunden."
 #: src/components/common/OrdersTable/index.tsx:300
 #: src/components/layouts/CheckIn/index.tsx:573
 #: src/components/layouts/CheckIn/index.tsx:575
-#: src/components/routes/product-widget/Payment/index.tsx:168
+#: src/components/routes/product-widget/Payment/index.tsx:207
 msgid "Offline"
 msgstr "Offline"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:160
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:174
 msgid "Offline orders are not reflected in event statistics until the order is marked as paid."
 msgstr "Offline-Bestellungen werden in der Veranstaltungsstatistik erst berücksichtigt, wenn die Bestellung als bezahlt markiert wurde."
 
-#: src/components/routes/product-widget/Payment/index.tsx:91
+#: src/components/routes/product-widget/Payment/index.tsx:113
 msgid "Offline payment failed. Please try again or contact the event organizer."
 msgstr "Offline-Zahlung fehlgeschlagen. Bitte versuchen Sie es erneut oder kontaktieren Sie den Veranstalter."
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:166
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:180
 msgid "Offline Payment Instructions"
 msgstr "Offline-Zahlungsanweisungen"
 
@@ -8645,11 +8738,11 @@ msgstr "Offline-Zahlungsanweisungen"
 #~ msgid "Offline Payments"
 #~ msgstr "Offline-Zahlungen"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:154
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:168
 msgid "Offline Payments Information"
 msgstr "Informationen zu Offline-Zahlungen"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:149
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:163
 msgid "Offline Payments Settings"
 msgstr "Einstellungen für Offline-Zahlungen"
 
@@ -8739,7 +8832,7 @@ msgstr "Laufend"
 #: src/components/routes/product-widget/OccurrenceSelector/index.tsx:122
 #: src/components/routes/product-widget/OccurrenceSelector/index.tsx:248
 #: src/components/routes/product-widget/OccurrenceSelector/index.tsx:346
-#: src/components/routes/product-widget/Payment/index.tsx:146
+#: src/components/routes/product-widget/Payment/index.tsx:174
 msgid "Online"
 msgstr "Online"
 
@@ -8763,7 +8856,7 @@ msgstr "Online & vor Ort – siehe Terminplan"
 #~ msgid "Online card payments are unavailable in this region. Take payment outside the platform and mark each order as paid once the money arrives. Add your payment instructions below so buyers know how to pay."
 #~ msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:116
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:125
 msgid "Online card payments are unavailable in this region. You can accept crypto payments directly, or take payment outside the platform and mark each order as paid once the money arrives — add your payment instructions below so buyers know how to pay."
 msgstr ""
 
@@ -8866,7 +8959,7 @@ msgstr "Check-In öffnen"
 msgid "Open Check-In Page"
 msgstr "Check-In-Seite öffnen"
 
-#: src/components/layouts/EventRoom/EventRoomChrome.tsx:100
+#: src/components/layouts/EventRoom/EventRoomChrome.tsx:101
 msgid "Open menu"
 msgstr ""
 
@@ -8874,7 +8967,7 @@ msgstr ""
 msgid "Open occurrence"
 msgstr "Termin öffnen"
 
-#: src/components/common/WidgetEditor/index.tsx:325
+#: src/components/common/WidgetEditor/index.tsx:344
 msgid "Open page"
 msgstr ""
 
@@ -8882,11 +8975,15 @@ msgstr ""
 msgid "Open sidebar"
 msgstr "Seitenleiste öffnen"
 
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:149
+msgid "Open test payment page"
+msgstr ""
+
 #: src/components/forms/QuestionForm/index.tsx:45
 msgid "Option {i}"
 msgstr "Option {i}"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:277
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:291
 msgid "Optional additional information to appear on all invoices (e.g., payment terms, late payment fees, return policy)"
 msgstr "Optionale zusätzliche Informationen, die auf allen Rechnungen erscheinen (z. B. Zahlungsbedingungen, Gebühren für verspätete Zahlungen, Rückgaberichtlinien)"
 
@@ -8898,7 +8995,7 @@ msgstr "Optionale Handlungsaufforderung"
 msgid "Optional nickname shown in pickers, e.g. \"HQ Conference Room\""
 msgstr "Optionaler Name für die Auswahl, z. B. \"HQ-Konferenzraum\""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:224
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:238
 msgid "Optional prefix for invoice numbers (e.g., INV-)"
 msgstr "Optionales Präfix für Rechnungsnummern (z. B. INV-)"
 
@@ -8922,7 +9019,7 @@ msgstr "oder"
 msgid "or add a single date"
 msgstr "oder einzelnen Termin hinzufügen"
 
-#: src/components/modals/PublishEventModal/index.tsx:104
+#: src/components/modals/PublishEventModal/index.tsx:109
 msgid "Or configure payment methods in Event Settings"
 msgstr ""
 
@@ -8963,7 +9060,7 @@ msgstr "Bestellung storniert"
 msgid "Order Cancelled"
 msgstr "Bestellung storniert"
 
-#: src/components/layouts/Checkout/index.tsx:323
+#: src/components/layouts/Checkout/index.tsx:330
 #: src/components/routes/product-widget/CollectInformation/index.tsx:378
 #: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:387
 msgid "Order complete"
@@ -9077,7 +9174,7 @@ msgstr "Bestellübersicht"
 msgid "Order timeout"
 msgstr "Bestell-Timeout"
 
-#: src/components/modals/RefundOrderModal/index.tsx:99
+#: src/components/modals/RefundOrderModal/index.tsx:107
 msgid "Order Total"
 msgstr "Bestellsumme"
 
@@ -9135,16 +9232,16 @@ msgstr "Bestellungen:"
 msgid "Organic Accounts"
 msgstr "Organische Konten"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:259
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:273
 msgid "Organization Address"
 msgstr "Organisationsadresse"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:250
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:264
 msgid "Organization Details"
 msgstr "Organisationsdetails"
 
 #: src/components/forms/OrganizerForm/index.tsx:28
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:252
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:266
 msgid "Organization Name"
 msgstr "Organisationsname"
 
@@ -9194,7 +9291,7 @@ msgstr "Veranstalter nicht gefunden"
 msgid "Organizer restored successfully"
 msgstr "Veranstalter erfolgreich wiederhergestellt"
 
-#: src/components/routes/organizer/Settings/index.tsx:168
+#: src/components/routes/organizer/Settings/index.tsx:175
 msgid "Organizer Settings"
 msgstr "Veranstaltereinstellungen"
 
@@ -9242,7 +9339,7 @@ msgstr "Outdoor"
 msgid "Outgoing Messages"
 msgstr "Ausgehende Nachrichten"
 
-#: src/components/common/WidgetEditor/index.tsx:254
+#: src/components/common/WidgetEditor/index.tsx:273
 msgid "Outline"
 msgstr ""
 
@@ -9303,7 +9400,7 @@ msgid "paid"
 msgstr "bezahlt"
 
 #: src/components/forms/ProductForm/index.tsx:288
-#: src/components/layouts/OrganizerRoom/index.tsx:435
+#: src/components/layouts/OrganizerRoom/index.tsx:436
 #: src/components/routes/organizer/OrganizerDashboard/index.tsx:431
 msgid "Paid"
 msgstr "Bezahlt"
@@ -9316,7 +9413,7 @@ msgstr "Bezahlte Konten"
 msgid "paid by you"
 msgstr ""
 
-#: src/components/modals/RefundOrderModal/index.tsx:130
+#: src/components/modals/RefundOrderModal/index.tsx:138
 msgid "Partial refund"
 msgstr "Teilerstattung"
 
@@ -9370,7 +9467,7 @@ msgstr "Passwort erfolgreich zurückgesetzt. Bitte melden Sie sich mit Ihrem neu
 msgid "Passwords are not the same"
 msgstr "Passwörter sind nicht gleich"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:389
+#: src/components/layouts/OrganizerRoom/index.tsx:390
 #: src/components/routes/event/OccurrencesTab/index.tsx:514
 #: src/components/routes/organizer/Reports/EventsPerformanceReport/index.tsx:30
 msgid "Past"
@@ -9392,7 +9489,7 @@ msgstr "Überfällig"
 msgid "Paste URL"
 msgstr "URL einfügen"
 
-#: src/components/common/WidgetEditor/index.tsx:304
+#: src/components/common/WidgetEditor/index.tsx:323
 msgid "Paste where the embed should appear. The script line can go once in your page's <head>."
 msgstr ""
 
@@ -9409,11 +9506,11 @@ msgstr "patrick@acme.com"
 msgid "Paused"
 msgstr "Pausiert"
 
-#: src/components/routes/product-widget/Payment/index.tsx:186
+#: src/components/routes/product-widget/Payment/index.tsx:226
 msgid "Pay"
 msgstr "Bezahlen"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:98
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:107
 msgid "Pay via invoice or bank transfer"
 msgstr ""
 
@@ -9425,6 +9522,10 @@ msgstr "Zahlen Sie, was Sie möchten"
 msgid "Pay with crypto"
 msgstr ""
 
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:163
+msgid "Pay with GCash, Maya or QR Ph"
+msgstr ""
+
 #: src/components/modals/OrganizerWebhookLogsModal/index.tsx:107
 #: src/components/routes/admin/FailedJobs/index.tsx:273
 msgid "Payload"
@@ -9432,7 +9533,7 @@ msgstr "Nutzlast"
 
 #: src/components/common/OrdersTable/index.tsx:286
 #: src/components/common/ProgressStepper/index.tsx:19
-#: src/components/routes/product-widget/Payment/index.tsx:110
+#: src/components/routes/product-widget/Payment/index.tsx:132
 msgid "Payment"
 msgstr "Zahlung"
 
@@ -9440,7 +9541,7 @@ msgstr "Zahlung"
 msgid "Payment & Invoicing"
 msgstr "Zahlung & Rechnungsstellung"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:106
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:115
 msgid "Payment & Invoicing Settings"
 msgstr "Einstellungen für Zahlung & Rechnungsstellung"
 
@@ -9448,7 +9549,7 @@ msgstr "Einstellungen für Zahlung & Rechnungsstellung"
 msgid "Payment Date"
 msgstr "Zahlungsdatum"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:240
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:254
 msgid "Payment Due Period"
 msgstr "Zahlungsfrist"
 
@@ -9462,15 +9563,15 @@ msgstr "Bezahlung fehlgeschlagen"
 msgid "Payment Instructions"
 msgstr "Zahlungsanweisungen"
 
-#: src/components/routes/product-widget/Payment/index.tsx:136
+#: src/components/routes/product-widget/Payment/index.tsx:164
 msgid "Payment method"
 msgstr "Zahlungsmethode"
 
-#: src/components/modals/PublishEventModal/index.tsx:100
+#: src/components/modals/PublishEventModal/index.tsx:105
 msgid "Payment method required to publish"
 msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:113
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:122
 msgid "Payment Methods"
 msgstr "Zahlungsmethoden"
 
@@ -9483,7 +9584,7 @@ msgstr "Zahlungsmethoden"
 msgid "Payment provider"
 msgstr "Zahlungsanbieter"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:127
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:129
 msgid "Payment provider connected"
 msgstr ""
 
@@ -9504,10 +9605,11 @@ msgstr "Zahlungsstatus"
 msgid "Payment succeeded!"
 msgstr "Zahlung erfolgreich abgeschlossen!"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:238
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:252
 msgid "Payment Terms"
 msgstr "Zahlungsbedingungen"
 
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:112
 #: src/components/routes/product-widget/Payment/PaymentMethods/PayRam/index.tsx:54
 msgid "Payment unavailable"
 msgstr ""
@@ -9536,7 +9638,7 @@ msgstr "Zahlungen nicht verfügbar"
 #~ msgid "Payout wallet not confirmed yet"
 #~ msgstr ""
 
-#: src/components/routes/organizer/Settings/index.tsx:100
+#: src/components/routes/organizer/Settings/index.tsx:107
 #: src/components/routes/organizer/Settings/Sections/PayoutsSettings/index.tsx:407
 #: src/components/routes/organizer/Settings/Sections/PayoutsSettings/index.tsx:463
 msgid "Payouts"
@@ -9561,7 +9663,7 @@ msgstr ""
 msgid "Pending"
 msgstr "Ausstehend"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:113
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:115
 msgid "Pending review"
 msgstr "Überprüfung ausstehend"
 
@@ -9725,7 +9827,7 @@ msgstr "Plattformgebühr von {0} wird von Ihrer Auszahlung abgezogen"
 #: src/components/routes/event/Settings/index.tsx:130
 #: src/components/routes/event/Settings/Sections/PlatformFeesSettings/index.tsx:48
 #: src/components/routes/organizer/Reports/index.tsx:42
-#: src/components/routes/organizer/Settings/index.tsx:106
+#: src/components/routes/organizer/Settings/index.tsx:113
 #: src/components/routes/organizer/Settings/Sections/PlatformFeesSettings/index.tsx:42
 msgid "Platform Fees"
 msgstr "Plattformgebühren"
@@ -9817,7 +9919,7 @@ msgstr "Bitte ein Bild angeben."
 msgid "Please restart the checkout process."
 msgstr "Bitte starten Sie den Bestellvorgang neu."
 
-#: src/components/layouts/Checkout/index.tsx:421
+#: src/components/layouts/Checkout/index.tsx:428
 msgid "Please return to the event page to start over."
 msgstr "Bitte kehre zur Veranstaltungsseite zurück, um neu zu beginnen."
 
@@ -9859,7 +9961,7 @@ msgstr "Bitte warten Sie, während wir Ihre Partner für den Export vorbereiten.
 msgid "Please wait while we prepare your attendees for export..."
 msgstr "Bitte warten Sie, während wir Ihre Teilnehmer für den Export vorbereiten..."
 
-#: src/components/layouts/Checkout/index.tsx:188
+#: src/components/layouts/Checkout/index.tsx:231
 #: src/hooks/useOrderActions.tsx:77
 msgid "Please wait while we prepare your invoice..."
 msgstr "Bitte warten Sie, während wir Ihre Rechnung vorbereiten..."
@@ -9900,12 +10002,16 @@ msgstr "Bereitgestellt von"
 msgid "Pre Checkout message"
 msgstr "Nachricht vor dem Checkout"
 
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:165
+msgid "Press Pay and we'll show you a QR code to scan with GCash, Maya or your bank app."
+msgstr ""
+
 #: src/components/routes/event/CapacityAssignments/index.tsx:33
 msgid "Prevent overselling by sharing inventory across multiple ticket types."
 msgstr "Verhindern Sie Überverkäufe durch gemeinsame Nutzung des Bestands über mehrere Tickettypen."
 
 #: src/components/common/EmailTemplateEditor/EmailTemplateEditor.tsx:143
-#: src/components/common/WidgetEditor/index.tsx:337
+#: src/components/common/WidgetEditor/index.tsx:356
 #: src/components/layouts/Event/index.tsx:305
 #: src/components/routes/admin/Announcements/index.tsx:495
 #: src/components/routes/event/Settings/Sections/RegistrationSettings/index.tsx:134
@@ -9937,7 +10043,7 @@ msgstr "Vorheriger Monat"
 #: src/components/common/ProductsTable/SortableProduct/index.tsx:429
 #: src/components/forms/ProductForm/index.tsx:312
 #: src/components/forms/ProductForm/ProductPriceTierForm.tsx:167
-#: src/components/layouts/OrganizerRoom/index.tsx:424
+#: src/components/layouts/OrganizerRoom/index.tsx:425
 msgid "Price"
 msgstr "Preis"
 
@@ -9965,7 +10071,7 @@ msgstr "Preisstufen"
 msgid "Pricing"
 msgstr "Preise"
 
-#: src/components/layouts/EventRoom/EventRoomChrome.tsx:66
+#: src/components/layouts/EventRoom/EventRoomChrome.tsx:67
 msgid "Primary"
 msgstr ""
 
@@ -9989,7 +10095,7 @@ msgstr "Druckvorschau"
 msgid "Print Ticket"
 msgstr "Ticket drucken"
 
-#: src/components/layouts/Checkout/index.tsx:365
+#: src/components/layouts/Checkout/index.tsx:372
 #: src/components/routes/my-tickets/index.tsx:136
 msgid "Print Tickets"
 msgstr "Tickets drucken"
@@ -10000,7 +10106,7 @@ msgstr "Als PDF drucken"
 
 #: src/components/common/CookieConsentBanner/index.tsx:82
 #: src/components/layouts/EventHomepage/index.tsx:719
-#: src/components/layouts/EventRoom/EventRoomChrome.tsx:174
+#: src/components/layouts/EventRoom/EventRoomChrome.tsx:175
 #: src/components/layouts/OrganizerRoom/OrganizerRoomFooter.tsx:17
 msgid "Privacy Policy"
 msgstr "Datenschutzerklärung"
@@ -10009,7 +10115,7 @@ msgstr "Datenschutzerklärung"
 msgid "Private — only your team"
 msgstr ""
 
-#: src/components/modals/RefundOrderModal/index.tsx:187
+#: src/components/modals/RefundOrderModal/index.tsx:195
 msgid "Process Refund"
 msgstr "Erstattung verarbeiten"
 
@@ -10218,7 +10324,7 @@ msgid "Public URL"
 msgstr ""
 
 #: src/components/common/StatusToggle/index.tsx:107
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:115
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:117
 msgid "Publish"
 msgstr "Veröffentlichen"
 
@@ -10226,15 +10332,15 @@ msgstr "Veröffentlichen"
 msgid "Publish an event to get a public link"
 msgstr ""
 
-#: src/components/modals/PublishEventModal/index.tsx:222
+#: src/components/modals/PublishEventModal/index.tsx:227
 msgid "Publish Anyway"
 msgstr "Trotzdem veröffentlichen"
 
-#: src/components/modals/PublishEventModal/index.tsx:222
+#: src/components/modals/PublishEventModal/index.tsx:227
 msgid "Publish Event"
 msgstr "Veranstaltung veröffentlichen"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:111
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:113
 msgid "Publish your event"
 msgstr "Veranstaltung veröffentlichen"
 
@@ -10243,7 +10349,7 @@ msgstr "Veranstaltung veröffentlichen"
 msgid "Published"
 msgstr "Veröffentlicht"
 
-#: src/components/modals/PublishEventModal/index.tsx:170
+#: src/components/modals/PublishEventModal/index.tsx:175
 msgid "Publishing makes your event page public and opens it up for registrations."
 msgstr "Mit der Veröffentlichung wird Ihre Veranstaltungsseite öffentlich und Anmeldungen werden möglich."
 
@@ -10273,6 +10379,18 @@ msgstr "QR-Code"
 #: src/components/layouts/AuthLayout/index.tsx:18
 msgid "QR code check-in"
 msgstr "Check-in per QR-Code"
+
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:118
+msgid "QR code expired"
+msgstr ""
+
+#: src/components/routes/product-widget/Payment/index.tsx:196
+msgid "QR Ph"
+msgstr ""
+
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:143
+msgid "QR Ph code"
+msgstr ""
 
 #: src/components/modals/OfferWaitlistModal/index.tsx:170
 msgid "Qty"
@@ -10356,7 +10474,7 @@ msgstr "Ratenlimit überschritten. Bitte versuchen Sie es später erneut."
 msgid "Re-offer Spot"
 msgstr "Platz erneut anbieten"
 
-#: src/components/common/WidgetEditor/index.tsx:299
+#: src/components/common/WidgetEditor/index.tsx:318
 msgid "React"
 msgstr ""
 
@@ -10369,7 +10487,7 @@ msgstr "Diesen Termin reaktivieren? Er wird wieder für den Verkauf geöffnet."
 msgid "Read-only preview of where your room lives."
 msgstr ""
 
-#: src/components/modals/PublishEventModal/index.tsx:166
+#: src/components/modals/PublishEventModal/index.tsx:171
 msgid "Ready to go live?"
 msgstr "Bereit, live zu gehen?"
 
@@ -10442,11 +10560,15 @@ msgstr "Empfänger sind verfügbar, nachdem die Nachricht gesendet wurde"
 msgid "Recommended"
 msgstr "Empfohlen"
 
-#: src/components/modals/RefundOrderModal/index.tsx:187
+#: src/components/modals/RefundOrderModal/index.tsx:195
 msgid "Record Crypto Refund"
 msgstr ""
 
-#: src/components/modals/RefundOrderModal/index.tsx:187
+#: src/components/modals/RefundOrderModal/index.tsx:195
+msgid "Record Ganap Refund"
+msgstr ""
+
+#: src/components/modals/RefundOrderModal/index.tsx:195
 msgid "Record Refund"
 msgstr "Erstattung erfassen"
 
@@ -10503,7 +10625,7 @@ msgstr "Alle Bestellungen dieser Termine erstatten"
 msgid "Refund all orders for this date"
 msgstr "Alle Bestellungen dieses Termins erstatten"
 
-#: src/components/modals/RefundOrderModal/index.tsx:128
+#: src/components/modals/RefundOrderModal/index.tsx:136
 msgid "Refund amount"
 msgstr "Erstattungsbetrag"
 
@@ -10523,7 +10645,7 @@ msgstr "Rückerstattungsauftrag"
 #~ msgid "Refund Order {0}"
 #~ msgstr "Bestellung {0} erstatten"
 
-#: src/components/modals/RefundOrderModal/index.tsx:230
+#: src/components/modals/RefundOrderModal/index.tsx:238
 msgid "Refund Order {orderPublicId}"
 msgstr ""
 
@@ -10545,7 +10667,7 @@ msgstr "Erstattung erfolgreich erfasst."
 msgid "Refund Status"
 msgstr "Rückerstattungsstatus"
 
-#: src/components/modals/RefundOrderModal/index.tsx:147
+#: src/components/modals/RefundOrderModal/index.tsx:155
 msgid "Refund transaction hash (optional)"
 msgstr ""
 
@@ -10621,11 +10743,13 @@ msgstr "entfernen"
 #: src/components/common/WaitlistTable/index.tsx:79
 #: src/components/common/WaitlistTable/index.tsx:114
 #: src/components/routes/event/Settings/Sections/AgendaSettings/index.tsx:121
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:102
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:185
 #: src/components/routes/product-widget/SelectProducts/index.tsx:936
 msgid "Remove"
 msgstr "Entfernen"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:462
+#: src/components/layouts/OrganizerRoom/index.tsx:463
 msgid "Remove filter"
 msgstr ""
 
@@ -10645,6 +10769,10 @@ msgstr ""
 #: src/components/routes/event/Settings/Sections/RecurringEventSettings/index.tsx:67
 msgid "Remove sold out dates and times from the event page entirely. When disabled, they remain visible and are labelled as sold out."
 msgstr "Entfernt ausverkaufte Termine und Uhrzeiten vollständig von der Veranstaltungsseite. Wenn deaktiviert, bleiben sie sichtbar und werden als ausverkauft gekennzeichnet."
+
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:96
+msgid "Remove this organizer's Ganap account? Buyers will no longer be able to pay with GCash, Maya or QR Ph until it is set up again."
+msgstr ""
 
 #: src/components/routes/event/OccurrencesTab/RecurrenceScheduleDrawer/index.tsx:1032
 msgid "Remove time"
@@ -10694,7 +10822,7 @@ msgstr "Beantragt"
 msgid "Requested by"
 msgstr "Beantragt von"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:193
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:207
 msgid "Require Billing Address"
 msgstr "Rechnungsadresse erforderlich"
 
@@ -10719,7 +10847,7 @@ msgid "Resend Confirmation Email"
 msgstr "Bestätigungs-E-Mail erneut senden"
 
 #: src/components/layouts/Event/index.tsx:316
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:161
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:163
 msgid "Resend email"
 msgstr "E-Mail erneut senden"
 
@@ -10768,7 +10896,7 @@ msgstr "Zurücksetzen"
 msgid "Reset password"
 msgstr "Passwort zurücksetzen"
 
-#: src/components/common/WidgetEditor/index.tsx:228
+#: src/components/common/WidgetEditor/index.tsx:247
 msgid "Reset to the event's colour"
 msgstr ""
 
@@ -10832,7 +10960,7 @@ msgstr "Job wiederholen"
 msgid "Return to Event"
 msgstr "Zurück zum Event"
 
-#: src/components/layouts/Checkout/index.tsx:428
+#: src/components/layouts/Checkout/index.tsx:435
 msgid "Return to Event Page"
 msgstr "Zur Veranstaltungsseite zurückkehren"
 
@@ -10887,7 +11015,7 @@ msgstr "Angebot widerrufen"
 msgid "Role"
 msgstr "Rolle"
 
-#: src/components/common/WidgetEditor/index.tsx:239
+#: src/components/common/WidgetEditor/index.tsx:258
 msgid "Round"
 msgstr ""
 
@@ -10999,7 +11127,7 @@ msgstr "Samstag"
 #: src/components/routes/event/Settings/Sections/HomepageAndCheckoutSettings/index.tsx:141
 #: src/components/routes/event/Settings/Sections/LocationSettings/index.tsx:193
 #: src/components/routes/event/Settings/Sections/MiscSettings/index.tsx:94
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:289
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:303
 #: src/components/routes/event/Settings/Sections/RecurringEventSettings/index.tsx:72
 #: src/components/routes/event/Settings/Sections/RegistrationSettings/index.tsx:145
 #: src/components/routes/event/Settings/Sections/SeoSettings/index.tsx:123
@@ -11007,6 +11135,7 @@ msgstr "Samstag"
 #: src/components/routes/organizer/Settings/Sections/AddressSettings/index.tsx:119
 #: src/components/routes/organizer/Settings/Sections/BasicSettings/index.tsx:152
 #: src/components/routes/organizer/Settings/Sections/EventDefaults/index.tsx:103
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:188
 #: src/components/routes/organizer/Settings/Sections/SeoSettings/index.tsx:109
 #: src/components/routes/organizer/Settings/Sections/TrackingPixelSettings/index.tsx:262
 #: src/components/routes/product-widget/OrderSummaryAndProducts/EditAttendeeModal/index.tsx:86
@@ -11103,6 +11232,14 @@ msgstr "Scannen"
 msgid "Scan a ticket to check in an attendee"
 msgstr "Scannen Sie ein Ticket, um einen Teilnehmer einzuchecken"
 
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:138
+msgid "Scan to pay"
+msgstr ""
+
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:139
+msgid "Scan with GCash, Maya or your bank app"
+msgstr ""
+
 #: src/components/layouts/CheckIn/tabs/ScanTab.tsx:109
 msgid "Scanned tickets will appear here"
 msgstr "Gescannte Tickets erscheinen hier"
@@ -11119,7 +11256,7 @@ msgstr "Szenarien"
 msgid "Schedule"
 msgstr "Terminplan"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:103
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:105
 msgid "Schedule added"
 msgstr "Terminplan hinzugefügt"
 
@@ -11256,10 +11393,10 @@ msgstr "Termine suchen..."
 msgid "Search dates…"
 msgstr "Termine suchen…"
 
-#: src/components/layouts/EventRoom/EventRoomChrome.tsx:83
 #: src/components/layouts/EventRoom/EventRoomChrome.tsx:84
-#: src/components/layouts/EventRoom/EventRoomChrome.tsx:119
+#: src/components/layouts/EventRoom/EventRoomChrome.tsx:85
 #: src/components/layouts/EventRoom/EventRoomChrome.tsx:120
+#: src/components/layouts/EventRoom/EventRoomChrome.tsx:121
 msgid "Search events"
 msgstr ""
 
@@ -11283,8 +11420,8 @@ msgstr "Suchergebnisse"
 msgid "Search saved locations or find an address..."
 msgstr "Gespeicherte Standorte durchsuchen oder eine Adresse finden..."
 
-#: src/components/layouts/OrganizerRoom/index.tsx:344
-#: src/components/layouts/OrganizerRoom/index.tsx:353
+#: src/components/layouts/OrganizerRoom/index.tsx:345
+#: src/components/layouts/OrganizerRoom/index.tsx:354
 msgid "Search this calendar"
 msgstr ""
 
@@ -11514,7 +11651,7 @@ msgstr "ausgewählt"
 msgid "Selected"
 msgstr "Ausgewählt"
 
-#: src/components/common/WidgetEditor/index.tsx:165
+#: src/components/common/WidgetEditor/index.tsx:184
 msgid "Sell from your own website. Checkout opens right on your page, and buyers get monno tickets."
 msgstr ""
 
@@ -11596,7 +11733,7 @@ msgstr "Bestellbestätigung und Ticket-E-Mail senden"
 msgid "Send real-time order and attendee data to your external systems."
 msgstr "Senden Sie Echtzeit-Bestell- und Teilnehmerdaten an Ihre externen Systeme."
 
-#: src/components/modals/RefundOrderModal/index.tsx:157
+#: src/components/modals/RefundOrderModal/index.tsx:165
 msgid "Send refund notification email"
 msgstr "Erstattungsbenachrichtigungs-E-Mail senden"
 
@@ -11642,7 +11779,7 @@ msgid "Sent to each attendee with their ticket details"
 msgstr "An jeden Teilnehmer mit seinen Ticketdetails gesendet"
 
 #: src/components/routes/event/Settings/index.tsx:89
-#: src/components/routes/organizer/Settings/index.tsx:64
+#: src/components/routes/organizer/Settings/index.tsx:65
 msgid "SEO"
 msgstr "SEO"
 
@@ -11682,7 +11819,7 @@ msgstr "Termin abgesagt"
 msgid "sessions · {dateCount} dates × {timesPerDay} times"
 msgstr "Sessions · {dateCount} Termine × {timesPerDay} Uhrzeiten"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:146
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:148
 msgid "Set a cover image in settings for link previews and listings"
 msgstr ""
 
@@ -11722,7 +11859,7 @@ msgstr "Terminbezeichnung festlegen oder entfernen"
 msgid "Set the end time of each date to be this long after its start time."
 msgstr "Legen Sie die Endzeit jedes Termins auf diesen Abstand zur Startzeit fest."
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:231
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:245
 msgid "Set the starting number for invoice numbering. This cannot be changed once invoices have been generated."
 msgstr "Legen Sie die Startnummer für die Rechnungsnummerierung fest. Dies kann nicht geändert werden, sobald Rechnungen generiert wurden."
 
@@ -11743,11 +11880,12 @@ msgstr "Richten Sie Check-in-Listen für verschiedene Eingänge, Sitzungen oder 
 #~ msgstr ""
 
 #: src/components/modals/PublishEventModal/index.tsx:102
-msgid "Set up Crypto payments"
-msgstr ""
+#~ msgid "Set up Crypto payments"
+#~ msgstr ""
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:125
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:129
+#: src/components/modals/PublishEventModal/index.tsx:107
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:127
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:131
 msgid "Set up payments"
 msgstr ""
 
@@ -11755,7 +11893,7 @@ msgstr ""
 msgid "Set up payouts"
 msgstr "Auszahlungen einrichten"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:105
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:107
 msgid "Set up schedule"
 msgstr "Terminplan einrichten"
 
@@ -11764,7 +11902,7 @@ msgstr "Terminplan einrichten"
 msgid "Set Up Schedule"
 msgstr "Terminplan einrichten"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:90
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:92
 msgid "Set up the tickets you'll sell and their prices"
 msgstr "Legen Sie die Tickets, die Sie verkaufen, und deren Preise fest"
 
@@ -11776,7 +11914,11 @@ msgstr ""
 msgid "Set up your organization"
 msgstr "Richten Sie Ihre Organisation ein"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:101
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:128
+msgid "Set up your payment provider to receive ticket sales"
+msgstr ""
+
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:103
 #: src/components/routes/event/OccurrencesTab/RecurrenceScheduleDrawer/index.tsx:867
 msgid "Set up your schedule"
 msgstr "Zeitplan einrichten"
@@ -11786,8 +11928,8 @@ msgid "Set up your schedule in the next steps"
 msgstr "Richten Sie Ihren Terminplan in den nächsten Schritten ein"
 
 #: src/components/routes/event/EventDashboard/SetupChecklist.tsx:126
-msgid "Set up your wallets in the PayRam console to receive ticket sales"
-msgstr ""
+#~ msgid "Set up your wallets in the PayRam console to receive ticket sales"
+#~ msgstr ""
 
 #: src/components/routes/event/OccurrencesTab/OccurrenceBulkEditModal/index.tsx:38
 msgid "Set, change, or remove the date's location or online details"
@@ -11875,7 +12017,7 @@ msgstr "Zeiten verschieben"
 msgid "Shifted times for {count} date(s)"
 msgstr "Zeiten für {count} Termin(e) verschoben"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:504
+#: src/components/layouts/OrganizerRoom/index.tsx:505
 #: src/components/routes/event/OccurrencesTab/OccurrenceEditModal/index.tsx:549
 msgid "Show"
 msgstr "Anzeigen"
@@ -11997,7 +12139,7 @@ msgstr "Zeigt allgemeine Adressfelder an, einschließlich Land"
 msgid "Shows remaining"
 msgstr "Zeigt Restbestand"
 
-#: src/components/layouts/EventRoom/EventRoomChrome.tsx:90
+#: src/components/layouts/EventRoom/EventRoomChrome.tsx:91
 msgid "Sign in"
 msgstr ""
 
@@ -12008,6 +12150,10 @@ msgstr ""
 #: src/components/routes/admin/Dashboard/index.tsx:428
 msgid "Signed Up"
 msgstr "Angemeldet"
+
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:143
+msgid "Signs the checkout requests we send to Ganap"
+msgstr ""
 
 #: src/components/modals/ManageAttendeeModal/index.tsx:205
 #: src/components/modals/ManageOrderModal/index.tsx:236
@@ -12047,7 +12193,7 @@ msgstr "Snapchat"
 msgid "Social"
 msgstr "Soziales"
 
-#: src/components/routes/organizer/Settings/index.tsx:58
+#: src/components/routes/organizer/Settings/index.tsx:59
 msgid "Social Links"
 msgstr "Social-Media-Links"
 
@@ -12055,7 +12201,7 @@ msgstr "Social-Media-Links"
 msgid "Social Links & Website"
 msgstr "Social-Media-Links & Website"
 
-#: src/components/common/WidgetEditor/index.tsx:240
+#: src/components/common/WidgetEditor/index.tsx:259
 msgid "Soft"
 msgstr ""
 
@@ -12100,7 +12246,7 @@ msgstr "Ausverkauft"
 msgid "Sold Out, waitlist available"
 msgstr "Ausverkauft, Warteliste verfügbar"
 
-#: src/components/common/WidgetEditor/index.tsx:254
+#: src/components/common/WidgetEditor/index.tsx:273
 msgid "Solid"
 msgstr ""
 
@@ -12322,7 +12468,7 @@ msgstr "Status"
 msgid "Still needed"
 msgstr "Noch erforderlich"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:506
+#: src/components/layouts/OrganizerRoom/index.tsx:507
 msgid "still to come"
 msgstr ""
 
@@ -12336,7 +12482,7 @@ msgstr ""
 
 #: src/components/common/OrdersTable/index.tsx:295
 #: src/components/routes/admin/Dashboard/index.tsx:450
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:88
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:92
 msgid "Stripe"
 msgstr "Stripe"
 
@@ -12380,7 +12526,7 @@ msgstr "Stripe benötigt bald noch einige Angaben"
 msgid "Stripe will walk you through a few quick questions to finish setup."
 msgstr "Stripe führt Sie durch einige kurze Fragen, um die Einrichtung abzuschließen."
 
-#: src/components/common/WidgetEditor/index.tsx:202
+#: src/components/common/WidgetEditor/index.tsx:221
 msgid "Style"
 msgstr ""
 
@@ -12403,11 +12549,11 @@ msgstr "Betreff wird hier angezeigt"
 msgid "Subject:"
 msgstr "Betreff:"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:294
+#: src/components/layouts/OrganizerRoom/index.tsx:295
 msgid "Subscribe"
 msgstr ""
 
-#: src/components/layouts/OrganizerRoom/index.tsx:290
+#: src/components/layouts/OrganizerRoom/index.tsx:291
 msgid "Subscribed"
 msgstr ""
 
@@ -12417,7 +12563,7 @@ msgid "Subtotal"
 msgstr "Zwischensumme"
 
 #: src/components/common/OrganizerWebhookTable/index.tsx:149
-#: src/components/layouts/Checkout/index.tsx:191
+#: src/components/layouts/Checkout/index.tsx:234
 #: src/hooks/useOrderActions.tsx:80
 msgid "Success"
 msgstr "Erfolg"
@@ -12533,7 +12679,7 @@ msgstr "Bestellung erfolgreich aktualisiert"
 msgid "Successfully Updated Organizer"
 msgstr "Veranstalter erfolgreich aktualisiert"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:77
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:81
 msgid "Successfully Updated Payment & Invoicing Settings"
 msgstr "Einstellungen für Zahlung & Rechnungsstellung erfolgreich aktualisiert"
 
@@ -12697,11 +12843,11 @@ msgstr "Steuern & Gebühren"
 msgid "Tax collected grouped by tax type and event"
 msgstr "Erhobene Steuern gruppiert nach Steuerart und Veranstaltung"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:267
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:281
 msgid "Tax Details"
 msgstr "Steuerdetails"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:268
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:282
 msgid "Tax information to appear at the bottom of all invoices (e.g., VAT number, tax registration)"
 msgstr "Steuerinformationen, die unten auf allen Rechnungen erscheinen sollen (z. B. USt-Nummer, Steuerregistrierung)"
 
@@ -12789,7 +12935,7 @@ msgid "Term"
 msgstr "Suchbegriff"
 
 #: src/components/layouts/EventHomepage/index.tsx:725
-#: src/components/layouts/EventRoom/EventRoomChrome.tsx:177
+#: src/components/layouts/EventRoom/EventRoomChrome.tsx:178
 #: src/components/layouts/OrganizerRoom/OrganizerRoomFooter.tsx:20
 msgid "Terms of Service"
 msgstr "Nutzungsbedingungen"
@@ -12916,7 +13062,7 @@ msgstr ""
 msgid "The media fills the whole page behind the content"
 msgstr ""
 
-#: src/components/modals/RefundOrderModal/index.tsx:149
+#: src/components/modals/RefundOrderModal/index.tsx:157
 msgid "The on-chain transaction hash for the refund transfer"
 msgstr ""
 
@@ -12956,6 +13102,10 @@ msgstr "Der dem Kunden angezeigte Preis enthält keine Steuern und Gebühren. Di
 #: src/components/common/ThemeColorControls/index.tsx:52
 msgid "The primary brand color used for buttons and highlights"
 msgstr "Die primäre Markenfarbe, die für Schaltflächen und Hervorhebungen verwendet wird"
+
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:136
+msgid "The project UUID from your Ganap checkout project"
+msgstr ""
 
 #: src/components/common/ThemeFontControl/index.tsx:81
 msgid "The quick brown fox jumps over the lazy dog."
@@ -13064,7 +13214,7 @@ msgstr "In dieser Kategorie sind keine Produkte verfügbar"
 msgid "There are no upcoming dates for this event"
 msgstr "Für diese Veranstaltung gibt es keine bevorstehenden Termine"
 
-#: src/components/modals/RefundOrderModal/index.tsx:211
+#: src/components/modals/RefundOrderModal/index.tsx:219
 msgid "There is a refund pending. Please wait for it to complete before requesting another refund."
 msgstr "Eine Rückerstattung steht aus. Bitte warten Sie, bis der Vorgang abgeschlossen ist, bevor Sie eine weitere Rückerstattung anfordern."
 
@@ -13132,7 +13282,7 @@ msgstr "Dies gilt für jeden passenden Termin der Veranstaltung, auch für derze
 msgid "This attendee has an unpaid order."
 msgstr "Dieser Teilnehmer hat eine unbezahlte Bestellung."
 
-#: src/components/layouts/OrganizerRoom/index.tsx:535
+#: src/components/layouts/OrganizerRoom/index.tsx:536
 msgid "This calendar"
 msgstr ""
 
@@ -13210,15 +13360,19 @@ msgstr "Dadurch wird {stripeAccountId} von diesem Veranstalter getrennt. Kostenp
 msgid "This event has ended"
 msgstr "Diese Veranstaltung ist beendet"
 
-#: src/components/modals/PublishEventModal/index.tsx:115
+#: src/components/modals/PublishEventModal/index.tsx:120
 msgid "This event has no tickets or products yet, so attendees won't be able to register."
 msgstr "Diese Veranstaltung hat noch keine Tickets oder Produkte, daher können sich Teilnehmer nicht anmelden."
 
-#: src/components/modals/PublishEventModal/index.tsx:101
-msgid "This event has paid tickets, but no active payment method (Crypto, Stripe, or Offline Payments) is configured."
+#: src/components/modals/PublishEventModal/index.tsx:106
+msgid "This event has paid tickets, but no active payment method (Crypto, Ganap, Stripe, or Offline Payments) is configured."
 msgstr ""
 
-#: src/components/layouts/ProductWidget/index.tsx:74
+#: src/components/modals/PublishEventModal/index.tsx:101
+#~ msgid "This event has paid tickets, but no active payment method (Crypto, Stripe, or Offline Payments) is configured."
+#~ msgstr ""
+
+#: src/components/layouts/ProductWidget/index.tsx:84
 msgid "This event is not available"
 msgstr "Diese Veranstaltung ist nicht verfügbar"
 
@@ -13254,7 +13408,7 @@ msgstr "Diese Veranstaltung ist ausverkauft"
 msgid "This event's dates and times are set on the occurrence schedule."
 msgstr "Die Termine und Uhrzeiten dieser Veranstaltung werden im Terminplan festgelegt."
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:167
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:181
 msgid "This information will be shown on the payment page, order summary page, and order confirmation email."
 msgstr "Diese Informationen werden auf der Zahlungsseite, der Bestellübersichtsseite und in der Bestellbestätigungs-E-Mail angezeigt."
 
@@ -13307,7 +13461,7 @@ msgstr "Dieser Termin ist ausgelastet"
 msgid "This order has already been paid."
 msgstr "Diese Bestellung wurde bereits bezahlt."
 
-#: src/components/modals/RefundOrderModal/index.tsx:215
+#: src/components/modals/RefundOrderModal/index.tsx:223
 msgid "This order has already been refunded."
 msgstr "Diese Bestellung wurde bereits zurückerstattet."
 
@@ -13343,11 +13497,11 @@ msgstr "Diese Bestellung wurde abgebrochen. Sie können jederzeit eine neue Best
 msgid "This order was cancelled. You can start a new order anytime."
 msgstr "Diese Bestellung wurde storniert. Sie können jederzeit eine neue Bestellung aufgeben."
 
-#: src/components/modals/RefundOrderModal/index.tsx:88
+#: src/components/modals/RefundOrderModal/index.tsx:91
 msgid "This order was paid offline. Refunding it will only update your reporting — you will need to return the payment to the customer yourself."
 msgstr "Diese Bestellung wurde offline bezahlt. Eine Erstattung aktualisiert nur Ihre Berichte — Sie müssen die Zahlung selbst an den Kunden zurückerstatten."
 
-#: src/components/modals/RefundOrderModal/index.tsx:93
+#: src/components/modals/RefundOrderModal/index.tsx:96
 msgid "This order was paid with cryptocurrency via PayRam. Funds settled directly to your wallet. Please return the funds to the customer's wallet directly, then record the refund here. Note: If the customer paid from an exchange, confirm their personal receiving wallet address first."
 msgstr ""
 
@@ -13379,7 +13533,11 @@ msgstr "Dieses Produkt ist ausverkauft"
 msgid "This product won't appear on the event page on its own — buyers only see it as an add-on to the products it's attached to."
 msgstr "Dieses Produkt erscheint nicht eigenständig auf der Veranstaltungsseite – Käufer sehen es nur als Add-on zu den verknüpften Produkten."
 
-#: src/components/modals/PublishEventModal/index.tsx:127
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:121
+msgid "This QR Ph code has expired. Ganap only holds a code for 10 minutes."
+msgstr ""
+
+#: src/components/modals/PublishEventModal/index.tsx:132
 msgid "This recurring event has no dates yet, so there's nothing for attendees to book."
 msgstr "Diese wiederkehrende Veranstaltung hat noch keine Termine, daher gibt es für Teilnehmer nichts zu buchen."
 
@@ -13615,7 +13773,7 @@ msgstr "TikTok"
 msgid "Time"
 msgstr "Uhrzeit"
 
-#: src/components/layouts/Checkout/index.tsx:339
+#: src/components/layouts/Checkout/index.tsx:346
 msgid "Time left"
 msgstr "Verbleibende Zeit"
 
@@ -13798,7 +13956,7 @@ msgstr "Touren"
 msgid "Track account growth and performance by attribution source"
 msgstr "Verfolgen Sie das Kontowachstum und die Leistung nach Attributionsquelle"
 
-#: src/components/routes/organizer/Settings/index.tsx:76
+#: src/components/routes/organizer/Settings/index.tsx:77
 #: src/components/routes/organizer/Settings/Sections/TrackingPixelSettings/index.tsx:172
 msgid "Tracking & Analytics"
 msgstr "Tracking & Analytik"
@@ -13815,7 +13973,11 @@ msgstr "Versuchen Sie einen anderen Suchbegriff oder Filter"
 msgid "Try adjusting your filters to see more dates."
 msgstr "Passen Sie Ihre Filter an, um mehr Termine zu sehen."
 
-#: src/components/layouts/OrganizerRoom/index.tsx:487
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:129
+msgid "Try again"
+msgstr ""
+
+#: src/components/layouts/OrganizerRoom/index.tsx:488
 msgid "Try another category or city — or clear the filters and start again."
 msgstr ""
 
@@ -14051,18 +14213,18 @@ msgstr "bis zu {perDateAllocation} pro Termin"
 
 #: src/components/common/EventsDashboardStatusButtons/index.tsx:20
 #: src/components/common/EventStatusBadge/index.tsx:16
-#: src/components/layouts/OrganizerRoom/index.tsx:381
-#: src/components/layouts/OrganizerRoom/index.tsx:538
+#: src/components/layouts/OrganizerRoom/index.tsx:382
+#: src/components/layouts/OrganizerRoom/index.tsx:539
 #: src/components/routes/event/OccurrencesTab/index.tsx:513
 #: src/components/routes/organizer/Reports/EventsPerformanceReport/index.tsx:33
 msgid "Upcoming"
 msgstr "Bevorstehende"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:263
+#: src/components/layouts/OrganizerRoom/index.tsx:264
 msgid "upcoming date"
 msgstr ""
 
-#: src/components/layouts/OrganizerRoom/index.tsx:263
+#: src/components/layouts/OrganizerRoom/index.tsx:264
 msgid "upcoming dates"
 msgstr ""
 
@@ -14263,7 +14425,7 @@ msgstr "Diese Adresse verwenden"
 msgid "Used for borders, highlights, and QR code styling"
 msgstr "Verwendet für Rahmen, Hervorhebungen und QR-Code-Styling"
 
-#: src/components/common/WidgetEditor/index.tsx:219
+#: src/components/common/WidgetEditor/index.tsx:238
 msgid "Used on the button and selected tickets. Text colour adjusts itself."
 msgstr ""
 
@@ -14424,7 +14586,7 @@ msgstr "Verifizierung"
 msgid "Verification code"
 msgstr "Bestätigungscode"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:75
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:77
 msgid "Verification email sent. Check your inbox."
 msgstr "Bestätigungs-E-Mail gesendet. Prüfen Sie Ihren Posteingang."
 
@@ -14442,17 +14604,21 @@ msgstr ""
 #~ msgid "Verified accounts can send messages to attendees and manage email templates. Connecting Stripe verifies an account automatically."
 #~ msgstr "Verifizierte Konten können Nachrichten an Teilnehmer senden und E-Mail-Vorlagen verwalten. Durch die Verbindung mit Stripe wird ein Konto automatisch verifiziert."
 
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:150
+msgid "Verifies the payment notifications Ganap sends us"
+msgstr ""
+
 #: src/components/routes/welcome/index.tsx:212
 msgid "Verify Email"
 msgstr "E-Mail verifizieren"
 
 #: src/components/layouts/Event/index.tsx:313
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:155
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:157
 #: src/components/routes/verify-email/index.tsx:52
 msgid "Verify your email"
 msgstr "Bestätigen Sie Ihre E-Mail-Adresse"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:158
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:160
 msgid "Verify your email so attendees can receive tickets"
 msgstr "Bestätigen Sie Ihre E-Mail-Adresse, damit Teilnehmer Tickets erhalten können"
 
@@ -14472,7 +14638,7 @@ msgstr ""
 msgid "Vietnamese"
 msgstr "Vietnamesisch"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:358
+#: src/components/layouts/OrganizerRoom/index.tsx:359
 msgid "View"
 msgstr ""
 
@@ -14761,7 +14927,7 @@ msgstr "Wir empfehlen Abmessungen von 2160 x 1080 Pixel und eine maximale Dateig
 msgid "We recommend dimensions of 400px by 400px, and a maximum file size of 5MB"
 msgstr "Wir empfehlen Abmessungen von 400 × 400 Pixeln und eine maximale Dateigröße von 5 MB"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:157
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:159
 msgid "We sent a verification link to {0}"
 msgstr "Wir haben einen Bestätigungslink an {0} gesendet"
 
@@ -14837,12 +15003,17 @@ msgstr "Webhook-Integrationen"
 msgid "Webhook Logs"
 msgstr "Webhook-Protokolle"
 
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:149
+msgid "Webhook secret"
+msgstr ""
+
 #: src/components/modals/CreateOrganizerWebhookModal/index.tsx:61
 #: src/components/modals/CreateWebhookModal/index.tsx:61
 msgid "Webhook Signing Secret"
 msgstr "Webhook-Signaturgeheimnis"
 
 #: src/components/forms/WebhookForm/index.tsx:144
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:156
 msgid "Webhook URL"
 msgstr "Webhook-URL"
 
@@ -14903,7 +15074,7 @@ msgstr "Willkommen an Bord! Bitte melden Sie sich an, um fortzufahren."
 msgid "Welcome back"
 msgstr "Willkommen zurück"
 
-#: src/components/routes/event/EventDashboard/index.tsx:212
+#: src/components/routes/event/EventDashboard/index.tsx:215
 msgid "Welcome back{0} 👋"
 msgstr "Willkommen zurück{0} 👋"
 
@@ -14943,7 +15114,7 @@ msgstr "Für welche Produkte soll diese Kapazität gelten?"
 msgid "What time will you be arriving?"
 msgstr "Um wie viel Uhr werden Sie ankommen?"
 
-#: src/components/common/WidgetEditor/index.tsx:170
+#: src/components/common/WidgetEditor/index.tsx:189
 msgid "What to embed"
 msgstr ""
 
@@ -14968,7 +15139,7 @@ msgstr ""
 msgid "WhatsApp"
 msgstr "WhatsApp"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:374
+#: src/components/layouts/OrganizerRoom/index.tsx:375
 msgid "When"
 msgstr ""
 
@@ -15064,7 +15235,7 @@ msgstr "Wenn Kunden Tickets kaufen, erscheinen deren Bestellungen hier."
 msgid "When enabled, buyers can copy their own name and email onto all attendees at once. Turn this off to remove the \"All attendees\" option; buyers can still copy to the first attendee, and the rest must be entered individually."
 msgstr "Wenn aktiviert, können Käufer ihren Namen und ihre E-Mail-Adresse auf einmal für alle Teilnehmer übernehmen. Deaktivieren Sie diese Option, um die Option \"Alle Teilnehmer\" zu entfernen; Käufer können ihre Angaben weiterhin für den ersten Teilnehmer übernehmen, die übrigen müssen einzeln eingegeben werden."
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:206
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:220
 msgid "When enabled, invoices will be generated for ticket orders. Invoices will sent along with the order confirmation email. Attendees can also download their invoices from the order confirmation page."
 msgstr "Wenn aktiviert, werden Rechnungen für Ticketbestellungen erstellt. Rechnungen werden zusammen mit der Bestellbestätigungs-E-Mail gesendet. Teilnehmer können ihre Rechnungen auch von der Bestellbestätigungsseite herunterladen."
 
@@ -15084,7 +15255,7 @@ msgstr "Wenn aktiviert, zeigen neue Veranstaltungen beim Checkout ein Marketing-
 msgid "When enabled, no application fees will be charged on ticket sales. Use this for countries where application fees are not supported."
 msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:156
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:170
 msgid "When offline payments are enabled, users will be able to complete their orders and receive their tickets. Their tickets will clearly indicate the order is not paid, and the check-in tool will notify the check-in staff if an order requires payment."
 msgstr "Wenn Offline-Zahlungen aktiviert sind, können Benutzer ihre Bestellungen abschließen und ihre Tickets erhalten. Ihre Tickets werden klar anzeigen, dass die Bestellung nicht bezahlt ist, und das Check-in-Tool wird das Check-in-Personal benachrichtigen, wenn eine Bestellung eine Zahlung erfordert."
 
@@ -15144,7 +15315,7 @@ msgstr ""
 #~ msgid "Widget Settings"
 #~ msgstr "Widget-Einstellungen"
 
-#: src/components/common/WidgetEditor/index.tsx:298
+#: src/components/common/WidgetEditor/index.tsx:317
 msgid "WordPress"
 msgstr ""
 
@@ -15212,7 +15383,7 @@ msgstr "Ja"
 msgid "Yes - I have a valid EU VAT registration number"
 msgstr "Ja - Ich habe eine gültige EU-Umsatzsteuer-ID"
 
-#: src/components/layouts/Checkout/index.tsx:460
+#: src/components/layouts/Checkout/index.tsx:467
 msgid "Yes, cancel my order"
 msgstr "Ja, Bestellung stornieren"
 
@@ -15236,7 +15407,7 @@ msgstr "Sie geben sich als <0>{0}</0> ({1}) aus"
 #~ msgid "You are issuing a partial refund. The customer will be refunded {0} {1}."
 #~ msgstr "Sie geben eine Teilerstattung aus. Dem Kunden werden {0} {1} erstattet."
 
-#: src/components/modals/RefundOrderModal/index.tsx:175
+#: src/components/modals/RefundOrderModal/index.tsx:183
 msgid "You are issuing a partial refund. The customer will be refunded {partialRefundAmount} {orderCurrency}."
 msgstr ""
 
@@ -15286,7 +15457,7 @@ msgstr "Sie können diese Preiskategorie nicht löschen, da für diese Kategorie
 msgid "You cannot edit the role or status of the account owner."
 msgstr "Sie können die Rolle oder den Status des Kontoinhabers nicht bearbeiten."
 
-#: src/components/modals/RefundOrderModal/index.tsx:206
+#: src/components/modals/RefundOrderModal/index.tsx:214
 msgid "You cannot refund a manually created order."
 msgstr "Sie können eine manuell erstellte Bestellung nicht zurückerstatten."
 
@@ -15310,7 +15481,7 @@ msgstr "Sie haben keine ausstehende E-Mail-Änderung."
 msgid "You have reached your messaging limit."
 msgstr "Sie haben Ihr Nachrichtenlimit erreicht."
 
-#: src/components/layouts/Checkout/index.tsx:418
+#: src/components/layouts/Checkout/index.tsx:425
 msgid "You have run out of time to complete your order."
 msgstr "Die Zeit für die Bestellung ist abgelaufen."
 
@@ -15367,7 +15538,7 @@ msgstr "Sie müssen Ihre Konto-E-Mail-Adresse verifizieren, bevor Sie Nachrichte
 msgid "You receive"
 msgstr "Sie erhalten"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:158
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:172
 msgid "You will have to mark an order as paid manually. This can be done on the manage order page."
 msgstr "Sie müssen eine Bestellung manuell als bezahlt markieren. Dies kann auf der Bestellverwaltungsseite erfolgen."
 
@@ -15467,7 +15638,7 @@ msgstr "Ihre Check-In-Liste wurde erfolgreich erstellt. Teilen Sie den unten ste
 msgid "Your checkout is held for you until"
 msgstr ""
 
-#: src/components/layouts/Checkout/index.tsx:445
+#: src/components/layouts/Checkout/index.tsx:452
 msgid "Your current order will be lost."
 msgstr "Ihre aktuelle Bestellung geht verloren."
 
@@ -15519,7 +15690,7 @@ msgstr "Ihre Bestelldetails wurden aktualisiert. Eine Bestätigungs-E-Mail wurde
 msgid "Your order has been cancelled"
 msgstr "Deine Bestellung wurde storniert"
 
-#: src/components/layouts/Checkout/index.tsx:213
+#: src/components/layouts/Checkout/index.tsx:127
 msgid "Your order has been cancelled."
 msgstr "Ihre Bestellung wurde storniert."
 
@@ -15568,7 +15739,7 @@ msgstr "Ihr Tarif"
 msgid "Your public room address. Leave blank to derive it from the name."
 msgstr ""
 
-#: src/components/modals/RefundOrderModal/index.tsx:66
+#: src/components/modals/RefundOrderModal/index.tsx:68
 msgid "Your refund is processing."
 msgstr "Ihre Rückerstattung wird bearbeitet."
 
@@ -15596,6 +15767,10 @@ msgstr "Ihr Ticket für"
 msgid "Your ticket is still valid — no action is needed unless the new time doesn't work for you. Please reply to this email if you have any questions."
 msgstr "Ihr Ticket bleibt gültig – Sie müssen nichts tun, es sei denn, die neue Uhrzeit passt Ihnen nicht. Bitte antworten Sie auf diese E-Mail, wenn Sie Fragen haben."
 
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:156
+msgid "Your tickets are issued automatically as soon as the payment arrives. Keep this page open."
+msgstr ""
+
 #: src/components/routes/product-widget/CollectInformation/index.tsx:379
 msgid "Your tickets have been confirmed."
 msgstr "Ihre Tickets wurden bestätigt."
@@ -15612,7 +15787,7 @@ msgstr "Ihre Umsatzsteuer-Identifikationsnummer wird beim Speichern validiert"
 msgid "Your waitlist offer has expired and we were unable to complete your order. Please rejoin the waitlist to be notified when more spots become available."
 msgstr "Ihr Wartelisten-Angebot ist abgelaufen und wir konnten Ihre Bestellung nicht abschließen. Bitte treten Sie der Warteliste erneut bei, um benachrichtigt zu werden, wenn weitere Plätze verfügbar werden."
 
-#: src/components/common/WidgetEditor/index.tsx:362
+#: src/components/common/WidgetEditor/index.tsx:381
 msgid "your-website.com"
 msgstr ""
 

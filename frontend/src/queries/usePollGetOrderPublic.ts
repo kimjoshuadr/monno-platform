@@ -3,7 +3,13 @@ import {orderClientPublic} from "../api/order.client.ts";
 import {IdParam, Order} from "../types.ts";
 import {GET_ORDER_PUBLIC_QUERY_KEY} from "./useGetOrderPublic.ts";
 
-export const usePollGetOrderPublic = (eventId: IdParam, orderShortId: IdParam, enabled: boolean, includes: string[] = []) => {
+export const usePollGetOrderPublic = (
+    eventId: IdParam,
+    orderShortId: IdParam,
+    enabled: boolean,
+    includes: string[] = [],
+    refetchInterval = 5000,
+) => {
     return useQuery<Order>({
         queryKey: [GET_ORDER_PUBLIC_QUERY_KEY, eventId, orderShortId],
 
@@ -16,7 +22,7 @@ export const usePollGetOrderPublic = (eventId: IdParam, orderShortId: IdParam, e
             return data;
         },
 
-        refetchInterval: 5000,
+        refetchInterval,
         enabled: enabled
     });
 }

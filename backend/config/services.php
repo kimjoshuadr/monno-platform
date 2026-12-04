@@ -112,6 +112,17 @@ return [
         'operator_email' => env('PAYRAM_OPERATOR_EMAIL'),
         'operator_password' => env('PAYRAM_OPERATOR_PASSWORD'),
     ],
+    /*
+    | Ganap (Philippine QR Ph gateway, https://ganap.net)
+    |
+    | Credentials are per organizer and live encrypted in
+    | organizer_ganap_accounts, so only the shared endpoint and timeout are
+    | configured here.
+    */
+    'ganap' => [
+        'base_url' => env('GANAP_BASE_URL', 'https://api.ganap.net'),
+        'timeout' => (int) env('GANAP_TIMEOUT', 20),
+    ],
     'open_exchange_rates' => [
         'app_id' => env('OPEN_EXCHANGE_RATES_APP_ID'),
     ],

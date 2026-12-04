@@ -9,6 +9,7 @@ use HiEvents\Models\User;
 use HiEvents\Services\Domain\Event\EventPublishingValidationService;
 use Illuminate\Foundation\Testing\DatabaseTransactions;
 use Illuminate\Support\Facades\Cache;
+use Illuminate\Support\Facades\Crypt;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Http;
 use Tests\TestCase;
@@ -202,6 +203,43 @@ class EventPublishingValidationServiceTest extends TestCase
             'organizer_id' => $this->organizerId,
             'status' => 'READY',
             'external_platform_id' => 99,
+            'created_at' => now(),
+            'updated_at' => now(),
+        ]);
+    }
+
+    public function test_a_paid_event_with_ganap_selected_publishes_once_the_project_is_configured(): void
+    {
+        $this->addProduct(250);
+        $this->setProviders(['GANAP']);
+        config(['app.stripe_enabled' => false]);
+
+        $this->insertGanapAccount();
+        Cache::flush();
+
+        $this->validate();
+
+        $this->assertTrue(true);
+    }
+
+    public function test_a_paid_event_with_ganap_is_blocked_until_the_organizer_configures_it(): void
+    {
+        $this->addProduct(250);
+        $this->setProviders(['GANAP']);
+        config(['app.stripe_enabled' => true]);
+
+        $this->expectException(CannotPublishEventWithoutPaymentMethodException::class);
+
+        $this->validate();
+    }
+
+    private function insertGanapAccount(): void
+    {
+        DB::table('organizer_ganap_accounts')->insert([
+            'organizer_id' => $this->organizerId,
+            'checkout_project_uuid' => '6f1c2f9e-0000-4a00-9000-abcdefabcdef',
+            'checkout_secret' => Crypt::encryptString('checkout-secret'),
+            'webhook_secret' => Crypt::encryptString('webhook-secret'),
             'created_at' => now(),
             'updated_at' => now(),
         ]);

@@ -29,6 +29,8 @@ class OrderDomainObject extends Generated\OrderDomainObjectAbstract implements I
 
     public ?PayramPaymentDomainObject $payramPayment = null;
 
+    public ?GanapPaymentDomainObject $ganapPayment = null;
+
     /** @var Collection<QuestionAndAnswerViewDomainObject>|null */
     public ?Collection $questionAndAnswerViews = null;
 
@@ -195,6 +197,13 @@ class OrderDomainObject extends Generated\OrderDomainObjectAbstract implements I
         return $this;
     }
 
+    public function setGanapPayment(?GanapPaymentDomainObject $ganapPayment): OrderDomainObject
+    {
+        $this->ganapPayment = $ganapPayment;
+
+        return $this;
+    }
+
     public function isPartiallyRefunded(): bool
     {
         return $this->getTotalRefunded() > 0 && $this->getTotalRefunded() < $this->getTotalGross();
@@ -238,6 +247,11 @@ class OrderDomainObject extends Generated\OrderDomainObjectAbstract implements I
     public function getPayramPayment(): ?PayramPaymentDomainObject
     {
         return $this->payramPayment;
+    }
+
+    public function getGanapPayment(): ?GanapPaymentDomainObject
+    {
+        return $this->ganapPayment;
     }
 
     public function isFreeOrder(): bool
@@ -310,6 +324,7 @@ class OrderDomainObject extends Generated\OrderDomainObjectAbstract implements I
                 PaymentProviders::STRIPE->name,
                 PaymentProviders::OFFLINE->name,
                 PaymentProviders::PAYRAM->name,
+                PaymentProviders::GANAP->name,
             ], true)
             && $this->getRefundStatus() !== OrderRefundStatus::REFUNDED->name;
     }

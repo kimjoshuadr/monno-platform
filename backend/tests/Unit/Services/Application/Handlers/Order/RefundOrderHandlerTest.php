@@ -7,6 +7,7 @@ use HiEvents\DomainObjects\Generated\OrderDomainObjectAbstract;
 use HiEvents\DomainObjects\OrderDomainObject;
 use HiEvents\Repository\Interfaces\OrderRepositoryInterface;
 use HiEvents\Services\Application\Handlers\Order\DTO\RefundOrderDTO;
+use HiEvents\Services\Application\Handlers\Order\Payment\Ganap\RefundGanapOrderHandler;
 use HiEvents\Services\Application\Handlers\Order\Payment\Offline\RefundOfflineOrderHandler;
 use HiEvents\Services\Application\Handlers\Order\Payment\PayRam\RefundPayRamOrderHandler;
 use HiEvents\Services\Application\Handlers\Order\Payment\Stripe\RefundOrderHandler as RefundStripeOrderHandler;
@@ -30,6 +31,8 @@ class RefundOrderHandlerTest extends TestCase
 
     private RefundPayRamOrderHandler|MockInterface $refundPayRamOrderHandler;
 
+    private RefundGanapOrderHandler|MockInterface $refundGanapOrderHandler;
+
     private RefundOrderHandler $handler;
 
     protected function setUp(): void
@@ -40,12 +43,14 @@ class RefundOrderHandlerTest extends TestCase
         $this->refundStripeOrderHandler = Mockery::mock(RefundStripeOrderHandler::class);
         $this->refundOfflineOrderHandler = Mockery::mock(RefundOfflineOrderHandler::class);
         $this->refundPayRamOrderHandler = Mockery::mock(RefundPayRamOrderHandler::class);
+        $this->refundGanapOrderHandler = Mockery::mock(RefundGanapOrderHandler::class);
 
         $this->handler = new RefundOrderHandler(
             $this->orderRepository,
             $this->refundStripeOrderHandler,
             $this->refundOfflineOrderHandler,
             $this->refundPayRamOrderHandler,
+            $this->refundGanapOrderHandler,
         );
     }
 
@@ -82,6 +87,20 @@ class RefundOrderHandlerTest extends TestCase
         $this->refundPayRamOrderHandler->shouldReceive('handle')->once()->with($dto)->andReturn($refundedOrder);
         $this->refundOfflineOrderHandler->shouldNotReceive('handle');
         $this->refundStripeOrderHandler->shouldNotReceive('handle');
+
+        $this->assertSame($refundedOrder, $this->handler->handle($dto));
+    }
+
+    public function test_a_ganap_order_is_refunded_by_the_ganap_handler(): void
+    {
+        $this->givenOrderIsFound(PaymentProviders::GANAP->name);
+        $refundedOrder = new OrderDomainObject;
+
+        $dto = $this->givenDTO();
+        $this->refundGanapOrderHandler->shouldReceive('handle')->once()->with($dto)->andReturn($refundedOrder);
+        $this->refundOfflineOrderHandler->shouldNotReceive('handle');
+        $this->refundStripeOrderHandler->shouldNotReceive('handle');
+        $this->refundPayRamOrderHandler->shouldNotReceive('handle');
 
         $this->assertSame($refundedOrder, $this->handler->handle($dto));
     }

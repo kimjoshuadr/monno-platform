@@ -11,6 +11,7 @@ import {useGetOrganizer} from "../../../queries/useGetOrganizer.ts";
 import {useGetEventProductCategories} from "../../../queries/useGetProductCategories.ts";
 import {useGetEventOccurrences} from "../../../queries/useGetEventOccurrences.ts";
 import {useGetPayRamAccount} from "../../../queries/useGetPayRamAccount.ts";
+import {useGetGanapAccount} from "../../../queries/useGetGanapAccount.ts";
 import {useUpdateEventStatus} from "../../../mutations/useUpdateEventStatus.ts";
 import {showError} from "../../../utilites/notifications.tsx";
 import {resolvePaymentProviders, STRIPE_ENABLED} from "../../../utilites/paymentProviders.ts";
@@ -55,6 +56,7 @@ export const PublishEventModal = ({opened, onClose, event, onSuccess}: PublishEv
     const {data: eventSettings, isFetched: isSettingsFetched} = useGetEventSettings(eventId);
     const {data: organizer, isFetched: isOrganizerFetched} = useGetOrganizer(organizerId);
     const {data: payramAccount, isFetched: isPayRamFetched} = useGetPayRamAccount(organizerId);
+    const {data: ganapAccount, isFetched: isGanapFetched} = useGetGanapAccount(organizerId);
     const {data: productCategories, isFetched: isProductsFetched} = useGetEventProductCategories(eventId);
     const occurrencesQuery = useGetEventOccurrences(eventId, {pageNumber: 1, perPage: 1}, isRecurring);
 
@@ -79,15 +81,18 @@ export const PublishEventModal = ({opened, onClose, event, onSuccess}: PublishEv
     const isPayRamReady = payramAccount?.status === 'READY'
         && payramAccount?.gateway?.available === true
         && payramAccount.gateway.cold_wallet_configured === true;
+    const hasGanap = enabledProviders.includes('GANAP');
+    const isGanapReady = ganapAccount?.configured === true;
     const hasStripe = STRIPE_ENABLED && enabledProviders.includes('STRIPE');
     const isStripeReady = hasStripe && (isSaasMode ? isStripeConnected : true);
-    const hasActivePaymentMethod = hasOffline || (hasPayRam && isPayRamReady) || isStripeReady;
+    const hasActivePaymentMethod = hasOffline || (hasPayRam && isPayRamReady) || (hasGanap && isGanapReady) || isStripeReady;
 
     const checksLoaded = isAccountFetched
         && isSettingsFetched
         && isOrganizerFetched
         && isProductsFetched
         && isPayRamFetched
+        && isGanapFetched
         && (!isRecurring || occurrencesQuery.isFetched);
 
     const checks: PublishCheck[] = [];
@@ -98,8 +103,8 @@ export const PublishEventModal = ({opened, onClose, event, onSuccess}: PublishEv
             blocking: true,
             icon: <IconCreditCardOff size={18}/>,
             title: t`Payment method required to publish`,
-            description: t`This event has paid tickets, but no active payment method (Crypto, Stripe, or Offline Payments) is configured.`,
-            actionLabel: t`Set up Crypto payments`,
+            description: t`This event has paid tickets, but no active payment method (Crypto, Ganap, Stripe, or Offline Payments) is configured.`,
+            actionLabel: t`Set up payments`,
             actionUrl: `/manage/organizer/${organizerId}/settings#crypto-payments`,
             secondaryActionLabel: t`Or configure payment methods in Event Settings`,
             secondaryActionUrl: `/manage/event/${eventId}/settings#payment-settings`,
