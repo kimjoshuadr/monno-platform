@@ -1,4 +1,5 @@
 import { spawn, type ChildProcess } from 'node:child_process';
+import { execFileSync } from 'node:child_process';
 import { createHmac } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import type { APIRequestContext, Page } from '@playwright/test';
@@ -18,6 +19,7 @@ import { uniqueEmail, uniqueName } from '../../utils/unique';
 
 const STUB_PORT = Number(process.env.GANAP_STUB_PORT ?? 8099);
 const STUB_URL = `http://127.0.0.1:${STUB_PORT}`;
+const DATABASE_URL = process.env.E2E_DATABASE_URL ?? '';
 
 const PROJECT_UUID = 'e2e00000-0000-4000-8000-000000000001';
 const CHECKOUT_SECRET = 'ganap-e2e-checkout-secret';
@@ -224,6 +226,17 @@ const createGanapPaymentDirect = async (
   return { status: response.status(), body: await response.json().catch(() => ({})) };
 };
 
+const ageGanapPayments = (orderShortId: string, minutes: number): void => {
+  const shortId = orderShortId.replace(/'/g, "''");
+  const sql = [
+    'update ganap_payments',
+    `set created_at = (now() at time zone 'utc') - interval '${minutes} minutes'`,
+    `where order_id = (select id from orders where short_id = '${shortId}')`,
+  ].join(' ');
+
+  execFileSync('psql', [DATABASE_URL, '--no-psqlrc', '--set', 'ON_ERROR_STOP=1', '--command', sql], { stdio: 'pipe' });
+};
+
 const sendGanapWebhook = async (
   request: APIRequestContext,
   organizerId: number,
@@ -367,6 +380,45 @@ test.describe('Ganap QR Ph', () => {
 
     const order = (await api.listOrders(event.eventId)).find((candidate) => candidate.short_id === orderShortId);
     expect(order?.status).toBe('COMPLETED');
+  });
+
+  test('a retry inside the hold reuses the QR and a later retry opens a new checkout', async ({ api, account, publicApi }) => {
+    test.skip(!DATABASE_URL, 'Set E2E_DATABASE_URL to the stack database so the spec can age the payment row.');
+
+    await configureGanapAccount(api, account.organizerId);
+    const event = await createPhpEvent(api, account.organizerId, 500);
+    await enableGanapPayments(api, event.eventId);
+    await setStubMode('qr_payload');
+
+    const order = await createReservedOrder(publicApi, event);
+    const first = await createGanapPaymentDirect(publicApi, event.eventId, order.orderShortId, order.sessionId);
+    expect(first.status, JSON.stringify(first.body)).toBe(200);
+
+    const firstCheckout = await lastCheckout();
+    expect(firstCheckout.body.idempotencyKey).toBe(`${order.orderShortId}-1`);
+    expect(firstCheckout.referenceNumber).toBe(first.body.data?.reference_number);
+
+    const insideHold = await createGanapPaymentDirect(publicApi, event.eventId, order.orderShortId, order.sessionId);
+    expect(insideHold.status, JSON.stringify(insideHold.body)).toBe(200);
+    expect(insideHold.body.data?.reference_number).toBe(first.body.data?.reference_number);
+
+    const heldCheckout = await lastCheckout();
+    expect(heldCheckout.referenceNumber).toBe(first.body.data?.reference_number);
+    expect(heldCheckout.body.idempotencyKey).toBe(`${order.orderShortId}-1`);
+
+    ageGanapPayments(order.orderShortId, 11);
+
+    const afterHold = await createGanapPaymentDirect(publicApi, event.eventId, order.orderShortId, order.sessionId);
+    expect(afterHold.status, JSON.stringify(afterHold.body)).toBe(200);
+    expect(afterHold.body.data?.reference_number).toBeTruthy();
+    expect(afterHold.body.data?.reference_number).not.toBe(first.body.data?.reference_number);
+
+    const retriedCheckout = await lastCheckout();
+    expect(retriedCheckout.body.idempotencyKey).toBe(`${order.orderShortId}-2`);
+    expect(retriedCheckout.body.externalReference).toBe(order.orderShortId);
+    expect(retriedCheckout.body.amount).toBe(500);
+    expect(retriedCheckout.signatureValid).toBe(true);
+    expect(retriedCheckout.referenceNumber).toBe(afterHold.body.data?.reference_number);
   });
 
   test('a hosted redirect hands the buyer to the Ganap page', async ({ page, api, account }) => {
