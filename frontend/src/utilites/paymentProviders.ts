@@ -14,6 +14,12 @@ export const STRIPE_ENABLED = false;
 export const PAYRAM_ENABLED = true;
 
 /**
+ * QR Ph checkout via Ganap: GCash, Maya and Philippine bank apps, paid with the
+ * organizer's own Ganap project credentials.
+ */
+export const GANAP_ENABLED = true;
+
+/**
  * The payment methods an event can actually offer.
  *
  * Providers this deployment cannot process are dropped (card payments are off,
@@ -31,6 +37,7 @@ export const resolvePaymentProviders = (providers?: PaymentProvider[] | null): P
     for (const provider of providers ?? []) {
         if (provider === 'STRIPE' && !STRIPE_ENABLED) continue;
         if (provider === 'PAYRAM' && !PAYRAM_ENABLED) continue;
+        if (provider === 'GANAP' && !GANAP_ENABLED) continue;
         resolved.add(provider);
     }
 

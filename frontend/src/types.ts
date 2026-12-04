@@ -314,6 +314,20 @@ export interface OrganizerPayRamAccountResponse {
     };
 }
 
+export interface OrganizerGanapAccountResponse {
+    configured: boolean;
+    checkout_project_uuid: string | null;
+    has_checkout_secret: boolean;
+    has_webhook_secret: boolean;
+    webhook_url: string;
+}
+
+export interface GanapAccountPayload {
+    checkout_project_uuid: string;
+    checkout_secret?: string;
+    webhook_secret?: string;
+}
+
 export interface LoginData {
     email: string;
     password: string;
@@ -351,7 +365,7 @@ export type ImageType =
 
 export type BackgroundMediaImageType = 'EVENT_BACKGROUND' | 'ORGANIZER_BACKGROUND';
 
-export type PaymentProvider = 'STRIPE' | 'OFFLINE' | 'PAYRAM';
+export type PaymentProvider = 'STRIPE' | 'OFFLINE' | 'PAYRAM' | 'GANAP';
 
 export type AttendeeDetailsCollectionMethod = 'PER_TICKET' | 'PER_ORDER';
 
@@ -1095,6 +1109,15 @@ export interface CryptoPaymentState {
     reference_id: string;
     underpaid: boolean;
     overpaid: boolean;
+}
+
+export type GanapRedirectKind = 'url' | 'qr_payload' | 'qr_image';
+
+export interface GanapPaymentSession {
+    reference_number: string;
+    redirect_kind: GanapRedirectKind;
+    redirect_value: string;
+    pay_url: string | null;
 }
 
 export interface Order {

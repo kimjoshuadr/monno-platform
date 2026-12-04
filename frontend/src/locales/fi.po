@@ -153,7 +153,7 @@ msgstr "{chipTime}, loppuunmyyty"
 msgid "{chipTime}, Sold Out, waitlist available"
 msgstr "{chipTime}, loppuunmyyty, jonotuslista auki"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:209
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:211
 msgid "{completedCount} of {totalCount} steps complete"
 msgstr "{completedCount}/{totalCount} vaihetta suoritettu"
 
@@ -207,7 +207,7 @@ msgstr "{minutes} minuuttia ja {seconds} sekuntia"
 msgid "{organizerName}'s first event"
 msgstr "{organizerName}:n ensimmäinen tapahtuma"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:93
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:95
 msgid "{productCount} ticket types configured"
 msgstr "{productCount} lipputyyppiä määritetty"
 
@@ -240,7 +240,12 @@ msgstr "{totalCount} lipputyyppiä"
 msgid "{value}px"
 msgstr ""
 
-#: src/components/layouts/EventRoom/EventRoomChrome.tsx:171
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:144
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:151
+msgid "•••• saved"
+msgstr ""
+
+#: src/components/layouts/EventRoom/EventRoomChrome.tsx:172
 msgid "© 2026 monno. All rights reserved."
 msgstr ""
 
@@ -344,7 +349,7 @@ msgstr "1 lippu"
 msgid "1 ticket type"
 msgstr "1 lipputyyppi"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:92
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:94
 msgid "1 ticket type configured"
 msgstr "1 lipputyyppi määritetty"
 
@@ -418,7 +423,7 @@ msgstr "Päivämäärän syöttökenttä. Sopii esimerkiksi syntymäajan kysymis
 msgid "A default {type} is automaticaly applied to all new products. You can override this on a per product basis."
 msgstr "Oletus{type} asetetaan automaattisesti kaikkiin uusiin tuotteisiin. Voit ohittaa tämän tuotekohtaisesti."
 
-#: src/components/common/WidgetEditor/index.tsx:312
+#: src/components/common/WidgetEditor/index.tsx:331
 msgid "A drop-in component. Render <MonnoEmbed /> where it should appear."
 msgstr ""
 
@@ -430,7 +435,7 @@ msgstr "Avattava valikko sallii vain yhden valinnan"
 msgid "A fee, like a booking fee or a service fee"
 msgstr "Maksu, kuten varausmaksu tai palvelumaksu"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:198
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:200
 msgid "A few quick steps and you're ready to start selling."
 msgstr "Muutama nopea vaihe ja olet valmis myymään."
 
@@ -442,7 +447,7 @@ msgstr "Kiinteä summa tuotetta kohti. Esim. 0,50 € per tuote"
 msgid "A grid of images, each with alt text."
 msgstr ""
 
-#: src/components/layouts/EventRoom/EventRoomChrome.tsx:152
+#: src/components/layouts/EventRoom/EventRoomChrome.tsx:153
 msgid "A home for events worth showing up for. Find what's on, save the rooms you like, and show up knowing exactly where to go."
 msgstr ""
 
@@ -529,7 +534,7 @@ msgstr "Hylätty"
 
 #: src/components/common/BlockBuilder/registry.ts:43
 #: src/components/layouts/EventHomepage/index.tsx:498
-#: src/components/layouts/OrganizerRoom/index.tsx:160
+#: src/components/layouts/OrganizerRoom/index.tsx:161
 msgid "About"
 msgstr "Tietoja"
 
@@ -546,7 +551,7 @@ msgstr "Sisällytä maksu"
 msgid "Absorb Fee"
 msgstr "Sisällytä maksu"
 
-#: src/components/common/WidgetEditor/index.tsx:218
+#: src/components/common/WidgetEditor/index.tsx:237
 msgid "Accent"
 msgstr ""
 
@@ -563,9 +568,13 @@ msgstr "Hyväksy kaikki"
 #~ msgid "Accept bank transfers, checks, or other offline payment methods"
 #~ msgstr "Hyväksy pankkisiirrot, shekit tai muut offline-maksutavat"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:89
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:93
 msgid "Accept credit card payments with Stripe"
 msgstr "Hyväksy luottokorttimaksut Stripellä"
+
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:112
+msgid "Accept GCash, Maya and QR Ph payments through your own Ganap project. Payments settle to your Ganap account."
+msgstr ""
 
 #: src/components/routes/auth/AcceptInvitation/index.tsx:87
 msgid "Accept invitation"
@@ -575,7 +584,7 @@ msgstr "Hyväksy kutsu"
 msgid "Accept Invitation"
 msgstr "Hyväksy kutsu"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:99
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:108
 msgid "Accept payment outside the platform (bank transfer, invoice, e-wallet) and mark orders as paid manually."
 msgstr ""
 
@@ -741,7 +750,7 @@ msgstr "Toiminta"
 msgid "Add {0} first"
 msgstr "Lisää ensin {0}"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:145
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:147
 msgid "Add a cover image"
 msgstr ""
 
@@ -753,7 +762,7 @@ msgstr ""
 msgid "Add a date"
 msgstr "Lisää päivämäärä"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:136
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:138
 msgid "Add a description and venue so attendees know what to expect"
 msgstr "Lisää kuvaus ja paikka, jotta osallistujat tietävät mitä odottaa"
 
@@ -809,7 +818,7 @@ msgstr "Lisää vähintään yksi aika"
 msgid "Add connection details for the online event."
 msgstr "Lisää verkkoyhteystiedot online-tapahtumalle."
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:149
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:151
 msgid "Add cover image"
 msgstr ""
 
@@ -821,7 +830,7 @@ msgstr "Lisää mukautettuja kysymyksiä lisätietojen keräämiseksi kassalla"
 msgid "Add Date"
 msgstr "Lisää päivämäärä"
 
-#: src/components/modals/PublishEventModal/index.tsx:128
+#: src/components/modals/PublishEventModal/index.tsx:133
 msgid "Add dates"
 msgstr "Lisää päivämääriä"
 
@@ -829,7 +838,7 @@ msgstr "Lisää päivämääriä"
 msgid "Add Dates"
 msgstr "Lisää päivämääriä"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:102
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:104
 msgid "Add dates and times for your recurring event"
 msgstr "Lisää päivämäärät ja ajat toistuvalle tapahtumallesi"
 
@@ -837,11 +846,11 @@ msgstr "Lisää päivämäärät ja ajat toistuvalle tapahtumallesi"
 msgid "Add description"
 msgstr "Lisää kuvaus"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:139
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:141
 msgid "Add details"
 msgstr "Lisää tiedot"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:135
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:137
 msgid "Add event details"
 msgstr "Lisää tapahtuman tiedot"
 
@@ -849,7 +858,7 @@ msgstr "Lisää tapahtuman tiedot"
 #~ msgid "Add image"
 #~ msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:168
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:182
 msgid "Add instructions for offline payments (e.g., bank transfer details, e-wallet details, payment deadlines)"
 msgstr ""
 
@@ -857,7 +866,7 @@ msgstr ""
 #~ msgid "Add instructions for offline payments (e.g., bank transfer details, where to send checks, payment deadlines)"
 #~ msgstr "Lisää ohjeet offline-maksuille (esim. pankkisiirtotiedot, shekin lähetysosoite, eräpäivät)"
 
-#: src/components/common/WidgetEditor/index.tsx:291
+#: src/components/common/WidgetEditor/index.tsx:310
 msgid "Add it to your site"
 msgstr ""
 
@@ -913,9 +922,9 @@ msgstr "Lisää osallistuja silti (ohita osallistujaraja)"
 msgid "Add this event to your calendar"
 msgstr "Lisää tämä tapahtuma kalenteriisi"
 
-#: src/components/modals/PublishEventModal/index.tsx:116
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:89
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:95
+#: src/components/modals/PublishEventModal/index.tsx:121
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:91
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:97
 msgid "Add tickets"
 msgstr "Lisää lippuja"
 
@@ -978,7 +987,7 @@ msgstr "Lisätiedot"
 #: src/components/common/OrderDetails/index.tsx:116
 #: src/components/forms/QuestionForm/index.tsx:130
 #: src/components/modals/ManageOrderModal/index.tsx:163
-#: src/components/routes/organizer/Settings/index.tsx:46
+#: src/components/routes/organizer/Settings/index.tsx:47
 #: src/components/routes/organizer/Settings/Sections/AddressSettings/index.tsx:103
 msgid "Address"
 msgstr "Osoite"
@@ -1124,11 +1133,11 @@ msgstr "Kaikkien tämän tapahtuman osallistujat"
 msgid "All attendees of this occurrence"
 msgstr "Tämän tapahtumakerran kaikki osallistujat"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:403
+#: src/components/layouts/OrganizerRoom/index.tsx:404
 msgid "All categories"
 msgstr ""
 
-#: src/components/layouts/OrganizerRoom/index.tsx:418
+#: src/components/layouts/OrganizerRoom/index.tsx:419
 msgid "All cities"
 msgstr ""
 
@@ -1207,7 +1216,7 @@ msgstr "Kaikki tulevat tapahtumat"
 msgid "All users"
 msgstr "Kaikki käyttäjät"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:181
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:195
 msgid "Allow attendees associated with unpaid orders to check in"
 msgstr "Salli maksamattomiin tilauksiin liittyvien osallistujien kirjautua sisään"
 
@@ -1249,7 +1258,7 @@ msgstr "Onko sinulla jo tili? <0>{0}</0>"
 msgid "Already in"
 msgstr "Jo sisällä"
 
-#: src/components/modals/RefundOrderModal/index.tsx:106
+#: src/components/modals/RefundOrderModal/index.tsx:114
 msgid "Already Refunded"
 msgstr "Jo hyvitetty"
 
@@ -1257,7 +1266,7 @@ msgstr "Jo hyvitetty"
 msgid "Already use Stripe on another organizer? Reuse that connection."
 msgstr "Käytätkö jo Stripeä toisella järjestäjällä? Käytä samaa yhteyttä uudelleen."
 
-#: src/components/modals/RefundOrderModal/index.tsx:164
+#: src/components/modals/RefundOrderModal/index.tsx:172
 msgid "Also cancel this order"
 msgstr "Peru myös tämä tilaus"
 
@@ -1385,7 +1394,7 @@ msgstr "Kassalla annetut vastaukset (esim. ateriavalinta)"
 msgid "Any dates you've manually customized will be kept."
 msgstr "Manuaalisesti muokkaamasi päivämäärät säilytetään."
 
-#: src/components/layouts/OrganizerRoom/index.tsx:433
+#: src/components/layouts/OrganizerRoom/index.tsx:434
 msgid "Any price"
 msgstr ""
 
@@ -1397,7 +1406,7 @@ msgstr "Kaikki lipunhaltijoiden kyselyt lähetetään tähän sähköpostiosoitt
 msgid "Any single date can differ: change its capacity in Edit Date, or a ticket's per-date quantity on that date's Products tab."
 msgstr "Yksittäinen päivämäärä voi poiketa: muuta sen kapasiteettia kohdassa Muokkaa päivämäärää tai lipun päivämääräkohtaista määrää kyseisen päivämäärän Tuotteet-välilehdellä."
 
-#: src/components/common/WidgetEditor/index.tsx:203
+#: src/components/common/WidgetEditor/index.tsx:222
 msgid "Appearance"
 msgstr "Ulkoasu"
 
@@ -1595,7 +1604,7 @@ msgstr "Haluatko varmasti poistaa tämän mallineen? Tätä toimintoa ei voi per
 msgid "Are you sure you want to delete this webhook?"
 msgstr "Haluatko varmasti poistaa tämän webhookin?"
 
-#: src/components/layouts/Checkout/index.tsx:442
+#: src/components/layouts/Checkout/index.tsx:449
 msgid "Are you sure you want to leave?"
 msgstr "Haluatko varmasti poistua?"
 
@@ -1911,7 +1920,7 @@ msgstr "Saatavilla, kun maksu on suoritettu"
 msgid "Available times on {dayName}"
 msgstr "Saatavilla olevat ajat: {dayName}"
 
-#: src/components/modals/RefundOrderModal/index.tsx:113
+#: src/components/modals/RefundOrderModal/index.tsx:121
 msgid "Available to Refund"
 msgstr "Hyvitettävissä"
 
@@ -1939,7 +1948,7 @@ msgstr "Odottaa maksua"
 
 #: src/components/layouts/CheckIn/AttendeeDetailSheet.tsx:117
 #: src/components/layouts/CheckIn/tabs/SearchTab.tsx:225
-#: src/components/layouts/Checkout/index.tsx:323
+#: src/components/layouts/Checkout/index.tsx:330
 #: src/components/routes/organizer/OrganizerDashboard/index.tsx:434
 msgid "Awaiting payment"
 msgstr "Odottaa maksua"
@@ -1980,8 +1989,8 @@ msgstr "Takaisin tileihin"
 msgid "Back to Event"
 msgstr "Takaisin tapahtumaan"
 
-#: src/components/layouts/Checkout/index.tsx:309
-#: src/components/layouts/Checkout/index.tsx:310
+#: src/components/layouts/Checkout/index.tsx:316
+#: src/components/layouts/Checkout/index.tsx:317
 msgid "Back to event page"
 msgstr "Takaisin tapahtumasivulle"
 
@@ -2054,7 +2063,7 @@ msgstr "Perushinta"
 msgid "Based on the global sale period above, not per date"
 msgstr "Perustuu yllä olevaan yleiseen myyntiaikaan, ei päiväkohtaiseen"
 
-#: src/components/routes/organizer/Settings/index.tsx:34
+#: src/components/routes/organizer/Settings/index.tsx:35
 #: src/components/routes/organizer/Settings/Sections/BasicSettings/index.tsx:65
 msgid "Basic Information"
 msgstr "Perustiedot"
@@ -2073,7 +2082,7 @@ msgstr "Koska tällä tilillä on valmiita tilauksia, tapahtumatiedot (summat, p
 msgid "Billing Address"
 msgstr "Laskutusosoite"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:191
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:205
 msgid "Billing Settings"
 msgstr "Laskutusasetukset"
 
@@ -2151,7 +2160,7 @@ msgstr "Yrityksen nimi"
 msgid "Button"
 msgstr ""
 
-#: src/components/common/WidgetEditor/index.tsx:246
+#: src/components/common/WidgetEditor/index.tsx:265
 #: src/components/routes/admin/Announcements/index.tsx:455
 #: src/components/routes/event/Settings/Sections/RegistrationSettings/index.tsx:126
 msgid "Button label"
@@ -2161,7 +2170,7 @@ msgstr "Painikkeen teksti"
 msgid "Button Label"
 msgstr "Painikkeen teksti"
 
-#: src/components/common/WidgetEditor/index.tsx:248
+#: src/components/common/WidgetEditor/index.tsx:267
 msgid "Button style"
 msgstr ""
 
@@ -2185,8 +2194,12 @@ msgstr "Ostajat voivat lisätä näitä tilaukseensa valitessaan tämän tuottee
 #~ msgid "Buyers can now pay with crypto on your events."
 #~ msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:94
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:98
 msgid "Buyers pay in stablecoins on a hosted checkout. Funds settle to your wallet automatically, on-chain, once the payment confirms."
+msgstr ""
+
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:103
+msgid "Buyers scan a QR Ph code with GCash, Maya or their bank app. Payments settle to your own Ganap account."
 msgstr ""
 
 #: src/components/common/PlatformFeesSettings/index.tsx:235
@@ -2198,7 +2211,7 @@ msgid "By adding tracking pixels, you acknowledge that you and this platform are
 msgstr "Lisäämällä seurantapikseleitä vahvistat, että sinä ja tämä alusta olette yhteisiä kerättyjen tietojen rekisterinpitäjiä. Olet vastuussa siitä, että sinulla on laillinen käsittelyperuste sovellettavien tietosuojalakien (GDPR, CCPA jne.) mukaisesti."
 
 #: src/components/routes/product-widget/CollectInformation/index.tsx:762
-#: src/components/routes/product-widget/Payment/index.tsx:192
+#: src/components/routes/product-widget/Payment/index.tsx:232
 msgid "By continuing, you agree to the <0>{0} Terms of Service</0>"
 msgstr "Jatkamalla hyväksyt <0>{0}:n käyttöehdot</0>"
 
@@ -2219,12 +2232,12 @@ msgid "Calculation Type"
 msgstr "Laskentamenetelmä"
 
 #: src/components/common/WidgetEditor/index.tsx:55
-#: src/components/layouts/OrganizerRoom/index.tsx:367
+#: src/components/layouts/OrganizerRoom/index.tsx:368
 #: src/components/routes/event/OccurrencesTab/index.tsx:501
 msgid "Calendar"
 msgstr "Kalenteri"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:514
+#: src/components/layouts/OrganizerRoom/index.tsx:515
 msgid "Calendar tools"
 msgstr ""
 
@@ -2265,7 +2278,7 @@ msgstr "Ei voi kirjautua sisään"
 #: src/components/forms/ProductForm/ProductDrawer.tsx:134
 #: src/components/modals/ManageAttendeeModal/index.tsx:184
 #: src/components/modals/ManageOrderModal/index.tsx:209
-#: src/components/modals/PublishEventModal/index.tsx:231
+#: src/components/modals/PublishEventModal/index.tsx:236
 #: src/components/routes/admin/DeletionRequests/index.tsx:178
 #: src/components/routes/event/messages.tsx:80
 #: src/components/routes/event/OccurrencesTab/index.tsx:532
@@ -2287,7 +2300,7 @@ msgstr "Peruuta"
 msgid "Cancel {count} date(s)"
 msgstr "Peruuta {count} päivämäärä(ä)"
 
-#: src/components/modals/RefundOrderModal/index.tsx:165
+#: src/components/modals/RefundOrderModal/index.tsx:173
 msgid "Cancel all products and release them back to the pool"
 msgstr "Peruuta kaikki tuotteet ja palauta ne takaisin kiintiöön"
 
@@ -2412,7 +2425,7 @@ msgstr "kapasiteetin päivitykset"
 msgid "Capacity Used"
 msgstr "Käytetty kapasiteetti"
 
-#: src/components/common/WidgetEditor/index.tsx:267
+#: src/components/common/WidgetEditor/index.tsx:286
 msgid "Cards"
 msgstr ""
 
@@ -2428,7 +2441,7 @@ msgstr "Kategoriat auttavat järjestämään tuotteitasi. Tämä otsikko näytet
 msgid "Categories reordered successfully."
 msgstr "Kategoriat järjestettiin uudelleen onnistuneesti."
 
-#: src/components/layouts/OrganizerRoom/index.tsx:394
+#: src/components/layouts/OrganizerRoom/index.tsx:395
 #: src/components/routes/event/products.tsx:99
 #: src/components/routes/event/Settings/Sections/EventDetailsForm/index.tsx:107
 msgid "Category"
@@ -2505,7 +2518,7 @@ msgstr "Kirjaa ulos"
 msgid "Check out this event: {0}"
 msgstr "Tutustu tähän tapahtumaan: {0}"
 
-#: src/components/layouts/Checkout/index.tsx:357
+#: src/components/layouts/Checkout/index.tsx:364
 msgid "Check out this event!"
 msgstr "Tutustu tähän tapahtumaan!"
 
@@ -2650,9 +2663,17 @@ msgstr "Sisäänkirjautunut"
 msgid "Checkout"
 msgstr "Kassa"
 
-#: src/components/layouts/Checkout/index.tsx:329
+#: src/components/layouts/Checkout/index.tsx:336
 msgid "Checkout · step {stepNumber} of {stepCount}"
 msgstr "Kassa · vaihe {stepNumber}/{stepCount}"
+
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:135
+msgid "Checkout project UUID"
+msgstr ""
+
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:142
+msgid "Checkout secret"
+msgstr ""
 
 #: src/components/routes/event/Settings/Sections/HomepageAndCheckoutSettings/index.tsx:84
 msgid "Checkout Settings"
@@ -2686,11 +2707,11 @@ msgstr "Valitse brändiisi sopiva fontti. Fontit ovat itse isännöityjä Bunny 
 msgid "Choose an account"
 msgstr "Valitse tili"
 
-#: src/components/common/WidgetEditor/index.tsx:192
+#: src/components/common/WidgetEditor/index.tsx:211
 msgid "Choose an event"
 msgstr ""
 
-#: src/components/common/WidgetEditor/index.tsx:293
+#: src/components/common/WidgetEditor/index.tsx:312
 msgid "Choose an event to get the code."
 msgstr ""
 
@@ -2738,22 +2759,22 @@ msgstr "Valitse, kuka maksaa palvelumaksun. Tämä ei vaikuta tileilläsi määr
 msgid "Circle"
 msgstr "Keskikerros"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:266
+#: src/components/layouts/OrganizerRoom/index.tsx:267
 msgid "cities"
 msgstr ""
 
 #: src/components/layouts/EventRoom/EventRoomChrome.tsx:51
-#: src/components/layouts/OrganizerRoom/index.tsx:542
+#: src/components/layouts/OrganizerRoom/index.tsx:543
 msgid "Cities"
 msgstr ""
 
-#: src/components/layouts/OrganizerRoom/index.tsx:266
+#: src/components/layouts/OrganizerRoom/index.tsx:267
 msgid "city"
 msgstr ""
 
 #: src/components/common/CheckoutQuestion/index.tsx:162
 #: src/components/common/LocationPicker/index.tsx:249
-#: src/components/layouts/OrganizerRoom/index.tsx:409
+#: src/components/layouts/OrganizerRoom/index.tsx:410
 #: src/components/modals/LocationEditModal/index.tsx:148
 #: src/components/routes/product-widget/CollectInformation/index.tsx:575
 #: src/components/routes/product-widget/CollectInformation/index.tsx:576
@@ -2769,7 +2790,7 @@ msgstr "Tunti T-paitalisällä"
 msgid "Clear"
 msgstr "Tyhjennä"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:450
+#: src/components/layouts/OrganizerRoom/index.tsx:451
 msgid "Clear all"
 msgstr ""
 
@@ -2777,7 +2798,7 @@ msgstr ""
 msgid "Clear day filter"
 msgstr ""
 
-#: src/components/layouts/OrganizerRoom/index.tsx:490
+#: src/components/layouts/OrganizerRoom/index.tsx:491
 msgid "Clear filters"
 msgstr ""
 
@@ -2793,7 +2814,7 @@ msgstr "Tyhjennä haku"
 msgid "Clear Search Text"
 msgstr "Tyhjennä hakuteksti"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:486
+#: src/components/layouts/OrganizerRoom/index.tsx:487
 msgid "Clear the day filter to see the rest of the calendar."
 msgstr ""
 
@@ -2831,13 +2852,13 @@ msgstr "sulje"
 #: src/components/layouts/EventRoom/index.tsx:605
 #: src/components/modals/JoinWaitlistModal/index.tsx:116
 #: src/components/modals/JoinWaitlistModal/index.tsx:143
-#: src/components/modals/RefundOrderModal/index.tsx:199
+#: src/components/modals/RefundOrderModal/index.tsx:207
 #: src/components/routes/event/OccurrencesTab/RecurrenceScheduleDrawer/index.tsx:873
 #: src/components/routes/product-widget/SelectProducts/index.tsx:967
 msgid "Close"
 msgstr "Sulje"
 
-#: src/components/layouts/EventRoom/EventRoomChrome.tsx:100
+#: src/components/layouts/EventRoom/EventRoomChrome.tsx:101
 msgid "Close menu"
 msgstr ""
 
@@ -2957,7 +2978,7 @@ msgid "Complete Order"
 msgstr "Viimeistele tilaus"
 
 #: src/components/routes/product-widget/CollectInformation/index.tsx:371
-#: src/components/routes/product-widget/Payment/index.tsx:188
+#: src/components/routes/product-widget/Payment/index.tsx:228
 msgid "Complete Payment"
 msgstr "Suorita maksu"
 
@@ -3170,6 +3191,10 @@ msgstr "Yhdistä Stripe"
 #~ msgid "Connect your bank to receive ticket sales straight to your account"
 #~ msgstr "Yhdistä pankki saadaksesi lipputulot suoraan tilillesi"
 
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:121
+msgid "Connected"
+msgstr ""
+
 #: src/components/routes/organizer/Settings/Sections/PayoutsSettings/index.tsx:298
 msgid "Connected the wrong Stripe account? Disconnect and start over."
 msgstr "Yhdistitkö väärän Stripe-tilin? Katkaise yhteys ja aloita alusta."
@@ -3190,7 +3215,7 @@ msgstr "Yhteystiedot vaaditaan verkkotapahtumille"
 
 #: src/components/common/WaitlistTable/index.tsx:152
 #: src/components/layouts/EventHomepage/index.tsx:703
-#: src/components/layouts/OrganizerRoom/index.tsx:277
+#: src/components/layouts/OrganizerRoom/index.tsx:278
 msgid "Contact"
 msgstr "Ota yhteyttä"
 
@@ -3218,7 +3243,7 @@ msgstr "Sisältö on pakollinen"
 msgid "Continue"
 msgstr "Jatka"
 
-#: src/components/common/WidgetEditor/index.tsx:275
+#: src/components/common/WidgetEditor/index.tsx:294
 msgid "Continue button text"
 msgstr ""
 
@@ -3271,7 +3296,7 @@ msgstr "Evästeasetukset"
 
 #: src/components/common/AttendeeTicket/index.tsx:188
 #: src/components/common/CopyButton/index.tsx:13
-#: src/components/common/WidgetEditor/index.tsx:443
+#: src/components/common/WidgetEditor/index.tsx:464
 #: src/components/modals/CheckInListSuccessModal/index.tsx:42
 #: src/components/modals/EventLiveCelebrationModal/index.tsx:75
 #: src/components/modals/ManageOrderModal/index.tsx:180
@@ -3298,7 +3323,7 @@ msgid "Copied!"
 msgstr "Kopioitu!"
 
 #: src/components/common/CopyButton/index.tsx:13
-#: src/components/common/WidgetEditor/index.tsx:443
+#: src/components/common/WidgetEditor/index.tsx:464
 #: src/components/modals/CheckInListSuccessModal/index.tsx:42
 #: src/components/modals/EventLiveCelebrationModal/index.tsx:75
 #: src/components/modals/ManageOrderModal/index.tsx:180
@@ -3364,7 +3389,7 @@ msgstr "Kopioi leikepöydälle"
 msgid "Copy URL"
 msgstr "Kopioi URL"
 
-#: src/components/common/WidgetEditor/index.tsx:232
+#: src/components/common/WidgetEditor/index.tsx:251
 msgid "Corners"
 msgstr ""
 
@@ -3405,7 +3430,7 @@ msgstr "Päivämäärää ei voitu tallentaa"
 msgid "Could not sign you in automatically. Opening the console — use \"Forgot password\" if you don't have your login."
 msgstr ""
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:76
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:78
 msgid "Couldn't send verification email. Please try again."
 msgstr "Vahvistussähköpostia ei voitu lähettää. Yritä uudelleen."
 
@@ -3433,7 +3458,7 @@ msgstr ""
 msgid "Cover Image"
 msgstr "Kansikuva"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:147
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:149
 msgid "Cover image added"
 msgstr "Kansikuva lisätty"
 
@@ -3497,6 +3522,10 @@ msgstr "Luo kampanjakoodi"
 #: src/components/modals/CreateCheckInListModal/index.tsx:71
 msgid "Create a Ticket"
 msgstr "Luo lippu"
+
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:157
+msgid "Create a Webhook project in Ganap and paste this URL"
+msgstr ""
 
 #: src/components/modals/CreateOrganizerModal/index.tsx:24
 msgid "Create additional organizers to manage separate brands, departments, or event series under one account. Each organizer has its own events, settings, and public page."
@@ -3577,8 +3606,8 @@ msgstr "Luo päivämäärä"
 msgid "Create discounts, access codes for hidden tickets, and special offers."
 msgstr "Luo alennuksia, pääsykoodeja piilotettuihin lippuihin ja erikoistarjouksia."
 
-#: src/components/layouts/EventRoom/EventRoomChrome.tsx:93
-#: src/components/layouts/EventRoom/EventRoomChrome.tsx:130
+#: src/components/layouts/EventRoom/EventRoomChrome.tsx:94
+#: src/components/layouts/EventRoom/EventRoomChrome.tsx:131
 #: src/components/routes/organizer/OrganizerDashboard/index.tsx:404
 msgid "Create event"
 msgstr "Luo tapahtuma"
@@ -3699,11 +3728,11 @@ msgstr "Luodaan järjestäjäprofiiliasi, odota hetki"
 msgid "Crowd under red light"
 msgstr ""
 
-#: src/components/routes/product-widget/Payment/index.tsx:157
+#: src/components/routes/product-widget/Payment/index.tsx:185
 msgid "Crypto"
 msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:93
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:97
 msgid "Crypto (USDT / USDC)"
 msgstr ""
 
@@ -3715,11 +3744,11 @@ msgstr ""
 msgid "Crypto payments"
 msgstr ""
 
-#: src/components/routes/organizer/Settings/index.tsx:82
+#: src/components/routes/organizer/Settings/index.tsx:83
 msgid "Crypto Payments"
 msgstr ""
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:127
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:129
 msgid "Crypto payments active"
 msgstr ""
 
@@ -3814,7 +3843,7 @@ msgstr "Asiakas"
 msgid "Customer link copied to clipboard"
 msgstr "Asiakaslinkki kopioitiin leikepöydälle"
 
-#: src/components/modals/RefundOrderModal/index.tsx:158
+#: src/components/modals/RefundOrderModal/index.tsx:166
 msgid "Customer will receive an email confirming the refund"
 msgstr "Asiakas saa sähköpostin, joka vahvistaa hyvityksen"
 
@@ -3923,16 +3952,16 @@ msgstr "Vaaravyöhyke"
 #: src/components/routes/account/ManageAccount/sections/DangerZone/index.tsx:80
 #: src/components/routes/event/OccurrencesTab/OccurrenceEditModal/index.tsx:572
 #: src/components/routes/event/Settings/index.tsx:119
-#: src/components/routes/organizer/Settings/index.tsx:88
+#: src/components/routes/organizer/Settings/index.tsx:95
 msgid "Danger Zone"
 msgstr "Vaaravyöhyke"
 
 #: src/components/common/ThemeColorControls/index.tsx:93
-#: src/components/common/WidgetEditor/index.tsx:211
+#: src/components/common/WidgetEditor/index.tsx:230
 msgid "Dark"
 msgstr "Tumma"
 
-#: src/components/common/WidgetEditor/index.tsx:354
+#: src/components/common/WidgetEditor/index.tsx:373
 msgid "Dark site"
 msgstr ""
 
@@ -4007,7 +4036,7 @@ msgstr "Päivämäärä avattiin uudelleen myyntiä varten"
 msgid "Date updated successfully"
 msgstr "Päivämäärä päivitettiin onnistuneesti"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:539
+#: src/components/layouts/OrganizerRoom/index.tsx:540
 #: src/components/routes/event/OccurrencesTab/RecurrenceScheduleDrawer/index.tsx:809
 #: src/components/routes/event/OccurrencesTab/RecurrenceScheduleDrawer/index.tsx:1094
 msgid "dates"
@@ -4017,7 +4046,7 @@ msgstr "päivät"
 msgid "Dates are managed per occurrence"
 msgstr "Päivät hallitaan tapahtumakertaa kohden"
 
-#: src/components/common/WidgetEditor/index.tsx:269
+#: src/components/common/WidgetEditor/index.tsx:288
 msgid "Dates to show"
 msgstr ""
 
@@ -4236,7 +4265,7 @@ msgstr ""
 msgid "Description"
 msgstr "Kuvaus"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:137
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:139
 msgid "Description and venue added"
 msgstr "Kuvaus ja paikka lisätty"
 
@@ -4252,7 +4281,7 @@ msgstr "Poista kaikki valinnat"
 msgid "Design Elements"
 msgstr "Suunnitteluelementit"
 
-#: src/components/common/WidgetEditor/index.tsx:345
+#: src/components/common/WidgetEditor/index.tsx:364
 msgid "Desktop"
 msgstr ""
 
@@ -4346,7 +4375,7 @@ msgstr "Sulje"
 msgid "Dismiss announcement"
 msgstr "Piilota ilmoitus"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:185
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:187
 msgid "Dismiss setup checklist"
 msgstr "Sulje asennuslista"
 
@@ -4374,7 +4403,7 @@ msgstr "Näyttönimi"
 msgid "Displayed behind your page. We recommend 1280x720 or larger."
 msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:214
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:228
 msgid "Document Label"
 msgstr "Asiakirjan huomautus"
 
@@ -4414,7 +4443,7 @@ msgstr "Lataa CSV"
 msgid "Download invoice"
 msgstr "Lataa lasku"
 
-#: src/components/layouts/Checkout/index.tsx:377
+#: src/components/layouts/Checkout/index.tsx:384
 msgid "Download Invoice"
 msgstr "Lataa lasku"
 
@@ -4426,7 +4455,7 @@ msgstr "Lataa QR-koodi"
 msgid "Download sales, attendee, and financial reports for all completed orders."
 msgstr "Lataa myynti-, osallistuja- ja talousraportit kaikista valmiista tilauksista."
 
-#: src/components/layouts/Checkout/index.tsx:187
+#: src/components/layouts/Checkout/index.tsx:230
 #: src/hooks/useOrderActions.tsx:76
 msgid "Downloading Invoice"
 msgstr "Ladataan laskua"
@@ -4823,7 +4852,7 @@ msgid "Email Preview"
 msgstr "Sähköpostin esikatselu"
 
 #: src/components/common/EmailTemplateSettings/EmailTemplateSettingsBase.tsx:349
-#: src/components/routes/organizer/Settings/index.tsx:70
+#: src/components/routes/organizer/Settings/index.tsx:71
 msgid "Email Templates"
 msgstr "Sähköpostipohjat"
 
@@ -4831,7 +4860,7 @@ msgstr "Sähköpostipohjat"
 msgid "Email Verification Required"
 msgstr "Sähköpostivarmistus vaaditaan"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:159
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:161
 msgid "Email verified"
 msgstr "Sähköposti vahvistettu"
 
@@ -4848,7 +4877,7 @@ msgstr ""
 #~ msgid "Embed Code"
 #~ msgstr "Upotuskoodi"
 
-#: src/components/common/WidgetEditor/index.tsx:392
+#: src/components/common/WidgetEditor/index.tsx:411
 msgid "Embed preview"
 msgstr ""
 
@@ -4856,7 +4885,7 @@ msgstr ""
 #~ msgid "Embed Script"
 #~ msgstr "Upotusskripti"
 
-#: src/components/common/WidgetEditor/index.tsx:171
+#: src/components/common/WidgetEditor/index.tsx:190
 msgid "Embed type"
 msgstr ""
 
@@ -4876,7 +4905,7 @@ msgstr "Upotettava widget"
 msgid "Embedded content"
 msgstr ""
 
-#: src/components/common/WidgetEditor/index.tsx:163
+#: src/components/common/WidgetEditor/index.tsx:182
 #: src/components/layouts/Event/index.tsx:144
 #: src/components/layouts/OrganizerLayout/index.tsx:134
 msgid "Embeds"
@@ -4898,7 +4927,7 @@ msgstr "Ota osallistujien itsepalvelu käyttöön"
 msgid "Enable attendee self-service by default"
 msgstr "Ota osallistujien itsepalvelu oletuksena käyttöön"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:205
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:219
 msgid "Enable Invoicing"
 msgstr "Ota laskutus käyttöön"
 
@@ -5039,6 +5068,10 @@ msgstr "Anna sukunimi"
 msgid "Enter new password"
 msgstr "Anna uusi salasana"
 
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:53
+msgid "Enter the checkout project UUID from Ganap"
+msgstr ""
+
 #: src/components/forms/AffiliateForm/index.tsx:39
 msgid "Enter unique affiliate code"
 msgstr "Anna uniikki kumppanikoodi"
@@ -5082,7 +5115,7 @@ msgid "Entry"
 msgstr ""
 
 #: src/components/common/OrganizerWebhookTable/index.tsx:149
-#: src/components/layouts/Checkout/index.tsx:195
+#: src/components/layouts/Checkout/index.tsx:238
 #: src/hooks/useOrderActions.tsx:84
 msgid "Error"
 msgstr "Virhe"
@@ -5116,7 +5149,7 @@ msgstr "Välttämättömät"
 msgid "EUR"
 msgstr "EUR"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:440
+#: src/components/layouts/OrganizerRoom/index.tsx:441
 #: src/components/layouts/OrganizerRoom/RoomDayPanel.tsx:42
 #: src/components/layouts/OrganizerRoom/RoomMonthPicker.tsx:129
 #: src/components/layouts/OrganizerRoom/RoomMonthView.tsx:164
@@ -5125,7 +5158,7 @@ msgid "event"
 msgstr ""
 
 #: src/components/common/AdminOrdersTable/index.tsx:72
-#: src/components/common/WidgetEditor/index.tsx:191
+#: src/components/common/WidgetEditor/index.tsx:210
 #: src/components/routes/admin/Dashboard/index.tsx:282
 #: src/components/routes/admin/Dashboard/index.tsx:331
 #: src/components/routes/admin/Messages/index.tsx:163
@@ -5168,7 +5201,7 @@ msgstr "Tapahtuma vahvistettu roskapostiksi"
 msgid "Event Cover Image"
 msgstr "Tapahtuman kansikuva"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:195
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:197
 msgid "Event created"
 msgstr "Tapahtuma luotu"
 
@@ -5191,7 +5224,7 @@ msgid "Event date display"
 msgstr "Tapahtumapäivän näyttö"
 
 #: src/components/routes/account/ManageAccount/sections/EventDefaultsSettings/index.tsx:5
-#: src/components/routes/organizer/Settings/index.tsx:40
+#: src/components/routes/organizer/Settings/index.tsx:41
 #: src/components/routes/organizer/Settings/Sections/EventDefaults/index.tsx:73
 msgid "Event Defaults"
 msgstr "Tapahtuman oletusasetukset"
@@ -5263,7 +5296,7 @@ msgstr "Tapahtuma-asetukset"
 #: src/components/common/EventCard/index.tsx:69
 #: src/components/common/StatusToggle/index.tsx:62
 #: src/components/layouts/Event/index.tsx:199
-#: src/components/modals/PublishEventModal/index.tsx:148
+#: src/components/modals/PublishEventModal/index.tsx:153
 msgid "Event status update failed. Please try again later"
 msgstr "Tapahtuman tilan päivitys epäonnistui. Yritä myöhemmin uudelleen"
 
@@ -5281,7 +5314,7 @@ msgstr "Tapahtuman otsikko"
 msgid "Event Too New"
 msgstr "Tapahtuma on liian uusi"
 
-#: src/components/routes/event/EventDashboard/index.tsx:277
+#: src/components/routes/event/EventDashboard/index.tsx:281
 msgid "Event totals"
 msgstr "Tapahtuman yhteissummat"
 
@@ -5299,7 +5332,7 @@ msgstr "Tapahtuma päivitetty"
 msgid "Event website"
 msgstr ""
 
-#: src/components/layouts/OrganizerRoom/index.tsx:440
+#: src/components/layouts/OrganizerRoom/index.tsx:441
 #: src/components/layouts/OrganizerRoom/RoomDayPanel.tsx:42
 #: src/components/layouts/OrganizerRoom/RoomMonthPicker.tsx:129
 #: src/components/layouts/OrganizerRoom/RoomMonthView.tsx:164
@@ -5429,7 +5462,7 @@ msgstr "Vanhentumispäivä"
 msgid "Export"
 msgstr "Vie"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:557
+#: src/components/layouts/OrganizerRoom/index.tsx:558
 msgid "Export .ics"
 msgstr ""
 
@@ -5492,7 +5525,7 @@ msgstr "Epäonnistui"
 msgid "Failed Jobs"
 msgstr "Epäonnistuneet tehtävät"
 
-#: src/components/layouts/Checkout/index.tsx:210
+#: src/components/layouts/Checkout/index.tsx:124
 msgid "Failed to abandon order. Please try again."
 msgstr "Tilauksen hylkääminen epäonnistui. Yritä uudelleen."
 
@@ -5607,7 +5640,7 @@ msgstr "Kysymyksen poisto epäonnistui"
 msgid "Failed to delete template"
 msgstr "Mallin poisto epäonnistui"
 
-#: src/components/layouts/Checkout/index.tsx:196
+#: src/components/layouts/Checkout/index.tsx:239
 #: src/hooks/useOrderActions.tsx:85
 msgid "Failed to download invoice. Please try again."
 msgstr "Laskun lataus epäonnistui. Yritä uudelleen."
@@ -5957,7 +5990,7 @@ msgstr "Ensimmäiset 90 päivää"
 msgid "First attendee"
 msgstr "Ensimmäinen osallistuja"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:230
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:244
 msgid "First Invoice Number"
 msgstr "Ensimmäinen laskun numero"
 
@@ -5997,7 +6030,7 @@ msgstr "Etunimen pitää olla 1–50 merkkiä pitkä"
 msgid "First Used"
 msgstr "Ensimmäinen käyttö"
 
-#: src/components/common/WidgetEditor/index.tsx:284
+#: src/components/common/WidgetEditor/index.tsx:303
 msgid "Fit height to content"
 msgstr ""
 
@@ -6005,7 +6038,7 @@ msgstr ""
 msgid "Fitness"
 msgstr "Fitness"
 
-#: src/components/modals/PublishEventModal/index.tsx:221
+#: src/components/modals/PublishEventModal/index.tsx:226
 msgid "Fix issues to publish"
 msgstr "Korjaa ongelmat julkaisua varten"
 
@@ -6108,7 +6141,7 @@ msgstr "Neljäs"
 #: src/components/layouts/EventRoom/index.tsx:540
 #: src/components/layouts/EventRoom/index.tsx:617
 #: src/components/layouts/EventRoom/index.tsx:741
-#: src/components/layouts/OrganizerRoom/index.tsx:434
+#: src/components/layouts/OrganizerRoom/index.tsx:435
 #: src/components/routes/product-widget/SelectProducts/Prices/Tiered/index.tsx:157
 #: src/components/routes/product-widget/SelectProducts/Prices/Tiered/index.tsx:228
 msgid "Free"
@@ -6165,7 +6198,7 @@ msgstr "Täydellinen datan omistajuus"
 msgid "Full event"
 msgstr "Koko tapahtuma"
 
-#: src/components/modals/RefundOrderModal/index.tsx:130
+#: src/components/modals/RefundOrderModal/index.tsx:138
 msgid "Full refund"
 msgstr "Täysi hyvitys"
 
@@ -6184,6 +6217,58 @@ msgstr "Tulevat päivät kopioidaan ja kapasiteetti nollataan"
 #: src/components/common/BlockBuilder/registry.ts:125
 #: src/components/layouts/HomepageBlocks/index.tsx:89
 msgid "Gallery"
+msgstr ""
+
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:111
+msgid "Ganap"
+msgstr ""
+
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:102
+msgid "Ganap (GCash, Maya, QR Ph)"
+msgstr ""
+
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:99
+msgid "Ganap account removed."
+msgstr ""
+
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:58
+msgid "Ganap checkout could not be started. Please try again or pick another payment method."
+msgstr ""
+
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:172
+msgid "Ganap documentation"
+msgstr ""
+
+#: src/components/modals/RefundOrderModal/index.tsx:101
+msgid "Ganap has no refund API — refund the buyer in your Ganap dashboard or directly; this records the refund here."
+msgstr ""
+
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:151
+msgid "Ganap only handles Philippine pesos, and this event is priced in {eventCurrency}. Buyers will not be offered Ganap until the event currency is PHP."
+msgstr ""
+
+#: src/components/routes/organizer/Settings/index.tsx:89
+msgid "Ganap Payments"
+msgstr ""
+
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:129
+msgid "Ganap payments active"
+msgstr ""
+
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:103
+msgid "Ganap payments are not available for this event."
+msgstr ""
+
+#: src/components/modals/RefundOrderModal/index.tsx:67
+msgid "Ganap refund recorded successfully."
+msgstr ""
+
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:86
+msgid "Ganap settings saved."
+msgstr ""
+
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:125
+msgid "Ganap stays hidden at checkout until the project UUID and both secrets are saved."
 msgstr ""
 
 #: src/components/routes/organizer/Settings/Sections/PayRamSettings/index.tsx:231
@@ -6236,7 +6321,7 @@ msgid "Get started"
 msgstr "Aloita"
 
 #: src/components/common/WidgetEditor/index.tsx:93
-#: src/components/common/WidgetEditor/index.tsx:424
+#: src/components/common/WidgetEditor/index.tsx:445
 #: src/components/layouts/EventRoom/index.tsx:213
 #: src/components/routes/embed/EventCard.tsx:68
 msgid "Get tickets"
@@ -6253,7 +6338,7 @@ msgstr "Hanki liput"
 #~ msgid "Get Tickets Button Text"
 #~ msgstr "Hanki liput -painikkeen teksti"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:206
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:208
 msgid "Get your event ready"
 msgstr "Valmistele tapahtumasi"
 
@@ -6412,7 +6497,7 @@ msgstr ""
 msgid "Hero band"
 msgstr ""
 
-#: src/components/routes/event/EventDashboard/index.tsx:218
+#: src/components/routes/event/EventDashboard/index.tsx:221
 msgid "Hi {0} 👋"
 msgstr "Hei {0} 👋"
 
@@ -6636,7 +6721,7 @@ msgstr ""
 msgid "How VAT is applied to the platform fees we charge you."
 msgstr "Miten ALV lasketaan perimäämme palvelumaksuun."
 
-#: src/components/common/WidgetEditor/index.tsx:297
+#: src/components/common/WidgetEditor/index.tsx:316
 msgid "HTML"
 msgstr ""
 
@@ -6696,7 +6781,7 @@ msgstr "Jos kenttä jätetään tyhjäksi, osoite käytetään Google Maps -link
 msgid "If checked, this category will be hidden from the public."
 msgstr "Jos valittuna, tämä kategoria piilotetaan julkiselta yleisöltä."
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:182
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:196
 msgid "If enabled, check-in staff can either mark attendees as checked in or mark the order as paid and check in the attendees. If disabled, attendees associated with unpaid orders cannot be checked in."
 msgstr "Jos ominaisuus on käytössä, sisäänkirjaushenkilöstö voi merkitä osallistujat sisäänkirjatuiksi tai merkitä tilauksen maksetuksi ja kirjata osallistujat sisään. Jos ominaisuus on pois päältä, maksamattomien tilausten osallistujia ei voi kirjata sisään."
 
@@ -6740,7 +6825,7 @@ msgstr "Kuvan URL"
 msgid "Images"
 msgstr "Kuvat"
 
-#: src/components/routes/organizer/Settings/index.tsx:52
+#: src/components/routes/organizer/Settings/index.tsx:53
 msgid "Images & Branding"
 msgstr ""
 
@@ -6797,7 +6882,7 @@ msgstr "Paikan päällä — määritä tapahtumapaikka"
 msgid "In progress"
 msgstr "Käynnissä"
 
-#: src/components/common/WidgetEditor/index.tsx:308
+#: src/components/common/WidgetEditor/index.tsx:327
 msgid "In the block editor add a \"Custom HTML\" block and paste this. Nothing to install."
 msgstr ""
 
@@ -6968,20 +7053,20 @@ msgstr "Kutsuttu"
 msgid "Invoice"
 msgstr "Lasku"
 
-#: src/components/layouts/Checkout/index.tsx:192
+#: src/components/layouts/Checkout/index.tsx:235
 #: src/hooks/useOrderActions.tsx:81
 msgid "Invoice downloaded successfully"
 msgstr "Lasku ladattu onnistuneesti"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:276
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:290
 msgid "Invoice Notes"
 msgstr "Laskun muistiinpanot"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:221
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:235
 msgid "Invoice Numbering"
 msgstr "Laskun numerointi"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:201
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:215
 msgid "Invoice Settings"
 msgstr "Laskuasetukset"
 
@@ -6997,7 +7082,7 @@ msgstr ""
 msgid "It happens on more than one date"
 msgstr "Se tapahtuu useampana päivänä"
 
-#: src/components/layouts/ProductWidget/index.tsx:75
+#: src/components/layouts/ProductWidget/index.tsx:85
 msgid "It may have been unpublished or removed. Please check the link and try again."
 msgstr "Se on saattanut poistua julkaisusta tai tulla poistetuksi. Tarkista linkki ja yritä uudelleen."
 
@@ -7087,6 +7172,10 @@ msgstr "juuri nyt"
 #: src/components/routes/event/EventDashboard/NextOccurrenceHero/index.tsx:161
 msgid "Just wrapped"
 msgstr "Juuri päättynyt"
+
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:102
+msgid "Keep"
+msgstr ""
 
 #: src/components/routes/organizer/Settings/Sections/PayoutsSettings/index.tsx:120
 msgid "Keep connection"
@@ -7247,7 +7336,7 @@ msgstr "Myöhemmin"
 msgid "Latest check-ins"
 msgstr "Viimeisimmät sisäänkirjautumiset"
 
-#: src/components/common/WidgetEditor/index.tsx:261
+#: src/components/common/WidgetEditor/index.tsx:280
 msgid "Layout"
 msgstr ""
 
@@ -7255,7 +7344,11 @@ msgstr ""
 msgid "Leave “from” as today to start right away."
 msgstr "Jätä “from” tänään aloittaaksesi välittömästi."
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:215
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:165
+msgid "Leave a secret blank to keep the one already saved."
+msgstr ""
+
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:229
 msgid "Leave blank to use the default word \"Invoice\""
 msgstr "Jätä tyhjäksi käyttääksesi oletussanaa \"Invoice\""
 
@@ -7288,11 +7381,11 @@ msgid "Library"
 msgstr "Kirjasto"
 
 #: src/components/common/ThemeColorControls/index.tsx:84
-#: src/components/common/WidgetEditor/index.tsx:210
+#: src/components/common/WidgetEditor/index.tsx:229
 msgid "Light"
 msgstr "Vaalea"
 
-#: src/components/common/WidgetEditor/index.tsx:354
+#: src/components/common/WidgetEditor/index.tsx:373
 msgid "Light site"
 msgstr ""
 
@@ -7310,7 +7403,7 @@ msgid "Lineup"
 msgstr ""
 
 #: src/components/common/BlockBuilder/index.tsx:436
-#: src/components/common/WidgetEditor/index.tsx:300
+#: src/components/common/WidgetEditor/index.tsx:319
 msgid "Link"
 msgstr ""
 
@@ -7334,8 +7427,8 @@ msgstr "LinkedIn"
 msgid "Links Allowed"
 msgstr "Linkit sallittu"
 
-#: src/components/common/WidgetEditor/index.tsx:267
-#: src/components/layouts/OrganizerRoom/index.tsx:367
+#: src/components/common/WidgetEditor/index.tsx:286
+#: src/components/layouts/OrganizerRoom/index.tsx:368
 #: src/components/routes/event/OccurrencesTab/index.tsx:500
 msgid "List"
 msgstr "Luettelo"
@@ -7343,7 +7436,7 @@ msgstr "Luettelo"
 #: src/components/common/EventCard/index.tsx:89
 #: src/components/layouts/Event/index.tsx:225
 #: src/components/layouts/OrganizerLayout/index.tsx:239
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:113
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:115
 msgid "Live"
 msgstr "Live"
 
@@ -7475,11 +7568,11 @@ msgstr "Etsi lippuni"
 msgid "Main Office"
 msgstr "Pääkonttori"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:194
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:208
 msgid "Make billing address mandatory during checkout"
 msgstr "Tee laskutusosoitteesta pakollinen kassalla"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:112
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:114
 msgid "Make it visible so people can buy tickets"
 msgstr "Tee se näkyväksi, jotta ihmiset voivat ostaa lippuja"
 
@@ -7525,7 +7618,7 @@ msgstr "Hallinnoi Stripella"
 msgid "Manage order"
 msgstr "Hallinnoi tilausta"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:107
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:116
 msgid "Manage payment and invoicing settings for this event."
 msgstr "Hallinnoi tämän tapahtuman maksamis- ja laskutusasetuksia."
 
@@ -7533,7 +7626,7 @@ msgstr "Hallinnoi tämän tapahtuman maksamis- ja laskutusasetuksia."
 msgid "Manage Profile"
 msgstr "Hallinnoi profiilia"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:105
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:107
 #: src/components/routes/event/Settings/Sections/EventDetailsForm/index.tsx:134
 msgid "Manage schedule"
 msgstr "Hallinnoi aikataulua"
@@ -7596,7 +7689,7 @@ msgstr "Merkitse maksetuksi"
 msgid "Mark as validated (admin override)"
 msgstr "Merkitse validoiduksi (ylläpitäjän yliajo)"
 
-#: src/components/common/WidgetEditor/index.tsx:212
+#: src/components/common/WidgetEditor/index.tsx:231
 msgid "Match visitor"
 msgstr ""
 
@@ -7736,8 +7829,8 @@ msgstr "Sekalaiset asetukset"
 msgid "mixed"
 msgstr "sekoitettu"
 
-#: src/components/common/WidgetEditor/index.tsx:346
-#: src/components/layouts/EventRoom/EventRoomChrome.tsx:123
+#: src/components/common/WidgetEditor/index.tsx:365
+#: src/components/layouts/EventRoom/EventRoomChrome.tsx:124
 msgid "Mobile"
 msgstr ""
 
@@ -7819,7 +7912,7 @@ msgstr "Kuukausittain"
 msgid "months"
 msgstr "kuukautta"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:504
+#: src/components/layouts/OrganizerRoom/index.tsx:505
 #: src/components/layouts/OrganizerRoom/RoomMonthView.tsx:141
 #: src/components/routes/event/OccurrencesTab/CalendarView/index.tsx:270
 msgid "more"
@@ -7992,8 +8085,8 @@ msgstr "Seuraava kuukausi"
 msgid "Next occurrence"
 msgstr "Seuraava ajankohta"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:333
-#: src/components/layouts/OrganizerRoom/index.tsx:546
+#: src/components/layouts/OrganizerRoom/index.tsx:334
+#: src/components/layouts/OrganizerRoom/index.tsx:547
 msgid "Next up"
 msgstr ""
 
@@ -8010,7 +8103,7 @@ msgstr "Seuraavaksi: maksu"
 #~ msgstr ""
 
 #: src/components/routes/product-widget/CollectInformation/index.tsx:438
-#: src/components/routes/product-widget/Payment/index.tsx:110
+#: src/components/routes/product-widget/Payment/index.tsx:132
 msgid "Next: review your order"
 msgstr "Seuraavaksi: tarkastele tilaustasi"
 
@@ -8151,7 +8244,7 @@ msgstr "Suodattimesi eivät vastaa yhtään päivää."
 msgid "No dates match your search"
 msgstr "Hakuusi ei vastaa yhtään päivää."
 
-#: src/components/modals/PublishEventModal/index.tsx:126
+#: src/components/modals/PublishEventModal/index.tsx:131
 msgid "No dates scheduled"
 msgstr "Ei ajastettuja päiviä"
 
@@ -8276,7 +8369,7 @@ msgstr "Ei maksettuja tilauksia"
 #~ msgid "No past events"
 #~ msgstr "Ei menneitä tapahtumia"
 
-#: src/components/routes/product-widget/Payment/index.tsx:101
+#: src/components/routes/product-widget/Payment/index.tsx:123
 msgid "No payment methods are currently available. Please contact the event organizer for assistance."
 msgstr "Maksutapoja ei ole tällä hetkellä saatavilla. Ota yhteyttä tapahtuman järjestäjään saadaksesi apua."
 
@@ -8376,7 +8469,7 @@ msgstr "Veroja tai maksuja ei ole lisätty."
 msgid "No Tickets Found"
 msgstr "Lippuja ei löytynyt"
 
-#: src/components/modals/PublishEventModal/index.tsx:114
+#: src/components/modals/PublishEventModal/index.tsx:119
 msgid "No tickets to sell"
 msgstr "Ei myytäviä lippuja"
 
@@ -8418,11 +8511,11 @@ msgstr "Tälle päätepisteelle ei ole vielä kirjattu webhook-tapahtumia. Tapah
 msgid "No Webhooks"
 msgstr "Ei webhookeja"
 
-#: src/components/common/WidgetEditor/index.tsx:316
+#: src/components/common/WidgetEditor/index.tsx:335
 msgid "No website? Share the page — or print the QR code."
 msgstr ""
 
-#: src/components/layouts/Checkout/index.tsx:452
+#: src/components/layouts/Checkout/index.tsx:459
 msgid "No, keep me here"
 msgstr "Ei, pidä minut täällä"
 
@@ -8464,9 +8557,9 @@ msgstr "Ei kirjattu sisään"
 msgid "Not Checked In"
 msgstr "Ei kirjattu sisään"
 
-#: src/components/routes/organizer/Settings/Sections/PayRamSettings/index.tsx:233
-#~ msgid "Not configured"
-#~ msgstr ""
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:121
+msgid "Not configured"
+msgstr ""
 
 #: src/components/common/CapacityHelp/index.tsx:65
 msgid "Not counted"
@@ -8492,11 +8585,11 @@ msgstr "Ei vielä myynnissä"
 msgid "Notes"
 msgstr "Muistiinpanot"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:483
+#: src/components/layouts/OrganizerRoom/index.tsx:484
 msgid "Nothing matches that yet"
 msgstr ""
 
-#: src/components/layouts/OrganizerRoom/index.tsx:483
+#: src/components/layouts/OrganizerRoom/index.tsx:484
 msgid "Nothing on that day"
 msgstr ""
 
@@ -8528,11 +8621,11 @@ msgstr "marraskuu"
 msgid "Number of dates to create"
 msgstr "Luotavien päivämäärien määrä"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:241
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:255
 msgid "Number of days allowed for payment (leave blank to omit payment terms from invoices)"
 msgstr "Sallittujen maksupäivien määrä (jätä tyhjäksi poistaaksesi maksuehdot laskuilta)"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:223
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:237
 msgid "Number Prefix"
 msgstr "Numeroesivalinta"
 
@@ -8588,7 +8681,7 @@ msgstr "joka kuukausi"
 msgid "Off"
 msgstr "Pois päältä"
 
-#: src/components/common/WidgetEditor/index.tsx:285
+#: src/components/common/WidgetEditor/index.tsx:304
 msgid "Off: the embed fills the height of its container."
 msgstr ""
 
@@ -8625,19 +8718,19 @@ msgstr "Tarjoukset vanhenevat {timeoutHours} tunnin kuluttua."
 #: src/components/common/OrdersTable/index.tsx:300
 #: src/components/layouts/CheckIn/index.tsx:573
 #: src/components/layouts/CheckIn/index.tsx:575
-#: src/components/routes/product-widget/Payment/index.tsx:168
+#: src/components/routes/product-widget/Payment/index.tsx:207
 msgid "Offline"
 msgstr "Offline"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:160
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:174
 msgid "Offline orders are not reflected in event statistics until the order is marked as paid."
 msgstr "Offline-tilaukset eivät näy tapahtuman tilastoissa ennen kuin tilaus merkitään maksetuksi."
 
-#: src/components/routes/product-widget/Payment/index.tsx:91
+#: src/components/routes/product-widget/Payment/index.tsx:113
 msgid "Offline payment failed. Please try again or contact the event organizer."
 msgstr "Offline-maksu epäonnistui. Yritä uudelleen tai ota yhteyttä tapahtuman järjestäjään."
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:166
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:180
 msgid "Offline Payment Instructions"
 msgstr "Offline-maksuohjeet"
 
@@ -8645,11 +8738,11 @@ msgstr "Offline-maksuohjeet"
 #~ msgid "Offline Payments"
 #~ msgstr "Offline-maksut"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:154
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:168
 msgid "Offline Payments Information"
 msgstr "Offline-maksujen tiedot"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:149
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:163
 msgid "Offline Payments Settings"
 msgstr "Offline-maksuasetukset"
 
@@ -8739,7 +8832,7 @@ msgstr "Käynnissä"
 #: src/components/routes/product-widget/OccurrenceSelector/index.tsx:122
 #: src/components/routes/product-widget/OccurrenceSelector/index.tsx:248
 #: src/components/routes/product-widget/OccurrenceSelector/index.tsx:346
-#: src/components/routes/product-widget/Payment/index.tsx:146
+#: src/components/routes/product-widget/Payment/index.tsx:174
 msgid "Online"
 msgstr "Verkossa"
 
@@ -8763,7 +8856,7 @@ msgstr "Verkossa ja paikan päällä — katso aikataulu"
 #~ msgid "Online card payments are unavailable in this region. Take payment outside the platform and mark each order as paid once the money arrives. Add your payment instructions below so buyers know how to pay."
 #~ msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:116
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:125
 msgid "Online card payments are unavailable in this region. You can accept crypto payments directly, or take payment outside the platform and mark each order as paid once the money arrives — add your payment instructions below so buyers know how to pay."
 msgstr ""
 
@@ -8866,7 +8959,7 @@ msgstr "Avaa sisäänkirjaus"
 msgid "Open Check-In Page"
 msgstr "Avaa sisäänkirjaussivu"
 
-#: src/components/layouts/EventRoom/EventRoomChrome.tsx:100
+#: src/components/layouts/EventRoom/EventRoomChrome.tsx:101
 msgid "Open menu"
 msgstr ""
 
@@ -8874,7 +8967,7 @@ msgstr ""
 msgid "Open occurrence"
 msgstr "Avaa ajankohta"
 
-#: src/components/common/WidgetEditor/index.tsx:325
+#: src/components/common/WidgetEditor/index.tsx:344
 msgid "Open page"
 msgstr ""
 
@@ -8882,11 +8975,15 @@ msgstr ""
 msgid "Open sidebar"
 msgstr "Avaa sivupalkki"
 
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:149
+msgid "Open test payment page"
+msgstr ""
+
 #: src/components/forms/QuestionForm/index.tsx:45
 msgid "Option {i}"
 msgstr "Vaihtoehto {i}"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:277
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:291
 msgid "Optional additional information to appear on all invoices (e.g., payment terms, late payment fees, return policy)"
 msgstr "Valinnainen lisätieto, joka näkyy kaikissa laskuissa (esim. maksuehdot, myöhästymismaksut, palautusehdot)"
 
@@ -8898,7 +8995,7 @@ msgstr "Valinnainen toimintakehotus"
 msgid "Optional nickname shown in pickers, e.g. \"HQ Conference Room\""
 msgstr "Valinnainen lempinimi, joka näytetään valitsimissa, esim. \"HQ Conference Room\""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:224
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:238
 msgid "Optional prefix for invoice numbers (e.g., INV-)"
 msgstr "Valinnainen esitäyte laskunumeroille (esim. INV-)"
 
@@ -8922,7 +9019,7 @@ msgstr "tai"
 msgid "or add a single date"
 msgstr "tai lisää yksi päivämäärä"
 
-#: src/components/modals/PublishEventModal/index.tsx:104
+#: src/components/modals/PublishEventModal/index.tsx:109
 msgid "Or configure payment methods in Event Settings"
 msgstr ""
 
@@ -8963,7 +9060,7 @@ msgstr "Tilaus peruutettu"
 msgid "Order Cancelled"
 msgstr "Tilaus peruutettu"
 
-#: src/components/layouts/Checkout/index.tsx:323
+#: src/components/layouts/Checkout/index.tsx:330
 #: src/components/routes/product-widget/CollectInformation/index.tsx:378
 #: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:387
 msgid "Order complete"
@@ -9077,7 +9174,7 @@ msgstr "Tilausyhteenveto"
 msgid "Order timeout"
 msgstr "Tilausaika umpeutui"
 
-#: src/components/modals/RefundOrderModal/index.tsx:99
+#: src/components/modals/RefundOrderModal/index.tsx:107
 msgid "Order Total"
 msgstr "Tilaussumma"
 
@@ -9135,16 +9232,16 @@ msgstr "Tilaukset:"
 msgid "Organic Accounts"
 msgstr "Orgaaniset tilit"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:259
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:273
 msgid "Organization Address"
 msgstr "Organisaation osoite"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:250
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:264
 msgid "Organization Details"
 msgstr "Organisaation tiedot"
 
 #: src/components/forms/OrganizerForm/index.tsx:28
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:252
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:266
 msgid "Organization Name"
 msgstr "Organisaation nimi"
 
@@ -9194,7 +9291,7 @@ msgstr "Järjestäjää ei löytynyt"
 msgid "Organizer restored successfully"
 msgstr "Järjestäjä palautettiin onnistuneesti."
 
-#: src/components/routes/organizer/Settings/index.tsx:168
+#: src/components/routes/organizer/Settings/index.tsx:175
 msgid "Organizer Settings"
 msgstr "Järjestäjäasetukset"
 
@@ -9242,7 +9339,7 @@ msgstr "Ulkona"
 msgid "Outgoing Messages"
 msgstr "Lähtevät viestit"
 
-#: src/components/common/WidgetEditor/index.tsx:254
+#: src/components/common/WidgetEditor/index.tsx:273
 msgid "Outline"
 msgstr ""
 
@@ -9303,7 +9400,7 @@ msgid "paid"
 msgstr "maksettu"
 
 #: src/components/forms/ProductForm/index.tsx:288
-#: src/components/layouts/OrganizerRoom/index.tsx:435
+#: src/components/layouts/OrganizerRoom/index.tsx:436
 #: src/components/routes/organizer/OrganizerDashboard/index.tsx:431
 msgid "Paid"
 msgstr "Maksettu"
@@ -9316,7 +9413,7 @@ msgstr "Maksetut tilit"
 msgid "paid by you"
 msgstr ""
 
-#: src/components/modals/RefundOrderModal/index.tsx:130
+#: src/components/modals/RefundOrderModal/index.tsx:138
 msgid "Partial refund"
 msgstr "Osittainen hyvitys"
 
@@ -9370,7 +9467,7 @@ msgstr "Salasana on palautettu onnistuneesti. Kirjaudu sisään uudella salasana
 msgid "Passwords are not the same"
 msgstr "Salasanat eivät täsmää"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:389
+#: src/components/layouts/OrganizerRoom/index.tsx:390
 #: src/components/routes/event/OccurrencesTab/index.tsx:514
 #: src/components/routes/organizer/Reports/EventsPerformanceReport/index.tsx:30
 msgid "Past"
@@ -9392,7 +9489,7 @@ msgstr "Erääntynyt"
 msgid "Paste URL"
 msgstr "Liitä URL"
 
-#: src/components/common/WidgetEditor/index.tsx:304
+#: src/components/common/WidgetEditor/index.tsx:323
 msgid "Paste where the embed should appear. The script line can go once in your page's <head>."
 msgstr ""
 
@@ -9409,11 +9506,11 @@ msgstr "patrick@acme.com"
 msgid "Paused"
 msgstr "Tauolla"
 
-#: src/components/routes/product-widget/Payment/index.tsx:186
+#: src/components/routes/product-widget/Payment/index.tsx:226
 msgid "Pay"
 msgstr "Maksa"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:98
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:107
 msgid "Pay via invoice or bank transfer"
 msgstr ""
 
@@ -9425,6 +9522,10 @@ msgstr "Maksa mitä haluat"
 msgid "Pay with crypto"
 msgstr ""
 
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:163
+msgid "Pay with GCash, Maya or QR Ph"
+msgstr ""
+
 #: src/components/modals/OrganizerWebhookLogsModal/index.tsx:107
 #: src/components/routes/admin/FailedJobs/index.tsx:273
 msgid "Payload"
@@ -9432,7 +9533,7 @@ msgstr "Payload"
 
 #: src/components/common/OrdersTable/index.tsx:286
 #: src/components/common/ProgressStepper/index.tsx:19
-#: src/components/routes/product-widget/Payment/index.tsx:110
+#: src/components/routes/product-widget/Payment/index.tsx:132
 msgid "Payment"
 msgstr "Maksu"
 
@@ -9440,7 +9541,7 @@ msgstr "Maksu"
 msgid "Payment & Invoicing"
 msgstr "Maksut ja laskutus"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:106
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:115
 msgid "Payment & Invoicing Settings"
 msgstr "Maksu- ja laskutusasetukset"
 
@@ -9448,7 +9549,7 @@ msgstr "Maksu- ja laskutusasetukset"
 msgid "Payment Date"
 msgstr "Maksupäivä"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:240
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:254
 msgid "Payment Due Period"
 msgstr "Maksuaika"
 
@@ -9462,15 +9563,15 @@ msgstr "Maksu epäonnistui"
 msgid "Payment Instructions"
 msgstr "Maksuohjeet"
 
-#: src/components/routes/product-widget/Payment/index.tsx:136
+#: src/components/routes/product-widget/Payment/index.tsx:164
 msgid "Payment method"
 msgstr "Maksutapa"
 
-#: src/components/modals/PublishEventModal/index.tsx:100
+#: src/components/modals/PublishEventModal/index.tsx:105
 msgid "Payment method required to publish"
 msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:113
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:122
 msgid "Payment Methods"
 msgstr "Maksutavat"
 
@@ -9483,7 +9584,7 @@ msgstr "Maksutavat"
 msgid "Payment provider"
 msgstr "Maksuntarjoaja"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:127
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:129
 msgid "Payment provider connected"
 msgstr ""
 
@@ -9504,10 +9605,11 @@ msgstr "Maksun tila"
 msgid "Payment succeeded!"
 msgstr "Maksu onnistui!"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:238
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:252
 msgid "Payment Terms"
 msgstr "Maksuehdot"
 
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:112
 #: src/components/routes/product-widget/Payment/PaymentMethods/PayRam/index.tsx:54
 msgid "Payment unavailable"
 msgstr ""
@@ -9536,7 +9638,7 @@ msgstr "Maksut eivät ole saatavilla"
 #~ msgid "Payout wallet not confirmed yet"
 #~ msgstr ""
 
-#: src/components/routes/organizer/Settings/index.tsx:100
+#: src/components/routes/organizer/Settings/index.tsx:107
 #: src/components/routes/organizer/Settings/Sections/PayoutsSettings/index.tsx:407
 #: src/components/routes/organizer/Settings/Sections/PayoutsSettings/index.tsx:463
 msgid "Payouts"
@@ -9561,7 +9663,7 @@ msgstr ""
 msgid "Pending"
 msgstr "Odottaa"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:113
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:115
 msgid "Pending review"
 msgstr "Odottaa tarkistusta"
 
@@ -9725,7 +9827,7 @@ msgstr "Palvelumaksu {0} vähennetään tilityksestäsi"
 #: src/components/routes/event/Settings/index.tsx:130
 #: src/components/routes/event/Settings/Sections/PlatformFeesSettings/index.tsx:48
 #: src/components/routes/organizer/Reports/index.tsx:42
-#: src/components/routes/organizer/Settings/index.tsx:106
+#: src/components/routes/organizer/Settings/index.tsx:113
 #: src/components/routes/organizer/Settings/Sections/PlatformFeesSettings/index.tsx:42
 msgid "Platform Fees"
 msgstr "Palvelumaksut"
@@ -9817,7 +9919,7 @@ msgstr "Anna kuva."
 msgid "Please restart the checkout process."
 msgstr "Käynnistä kassaprosessi uudelleen."
 
-#: src/components/layouts/Checkout/index.tsx:421
+#: src/components/layouts/Checkout/index.tsx:428
 msgid "Please return to the event page to start over."
 msgstr "Palaa tapahtumasivulle aloittaaksesi alusta."
 
@@ -9859,7 +9961,7 @@ msgstr "Odota, kun valmistamme kumppaneitasi vientiä varten..."
 msgid "Please wait while we prepare your attendees for export..."
 msgstr "Odota, kun valmistamme osallistujiasi vientiä varten..."
 
-#: src/components/layouts/Checkout/index.tsx:188
+#: src/components/layouts/Checkout/index.tsx:231
 #: src/hooks/useOrderActions.tsx:77
 msgid "Please wait while we prepare your invoice..."
 msgstr "Odota, kun valmistamme laskuasi..."
@@ -9900,12 +10002,16 @@ msgstr "Powered by"
 msgid "Pre Checkout message"
 msgstr "Kassaa edeltävä viesti"
 
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:165
+msgid "Press Pay and we'll show you a QR code to scan with GCash, Maya or your bank app."
+msgstr ""
+
 #: src/components/routes/event/CapacityAssignments/index.tsx:33
 msgid "Prevent overselling by sharing inventory across multiple ticket types."
 msgstr "Estä ylivaraus jakamalla kapasiteetti useiden lipputyyppien kesken."
 
 #: src/components/common/EmailTemplateEditor/EmailTemplateEditor.tsx:143
-#: src/components/common/WidgetEditor/index.tsx:337
+#: src/components/common/WidgetEditor/index.tsx:356
 #: src/components/layouts/Event/index.tsx:305
 #: src/components/routes/admin/Announcements/index.tsx:495
 #: src/components/routes/event/Settings/Sections/RegistrationSettings/index.tsx:134
@@ -9937,7 +10043,7 @@ msgstr "Edellinen kuukausi"
 #: src/components/common/ProductsTable/SortableProduct/index.tsx:429
 #: src/components/forms/ProductForm/index.tsx:312
 #: src/components/forms/ProductForm/ProductPriceTierForm.tsx:167
-#: src/components/layouts/OrganizerRoom/index.tsx:424
+#: src/components/layouts/OrganizerRoom/index.tsx:425
 msgid "Price"
 msgstr "Hinta"
 
@@ -9965,7 +10071,7 @@ msgstr "Hintatasot"
 msgid "Pricing"
 msgstr "Hinnoittelu"
 
-#: src/components/layouts/EventRoom/EventRoomChrome.tsx:66
+#: src/components/layouts/EventRoom/EventRoomChrome.tsx:67
 msgid "Primary"
 msgstr ""
 
@@ -9989,7 +10095,7 @@ msgstr "Tulostuksen esikatselu"
 msgid "Print Ticket"
 msgstr "Tulosta lippu"
 
-#: src/components/layouts/Checkout/index.tsx:365
+#: src/components/layouts/Checkout/index.tsx:372
 #: src/components/routes/my-tickets/index.tsx:136
 msgid "Print Tickets"
 msgstr "Tulosta liput"
@@ -10000,7 +10106,7 @@ msgstr "Tulosta PDF:ksi"
 
 #: src/components/common/CookieConsentBanner/index.tsx:82
 #: src/components/layouts/EventHomepage/index.tsx:719
-#: src/components/layouts/EventRoom/EventRoomChrome.tsx:174
+#: src/components/layouts/EventRoom/EventRoomChrome.tsx:175
 #: src/components/layouts/OrganizerRoom/OrganizerRoomFooter.tsx:17
 msgid "Privacy Policy"
 msgstr "Tietosuojaseloste"
@@ -10009,7 +10115,7 @@ msgstr "Tietosuojaseloste"
 msgid "Private — only your team"
 msgstr ""
 
-#: src/components/modals/RefundOrderModal/index.tsx:187
+#: src/components/modals/RefundOrderModal/index.tsx:195
 msgid "Process Refund"
 msgstr "Käsittele hyvitys"
 
@@ -10218,7 +10324,7 @@ msgid "Public URL"
 msgstr ""
 
 #: src/components/common/StatusToggle/index.tsx:107
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:115
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:117
 msgid "Publish"
 msgstr "Julkaise"
 
@@ -10226,15 +10332,15 @@ msgstr "Julkaise"
 msgid "Publish an event to get a public link"
 msgstr ""
 
-#: src/components/modals/PublishEventModal/index.tsx:222
+#: src/components/modals/PublishEventModal/index.tsx:227
 msgid "Publish Anyway"
 msgstr "Julkaise silti"
 
-#: src/components/modals/PublishEventModal/index.tsx:222
+#: src/components/modals/PublishEventModal/index.tsx:227
 msgid "Publish Event"
 msgstr "Julkaise tapahtuma"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:111
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:113
 msgid "Publish your event"
 msgstr "Julkaise tapahtumasi"
 
@@ -10243,7 +10349,7 @@ msgstr "Julkaise tapahtumasi"
 msgid "Published"
 msgstr "Julkaistu"
 
-#: src/components/modals/PublishEventModal/index.tsx:170
+#: src/components/modals/PublishEventModal/index.tsx:175
 msgid "Publishing makes your event page public and opens it up for registrations."
 msgstr "Julkaiseminen tekee tapahtumasivustasi julkisen ja avaa rekisteröinnin."
 
@@ -10273,6 +10379,18 @@ msgstr "QR-koodi"
 #: src/components/layouts/AuthLayout/index.tsx:18
 msgid "QR code check-in"
 msgstr "QR-koodilla sisäänkirjautuminen"
+
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:118
+msgid "QR code expired"
+msgstr ""
+
+#: src/components/routes/product-widget/Payment/index.tsx:196
+msgid "QR Ph"
+msgstr ""
+
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:143
+msgid "QR Ph code"
+msgstr ""
 
 #: src/components/modals/OfferWaitlistModal/index.tsx:170
 msgid "Qty"
@@ -10356,7 +10474,7 @@ msgstr "Liian monta pyyntöä. Yritä myöhemmin uudelleen."
 msgid "Re-offer Spot"
 msgstr "Tarjoa paikka uudelleen"
 
-#: src/components/common/WidgetEditor/index.tsx:299
+#: src/components/common/WidgetEditor/index.tsx:318
 msgid "React"
 msgstr ""
 
@@ -10369,7 +10487,7 @@ msgstr "Aktivoi tämä päivä uudelleen? Se avataan uudelleen tulevia myyntejä
 msgid "Read-only preview of where your room lives."
 msgstr ""
 
-#: src/components/modals/PublishEventModal/index.tsx:166
+#: src/components/modals/PublishEventModal/index.tsx:171
 msgid "Ready to go live?"
 msgstr "Valmis julkaistavaksi?"
 
@@ -10442,11 +10560,15 @@ msgstr "Vastaanottajat ovat käytettävissä viestin lähettämisen jälkeen"
 msgid "Recommended"
 msgstr "Suositeltu"
 
-#: src/components/modals/RefundOrderModal/index.tsx:187
+#: src/components/modals/RefundOrderModal/index.tsx:195
 msgid "Record Crypto Refund"
 msgstr ""
 
-#: src/components/modals/RefundOrderModal/index.tsx:187
+#: src/components/modals/RefundOrderModal/index.tsx:195
+msgid "Record Ganap Refund"
+msgstr ""
+
+#: src/components/modals/RefundOrderModal/index.tsx:195
 msgid "Record Refund"
 msgstr "Tallenna hyvitys"
 
@@ -10503,7 +10625,7 @@ msgstr "Hyvitä kaikki tilaukset näille päiville"
 msgid "Refund all orders for this date"
 msgstr "Hyvitä kaikki tilaukset tältä päivältä"
 
-#: src/components/modals/RefundOrderModal/index.tsx:128
+#: src/components/modals/RefundOrderModal/index.tsx:136
 msgid "Refund amount"
 msgstr "Hyvityssumma"
 
@@ -10523,7 +10645,7 @@ msgstr "Hyvitä tilaus"
 #~ msgid "Refund Order {0}"
 #~ msgstr "Hyvitä tilaus {0}"
 
-#: src/components/modals/RefundOrderModal/index.tsx:230
+#: src/components/modals/RefundOrderModal/index.tsx:238
 msgid "Refund Order {orderPublicId}"
 msgstr ""
 
@@ -10545,7 +10667,7 @@ msgstr "Hyvitys tallennettu onnistuneesti"
 msgid "Refund Status"
 msgstr "Hyvityksen tila"
 
-#: src/components/modals/RefundOrderModal/index.tsx:147
+#: src/components/modals/RefundOrderModal/index.tsx:155
 msgid "Refund transaction hash (optional)"
 msgstr ""
 
@@ -10621,11 +10743,13 @@ msgstr "poista"
 #: src/components/common/WaitlistTable/index.tsx:79
 #: src/components/common/WaitlistTable/index.tsx:114
 #: src/components/routes/event/Settings/Sections/AgendaSettings/index.tsx:121
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:102
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:185
 #: src/components/routes/product-widget/SelectProducts/index.tsx:936
 msgid "Remove"
 msgstr "Poista"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:462
+#: src/components/layouts/OrganizerRoom/index.tsx:463
 msgid "Remove filter"
 msgstr ""
 
@@ -10645,6 +10769,10 @@ msgstr ""
 #: src/components/routes/event/Settings/Sections/RecurringEventSettings/index.tsx:67
 msgid "Remove sold out dates and times from the event page entirely. When disabled, they remain visible and are labelled as sold out."
 msgstr "Poista loppuunmyydyt päivät ja ajat kokonaan tapahtumasivulta. Kun tämä on pois päältä, ne näkyvät ja merkitään loppuunmyydyiksi."
+
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:96
+msgid "Remove this organizer's Ganap account? Buyers will no longer be able to pay with GCash, Maya or QR Ph until it is set up again."
+msgstr ""
 
 #: src/components/routes/event/OccurrencesTab/RecurrenceScheduleDrawer/index.tsx:1032
 msgid "Remove time"
@@ -10694,7 +10822,7 @@ msgstr "Pyydetty"
 msgid "Requested by"
 msgstr "Pyydetty käyttäjän toimesta"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:193
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:207
 msgid "Require Billing Address"
 msgstr "Vaadi laskutusosoite"
 
@@ -10719,7 +10847,7 @@ msgid "Resend Confirmation Email"
 msgstr "Lähetä vahvistussähköposti uudelleen"
 
 #: src/components/layouts/Event/index.tsx:316
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:161
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:163
 msgid "Resend email"
 msgstr "Lähetä sähköposti uudelleen"
 
@@ -10768,7 +10896,7 @@ msgstr "Palauta"
 msgid "Reset password"
 msgstr "Nollaa salasana"
 
-#: src/components/common/WidgetEditor/index.tsx:228
+#: src/components/common/WidgetEditor/index.tsx:247
 msgid "Reset to the event's colour"
 msgstr ""
 
@@ -10832,7 +10960,7 @@ msgstr "Yritä tehtävää uudelleen"
 msgid "Return to Event"
 msgstr "Palaa tapahtumaan"
 
-#: src/components/layouts/Checkout/index.tsx:428
+#: src/components/layouts/Checkout/index.tsx:435
 msgid "Return to Event Page"
 msgstr "Palaa tapahtumasivulle"
 
@@ -10887,7 +11015,7 @@ msgstr "Peru tarjous"
 msgid "Role"
 msgstr "Rooli"
 
-#: src/components/common/WidgetEditor/index.tsx:239
+#: src/components/common/WidgetEditor/index.tsx:258
 msgid "Round"
 msgstr ""
 
@@ -10999,7 +11127,7 @@ msgstr "Lauantai"
 #: src/components/routes/event/Settings/Sections/HomepageAndCheckoutSettings/index.tsx:141
 #: src/components/routes/event/Settings/Sections/LocationSettings/index.tsx:193
 #: src/components/routes/event/Settings/Sections/MiscSettings/index.tsx:94
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:289
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:303
 #: src/components/routes/event/Settings/Sections/RecurringEventSettings/index.tsx:72
 #: src/components/routes/event/Settings/Sections/RegistrationSettings/index.tsx:145
 #: src/components/routes/event/Settings/Sections/SeoSettings/index.tsx:123
@@ -11007,6 +11135,7 @@ msgstr "Lauantai"
 #: src/components/routes/organizer/Settings/Sections/AddressSettings/index.tsx:119
 #: src/components/routes/organizer/Settings/Sections/BasicSettings/index.tsx:152
 #: src/components/routes/organizer/Settings/Sections/EventDefaults/index.tsx:103
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:188
 #: src/components/routes/organizer/Settings/Sections/SeoSettings/index.tsx:109
 #: src/components/routes/organizer/Settings/Sections/TrackingPixelSettings/index.tsx:262
 #: src/components/routes/product-widget/OrderSummaryAndProducts/EditAttendeeModal/index.tsx:86
@@ -11103,6 +11232,14 @@ msgstr "Skannaa"
 msgid "Scan a ticket to check in an attendee"
 msgstr "Skannaa lippu kirjauttaaksesi osallistujan sisään"
 
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:138
+msgid "Scan to pay"
+msgstr ""
+
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:139
+msgid "Scan with GCash, Maya or your bank app"
+msgstr ""
+
 #: src/components/layouts/CheckIn/tabs/ScanTab.tsx:109
 msgid "Scanned tickets will appear here"
 msgstr "Skannatut liput näkyvät täällä"
@@ -11119,7 +11256,7 @@ msgstr "Esimerkkitilanteet"
 msgid "Schedule"
 msgstr "Aikataulu"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:103
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:105
 msgid "Schedule added"
 msgstr "Aikataulu lisätty"
 
@@ -11256,10 +11393,10 @@ msgstr "Hae päivämääriä..."
 msgid "Search dates…"
 msgstr "Hae päivämääriä…"
 
-#: src/components/layouts/EventRoom/EventRoomChrome.tsx:83
 #: src/components/layouts/EventRoom/EventRoomChrome.tsx:84
-#: src/components/layouts/EventRoom/EventRoomChrome.tsx:119
+#: src/components/layouts/EventRoom/EventRoomChrome.tsx:85
 #: src/components/layouts/EventRoom/EventRoomChrome.tsx:120
+#: src/components/layouts/EventRoom/EventRoomChrome.tsx:121
 msgid "Search events"
 msgstr ""
 
@@ -11283,8 +11420,8 @@ msgstr "Hakutulokset"
 msgid "Search saved locations or find an address..."
 msgstr "Hae tallennettuja sijainteja tai etsi osoite..."
 
-#: src/components/layouts/OrganizerRoom/index.tsx:344
-#: src/components/layouts/OrganizerRoom/index.tsx:353
+#: src/components/layouts/OrganizerRoom/index.tsx:345
+#: src/components/layouts/OrganizerRoom/index.tsx:354
 msgid "Search this calendar"
 msgstr ""
 
@@ -11514,7 +11651,7 @@ msgstr "valittu"
 msgid "Selected"
 msgstr "Valittu"
 
-#: src/components/common/WidgetEditor/index.tsx:165
+#: src/components/common/WidgetEditor/index.tsx:184
 msgid "Sell from your own website. Checkout opens right on your page, and buyers get monno tickets."
 msgstr ""
 
@@ -11596,7 +11733,7 @@ msgstr "Lähetä tilausvahvistus- ja lippusähköposti"
 msgid "Send real-time order and attendee data to your external systems."
 msgstr "Lähetä tilaus- ja osallistujatiedot reaaliaikaisesti ulkoisiin järjestelmiisi."
 
-#: src/components/modals/RefundOrderModal/index.tsx:157
+#: src/components/modals/RefundOrderModal/index.tsx:165
 msgid "Send refund notification email"
 msgstr "Lähetä hyvitysilmoitus sähköpostitse"
 
@@ -11642,7 +11779,7 @@ msgid "Sent to each attendee with their ticket details"
 msgstr "Lähetetään jokaiselle osallistujalle lipputiedoilla"
 
 #: src/components/routes/event/Settings/index.tsx:89
-#: src/components/routes/organizer/Settings/index.tsx:64
+#: src/components/routes/organizer/Settings/index.tsx:65
 msgid "SEO"
 msgstr "SEO"
 
@@ -11682,7 +11819,7 @@ msgstr "Istunto peruttu"
 msgid "sessions · {dateCount} dates × {timesPerDay} times"
 msgstr "istuntoa · {dateCount} päivää × {timesPerDay} kertaa"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:146
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:148
 msgid "Set a cover image in settings for link previews and listings"
 msgstr ""
 
@@ -11722,7 +11859,7 @@ msgstr "Aseta tai poista päivämäärän nimike"
 msgid "Set the end time of each date to be this long after its start time."
 msgstr "Aseta kunkin päivämäärän lopetusaika alkuaikaan nähden näin pitkän ajan jälkeen."
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:231
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:245
 msgid "Set the starting number for invoice numbering. This cannot be changed once invoices have been generated."
 msgstr "Aseta laskujen numeroinnin lähtönumero. Tätä ei voi muuttaa sen jälkeen, kun laskuja on luotu."
 
@@ -11743,11 +11880,12 @@ msgstr "Luo sisäänkirjautumislistoja eri sisäänkäyntejä, istuntoja tai pä
 #~ msgstr ""
 
 #: src/components/modals/PublishEventModal/index.tsx:102
-msgid "Set up Crypto payments"
-msgstr ""
+#~ msgid "Set up Crypto payments"
+#~ msgstr ""
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:125
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:129
+#: src/components/modals/PublishEventModal/index.tsx:107
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:127
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:131
 msgid "Set up payments"
 msgstr ""
 
@@ -11755,7 +11893,7 @@ msgstr ""
 msgid "Set up payouts"
 msgstr "Aseta tilitykset"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:105
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:107
 msgid "Set up schedule"
 msgstr "Aseta aikataulu"
 
@@ -11764,7 +11902,7 @@ msgstr "Aseta aikataulu"
 msgid "Set Up Schedule"
 msgstr "Aseta aikataulu"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:90
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:92
 msgid "Set up the tickets you'll sell and their prices"
 msgstr "Aseta myytävät liput ja niiden hinnat"
 
@@ -11776,7 +11914,11 @@ msgstr ""
 msgid "Set up your organization"
 msgstr "Aseta organisaatiosi"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:101
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:128
+msgid "Set up your payment provider to receive ticket sales"
+msgstr ""
+
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:103
 #: src/components/routes/event/OccurrencesTab/RecurrenceScheduleDrawer/index.tsx:867
 msgid "Set up your schedule"
 msgstr "Aseta aikataulusi"
@@ -11786,8 +11928,8 @@ msgid "Set up your schedule in the next steps"
 msgstr "Aseta aikataulusi seuraavissa vaiheissa"
 
 #: src/components/routes/event/EventDashboard/SetupChecklist.tsx:126
-msgid "Set up your wallets in the PayRam console to receive ticket sales"
-msgstr ""
+#~ msgid "Set up your wallets in the PayRam console to receive ticket sales"
+#~ msgstr ""
 
 #: src/components/routes/event/OccurrencesTab/OccurrenceBulkEditModal/index.tsx:38
 msgid "Set, change, or remove the date's location or online details"
@@ -11875,7 +12017,7 @@ msgstr "Siirrä aikoja"
 msgid "Shifted times for {count} date(s)"
 msgstr "Aikoja siirretty {count} päivälle"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:504
+#: src/components/layouts/OrganizerRoom/index.tsx:505
 #: src/components/routes/event/OccurrencesTab/OccurrenceEditModal/index.tsx:549
 msgid "Show"
 msgstr "Näytä"
@@ -11997,7 +12139,7 @@ msgstr "Näyttää yleiset osoitekentät, mukaan lukien maa"
 msgid "Shows remaining"
 msgstr "Näyttää jäljellä olevan"
 
-#: src/components/layouts/EventRoom/EventRoomChrome.tsx:90
+#: src/components/layouts/EventRoom/EventRoomChrome.tsx:91
 msgid "Sign in"
 msgstr ""
 
@@ -12008,6 +12150,10 @@ msgstr ""
 #: src/components/routes/admin/Dashboard/index.tsx:428
 msgid "Signed Up"
 msgstr "Rekisteröity"
+
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:143
+msgid "Signs the checkout requests we send to Ganap"
+msgstr ""
 
 #: src/components/modals/ManageAttendeeModal/index.tsx:205
 #: src/components/modals/ManageOrderModal/index.tsx:236
@@ -12047,7 +12193,7 @@ msgstr "Snapchat"
 msgid "Social"
 msgstr "Sosiaalinen"
 
-#: src/components/routes/organizer/Settings/index.tsx:58
+#: src/components/routes/organizer/Settings/index.tsx:59
 msgid "Social Links"
 msgstr "Sosiaalisen median linkit"
 
@@ -12055,7 +12201,7 @@ msgstr "Sosiaalisen median linkit"
 msgid "Social Links & Website"
 msgstr "Sosiaalisen median linkit ja verkkosivu"
 
-#: src/components/common/WidgetEditor/index.tsx:240
+#: src/components/common/WidgetEditor/index.tsx:259
 msgid "Soft"
 msgstr ""
 
@@ -12100,7 +12246,7 @@ msgstr "Loppuunmyyty"
 msgid "Sold Out, waitlist available"
 msgstr "Loppuunmyyty, jonotuslista saatavilla"
 
-#: src/components/common/WidgetEditor/index.tsx:254
+#: src/components/common/WidgetEditor/index.tsx:273
 msgid "Solid"
 msgstr ""
 
@@ -12322,7 +12468,7 @@ msgstr "Tila"
 msgid "Still needed"
 msgstr "Tarvitaan vielä"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:506
+#: src/components/layouts/OrganizerRoom/index.tsx:507
 msgid "still to come"
 msgstr ""
 
@@ -12336,7 +12482,7 @@ msgstr ""
 
 #: src/components/common/OrdersTable/index.tsx:295
 #: src/components/routes/admin/Dashboard/index.tsx:450
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:88
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:92
 msgid "Stripe"
 msgstr "Stripe"
 
@@ -12380,7 +12526,7 @@ msgstr "Stripe tarvitsee pian vielä muutamia tietoja"
 msgid "Stripe will walk you through a few quick questions to finish setup."
 msgstr "Stripe ohjaa sinut muutaman nopean kysymyksen läpi asennuksen viimeistelyä varten."
 
-#: src/components/common/WidgetEditor/index.tsx:202
+#: src/components/common/WidgetEditor/index.tsx:221
 msgid "Style"
 msgstr ""
 
@@ -12403,11 +12549,11 @@ msgstr "Aihe näkyy tässä"
 msgid "Subject:"
 msgstr "Aihe:"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:294
+#: src/components/layouts/OrganizerRoom/index.tsx:295
 msgid "Subscribe"
 msgstr ""
 
-#: src/components/layouts/OrganizerRoom/index.tsx:290
+#: src/components/layouts/OrganizerRoom/index.tsx:291
 msgid "Subscribed"
 msgstr ""
 
@@ -12417,7 +12563,7 @@ msgid "Subtotal"
 msgstr "Välisumma"
 
 #: src/components/common/OrganizerWebhookTable/index.tsx:149
-#: src/components/layouts/Checkout/index.tsx:191
+#: src/components/layouts/Checkout/index.tsx:234
 #: src/hooks/useOrderActions.tsx:80
 msgid "Success"
 msgstr "Onnistui"
@@ -12533,7 +12679,7 @@ msgstr "Tilaus päivitetty onnistuneesti"
 msgid "Successfully Updated Organizer"
 msgstr "Järjestäjä päivitetty onnistuneesti"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:77
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:81
 msgid "Successfully Updated Payment & Invoicing Settings"
 msgstr "Maksu- ja laskutusasetukset päivitetty onnistuneesti"
 
@@ -12697,11 +12843,11 @@ msgstr "Verot ja maksut"
 msgid "Tax collected grouped by tax type and event"
 msgstr "Kerätyt verot ryhmitelty verotyypin ja tapahtuman mukaan"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:267
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:281
 msgid "Tax Details"
 msgstr "Verotiedot"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:268
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:282
 msgid "Tax information to appear at the bottom of all invoices (e.g., VAT number, tax registration)"
 msgstr "Verotiedot, jotka näkyvät kaikissa laskuissa alareunassa (esim. ALV-numero, verorekisteröinti)"
 
@@ -12789,7 +12935,7 @@ msgid "Term"
 msgstr "Termi"
 
 #: src/components/layouts/EventHomepage/index.tsx:725
-#: src/components/layouts/EventRoom/EventRoomChrome.tsx:177
+#: src/components/layouts/EventRoom/EventRoomChrome.tsx:178
 #: src/components/layouts/OrganizerRoom/OrganizerRoomFooter.tsx:20
 msgid "Terms of Service"
 msgstr "Käyttöehdot"
@@ -12916,7 +13062,7 @@ msgstr ""
 msgid "The media fills the whole page behind the content"
 msgstr ""
 
-#: src/components/modals/RefundOrderModal/index.tsx:149
+#: src/components/modals/RefundOrderModal/index.tsx:157
 msgid "The on-chain transaction hash for the refund transfer"
 msgstr ""
 
@@ -12956,6 +13102,10 @@ msgstr "Asiakkaalle näytettävä hinta ei sisällä veroja ja maksuja. Ne näyt
 #: src/components/common/ThemeColorControls/index.tsx:52
 msgid "The primary brand color used for buttons and highlights"
 msgstr "Painikkeissa ja korostuksissa käytettävä ensisijainen brändiväri"
+
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:136
+msgid "The project UUID from your Ganap checkout project"
+msgstr ""
 
 #: src/components/common/ThemeFontControl/index.tsx:81
 msgid "The quick brown fox jumps over the lazy dog."
@@ -13064,7 +13214,7 @@ msgstr "Tässä kategoriassa ei ole saatavilla tuotteita"
 msgid "There are no upcoming dates for this event"
 msgstr "Tälle tapahtumalle ei ole tulevia ajankohtia"
 
-#: src/components/modals/RefundOrderModal/index.tsx:211
+#: src/components/modals/RefundOrderModal/index.tsx:219
 msgid "There is a refund pending. Please wait for it to complete before requesting another refund."
 msgstr "Hyvitys on odottamassa. Odota sen valmistumista ennen uuden hyvityksen pyytämistä."
 
@@ -13132,7 +13282,7 @@ msgstr "Tämä koskee kaikkia tapahtuman vastaavia ajankohtia, myös ajankohtia,
 msgid "This attendee has an unpaid order."
 msgstr "Tällä osallistujalla on maksamaton tilaus."
 
-#: src/components/layouts/OrganizerRoom/index.tsx:535
+#: src/components/layouts/OrganizerRoom/index.tsx:536
 msgid "This calendar"
 msgstr ""
 
@@ -13210,15 +13360,19 @@ msgstr "Tämä katkaisee yhteyden {stripeAccountId}-tilin ja tämän järjestäj
 msgid "This event has ended"
 msgstr "Tämä tapahtuma on päättynyt"
 
-#: src/components/modals/PublishEventModal/index.tsx:115
+#: src/components/modals/PublishEventModal/index.tsx:120
 msgid "This event has no tickets or products yet, so attendees won't be able to register."
 msgstr "Tapahtumalla ei ole vielä lippuja tai tuotteita, joten osallistujat eivät voi ilmoittautua."
 
-#: src/components/modals/PublishEventModal/index.tsx:101
-msgid "This event has paid tickets, but no active payment method (Crypto, Stripe, or Offline Payments) is configured."
+#: src/components/modals/PublishEventModal/index.tsx:106
+msgid "This event has paid tickets, but no active payment method (Crypto, Ganap, Stripe, or Offline Payments) is configured."
 msgstr ""
 
-#: src/components/layouts/ProductWidget/index.tsx:74
+#: src/components/modals/PublishEventModal/index.tsx:101
+#~ msgid "This event has paid tickets, but no active payment method (Crypto, Stripe, or Offline Payments) is configured."
+#~ msgstr ""
+
+#: src/components/layouts/ProductWidget/index.tsx:84
 msgid "This event is not available"
 msgstr "Tämä tapahtuma ei ole saatavilla"
 
@@ -13254,7 +13408,7 @@ msgstr "Tämä tapahtuma on loppuunmyyty"
 msgid "This event's dates and times are set on the occurrence schedule."
 msgstr "Tapahtuman päivämäärät ja kellonajat määritetään tapahtumakertojen aikataulussa."
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:167
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:181
 msgid "This information will be shown on the payment page, order summary page, and order confirmation email."
 msgstr "Nämä tiedot näytetään maksusivulla, tilauksen yhteenvetosivulla ja tilausvahvistussähköpostissa."
 
@@ -13307,7 +13461,7 @@ msgstr "Tämä tapahtumakerta on täynnä"
 msgid "This order has already been paid."
 msgstr "Tilaus on jo maksettu."
 
-#: src/components/modals/RefundOrderModal/index.tsx:215
+#: src/components/modals/RefundOrderModal/index.tsx:223
 msgid "This order has already been refunded."
 msgstr "Tilauksesta on jo tehty hyvitys."
 
@@ -13343,11 +13497,11 @@ msgstr "Tilaus jäi kesken. Voit aloittaa uuden tilauksen milloin tahansa."
 msgid "This order was cancelled. You can start a new order anytime."
 msgstr "Tilaus peruttiin. Voit aloittaa uuden tilauksen milloin tahansa."
 
-#: src/components/modals/RefundOrderModal/index.tsx:88
+#: src/components/modals/RefundOrderModal/index.tsx:91
 msgid "This order was paid offline. Refunding it will only update your reporting — you will need to return the payment to the customer yourself."
 msgstr "Tämä tilaus maksettiin offline-maksutavalla, ja sen hyvittäminen päivittää vain tilastoinnin. Sinun tulee palauttaa maksu asiakkaalle itse."
 
-#: src/components/modals/RefundOrderModal/index.tsx:93
+#: src/components/modals/RefundOrderModal/index.tsx:96
 msgid "This order was paid with cryptocurrency via PayRam. Funds settled directly to your wallet. Please return the funds to the customer's wallet directly, then record the refund here. Note: If the customer paid from an exchange, confirm their personal receiving wallet address first."
 msgstr ""
 
@@ -13379,7 +13533,11 @@ msgstr "Tämä tuote on loppuunmyyty"
 msgid "This product won't appear on the event page on its own — buyers only see it as an add-on to the products it's attached to."
 msgstr "Tämä tuote ei näy tapahtumasivulla itsenäisesti — ostajat näkevät sen vain siihen liitettyjen tuotteiden lisätuotteena."
 
-#: src/components/modals/PublishEventModal/index.tsx:127
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:121
+msgid "This QR Ph code has expired. Ganap only holds a code for 10 minutes."
+msgstr ""
+
+#: src/components/modals/PublishEventModal/index.tsx:132
 msgid "This recurring event has no dates yet, so there's nothing for attendees to book."
 msgstr "Tälle toistuvalle tapahtumalle ei ole vielä määritetty päivämääriä, joten osallistujille ei ole mitään varattavaa."
 
@@ -13615,7 +13773,7 @@ msgstr "TikTok"
 msgid "Time"
 msgstr "Aika"
 
-#: src/components/layouts/Checkout/index.tsx:339
+#: src/components/layouts/Checkout/index.tsx:346
 msgid "Time left"
 msgstr "Aikaa jäljellä"
 
@@ -13798,7 +13956,7 @@ msgstr "Kierrokset"
 msgid "Track account growth and performance by attribution source"
 msgstr "Seuraa tilien kasvua ja suorituskykyä lähteen mukaan"
 
-#: src/components/routes/organizer/Settings/index.tsx:76
+#: src/components/routes/organizer/Settings/index.tsx:77
 #: src/components/routes/organizer/Settings/Sections/TrackingPixelSettings/index.tsx:172
 msgid "Tracking & Analytics"
 msgstr "Seuranta ja analytiikka"
@@ -13815,7 +13973,11 @@ msgstr "Kokeile toista hakutermiä tai suodatinta"
 msgid "Try adjusting your filters to see more dates."
 msgstr "Kokeile muuttaa suodattimia nähdäksesi lisää ajankohtia."
 
-#: src/components/layouts/OrganizerRoom/index.tsx:487
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:129
+msgid "Try again"
+msgstr ""
+
+#: src/components/layouts/OrganizerRoom/index.tsx:488
 msgid "Try another category or city — or clear the filters and start again."
 msgstr ""
 
@@ -14051,18 +14213,18 @@ msgstr "enintään {perDateAllocation} per päivämäärä"
 
 #: src/components/common/EventsDashboardStatusButtons/index.tsx:20
 #: src/components/common/EventStatusBadge/index.tsx:16
-#: src/components/layouts/OrganizerRoom/index.tsx:381
-#: src/components/layouts/OrganizerRoom/index.tsx:538
+#: src/components/layouts/OrganizerRoom/index.tsx:382
+#: src/components/layouts/OrganizerRoom/index.tsx:539
 #: src/components/routes/event/OccurrencesTab/index.tsx:513
 #: src/components/routes/organizer/Reports/EventsPerformanceReport/index.tsx:33
 msgid "Upcoming"
 msgstr "Tulevat"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:263
+#: src/components/layouts/OrganizerRoom/index.tsx:264
 msgid "upcoming date"
 msgstr ""
 
-#: src/components/layouts/OrganizerRoom/index.tsx:263
+#: src/components/layouts/OrganizerRoom/index.tsx:264
 msgid "upcoming dates"
 msgstr ""
 
@@ -14263,7 +14425,7 @@ msgstr "Käytä tätä osoitetta"
 msgid "Used for borders, highlights, and QR code styling"
 msgstr "Käytetään reunuksiin, korostuksiin ja QR-koodin tyylittelyyn"
 
-#: src/components/common/WidgetEditor/index.tsx:219
+#: src/components/common/WidgetEditor/index.tsx:238
 msgid "Used on the button and selected tickets. Text colour adjusts itself."
 msgstr ""
 
@@ -14424,7 +14586,7 @@ msgstr "Vahvistus"
 msgid "Verification code"
 msgstr "Vahvistuskoodi"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:75
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:77
 msgid "Verification email sent. Check your inbox."
 msgstr "Vahvistussähköposti lähetetty. Tarkista saapuneet viestisi."
 
@@ -14442,17 +14604,21 @@ msgstr ""
 #~ msgid "Verified accounts can send messages to attendees and manage email templates. Connecting Stripe verifies an account automatically."
 #~ msgstr "Vahvistetut käyttäjät voivat lähtettää osallistujille sähköpostiviestejä ja hallita viestipohjia. Stripen yhdistäminen vahvistaa tilin automaattisesti."
 
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:150
+msgid "Verifies the payment notifications Ganap sends us"
+msgstr ""
+
 #: src/components/routes/welcome/index.tsx:212
 msgid "Verify Email"
 msgstr "Vahvista sähköpostiosoite"
 
 #: src/components/layouts/Event/index.tsx:313
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:155
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:157
 #: src/components/routes/verify-email/index.tsx:52
 msgid "Verify your email"
 msgstr "Vahvista sähköpostiosoitteesi"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:158
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:160
 msgid "Verify your email so attendees can receive tickets"
 msgstr "Vahvista sähköpostiosoitteesi, jotta osallistujat voivat vastaanottaa liput"
 
@@ -14472,7 +14638,7 @@ msgstr ""
 msgid "Vietnamese"
 msgstr "Vietnam"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:358
+#: src/components/layouts/OrganizerRoom/index.tsx:359
 msgid "View"
 msgstr ""
 
@@ -14761,7 +14927,7 @@ msgstr "Suosittelemme mittoja 1 950 × 650 pikseliä, kuvasuhdetta 3:1 ja enint�
 msgid "We recommend dimensions of 400px by 400px, and a maximum file size of 5MB"
 msgstr "Suosittelemme mittoja 400 × 400 pikseliä ja enintään 5 Mt:n tiedostokokoa"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:157
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:159
 msgid "We sent a verification link to {0}"
 msgstr "Lähetimme vahvistuslinkin osoitteeseen {0}"
 
@@ -14837,12 +15003,17 @@ msgstr "Webhook-integraatiot"
 msgid "Webhook Logs"
 msgstr "Webhook-lokit"
 
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:149
+msgid "Webhook secret"
+msgstr ""
+
 #: src/components/modals/CreateOrganizerWebhookModal/index.tsx:61
 #: src/components/modals/CreateWebhookModal/index.tsx:61
 msgid "Webhook Signing Secret"
 msgstr "Webhookin allekirjoitussalaisuus"
 
 #: src/components/forms/WebhookForm/index.tsx:144
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:156
 msgid "Webhook URL"
 msgstr "Webhookin URL"
 
@@ -14903,7 +15074,7 @@ msgstr "Tervetuloa mukaan! Kirjaudu sisään jatkaaksesi."
 msgid "Welcome back"
 msgstr "Tervetuloa takaisin"
 
-#: src/components/routes/event/EventDashboard/index.tsx:212
+#: src/components/routes/event/EventDashboard/index.tsx:215
 msgid "Welcome back{0} 👋"
 msgstr "Tervetuloa takaisin{0} 👋"
 
@@ -14943,7 +15114,7 @@ msgstr "Mitä tuotteita tämän kapasiteetin tulee koskea?"
 msgid "What time will you be arriving?"
 msgstr "Mihin aikaan saavut?"
 
-#: src/components/common/WidgetEditor/index.tsx:170
+#: src/components/common/WidgetEditor/index.tsx:189
 msgid "What to embed"
 msgstr ""
 
@@ -14968,7 +15139,7 @@ msgstr ""
 msgid "WhatsApp"
 msgstr "WhatsApp"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:374
+#: src/components/layouts/OrganizerRoom/index.tsx:375
 msgid "When"
 msgstr ""
 
@@ -15064,7 +15235,7 @@ msgstr "Kun asiakkaat ostavat lippuja, heidän tilauksensa näkyvät täällä."
 msgid "When enabled, buyers can copy their own name and email onto all attendees at once. Turn this off to remove the \"All attendees\" option; buyers can still copy to the first attendee, and the rest must be entered individually."
 msgstr "Kun tämä on käytössä, ostajat voivat kopioida oman nimensä ja sähköpostiosoitteensa kaikille osallistujille kerralla. Poista tämä käytöstä poistaaksesi \"Kaikki osallistujat\"-vaihtoehdon. Ostajat voivat edelleen kopioida tietonsa ensimmäiselle osallistujalle, mutta muiden tiedot on syötettävä erikseen."
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:206
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:220
 msgid "When enabled, invoices will be generated for ticket orders. Invoices will sent along with the order confirmation email. Attendees can also download their invoices from the order confirmation page."
 msgstr "Kun tämä on käytössä, lipputilauksista luodaan laskut. Laskut lähetetään tilausvahvistussähköpostin mukana. Osallistujat voivat myös ladata laskunsa tilausvahvistussivulta."
 
@@ -15084,7 +15255,7 @@ msgstr "Kun tämä on käytössä, uusissa tapahtumissa näytetään kassalla ma
 msgid "When enabled, no application fees will be charged on ticket sales. Use this for countries where application fees are not supported."
 msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:156
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:170
 msgid "When offline payments are enabled, users will be able to complete their orders and receive their tickets. Their tickets will clearly indicate the order is not paid, and the check-in tool will notify the check-in staff if an order requires payment."
 msgstr "Kun offline-maksut ovat käytössä, käyttäjät voivat viimeistellä tilauksensa ja vastaanottaa lippunsa. Lipuissa ilmoitetaan selvästi, että tilausta ei ole maksettu, ja sisäänkirjautumistyökalu ilmoittaa henkilökunnalle, jos tilaus edellyttää maksua."
 
@@ -15144,7 +15315,7 @@ msgstr ""
 #~ msgid "Widget Settings"
 #~ msgstr "Widgetin asetukset"
 
-#: src/components/common/WidgetEditor/index.tsx:298
+#: src/components/common/WidgetEditor/index.tsx:317
 msgid "WordPress"
 msgstr ""
 
@@ -15212,7 +15383,7 @@ msgstr "Kyllä"
 msgid "Yes - I have a valid EU VAT registration number"
 msgstr "Kyllä – minulla on voimassa oleva EU:n ALV-rekisteritunniste"
 
-#: src/components/layouts/Checkout/index.tsx:460
+#: src/components/layouts/Checkout/index.tsx:467
 msgid "Yes, cancel my order"
 msgstr "Kyllä, peru tilaukseni"
 
@@ -15236,7 +15407,7 @@ msgstr "Esiinnyt käyttäjänä <0>{0}</0> ({1})"
 #~ msgid "You are issuing a partial refund. The customer will be refunded {0} {1}."
 #~ msgstr "Olet tekemässä osittaista hyvitystä. Asiakkaalle hyvitetään {0} {1}."
 
-#: src/components/modals/RefundOrderModal/index.tsx:175
+#: src/components/modals/RefundOrderModal/index.tsx:183
 msgid "You are issuing a partial refund. The customer will be refunded {partialRefundAmount} {orderCurrency}."
 msgstr ""
 
@@ -15286,7 +15457,7 @@ msgstr "Et voi poistaa tätä hintaporrasta, koska siihen liittyviä tuotteita o
 msgid "You cannot edit the role or status of the account owner."
 msgstr "Et voi muokata tilin omistajan roolia tai tilaa."
 
-#: src/components/modals/RefundOrderModal/index.tsx:206
+#: src/components/modals/RefundOrderModal/index.tsx:214
 msgid "You cannot refund a manually created order."
 msgstr "Manuaalisesti luotua tilausta ei voi hyvittää."
 
@@ -15310,7 +15481,7 @@ msgstr "Sinulla ei ole odottavaa sähköpostiosoitteen muutosta."
 msgid "You have reached your messaging limit."
 msgstr "Olet saavuttanut viestintärajasi."
 
-#: src/components/layouts/Checkout/index.tsx:418
+#: src/components/layouts/Checkout/index.tsx:425
 msgid "You have run out of time to complete your order."
 msgstr "Tilauksesi viimeistelyyn varattu aika on päättynyt."
 
@@ -15367,7 +15538,7 @@ msgstr "Sinun on vahvistettava tilisi sähköpostiosoite ennen kuin voit lähett
 msgid "You receive"
 msgstr "Saat"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:158
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:172
 msgid "You will have to mark an order as paid manually. This can be done on the manage order page."
 msgstr "Sinun on merkittävä tilaus maksetuksi manuaalisesti. Voit tehdä tämän tilauksen hallintasivulla."
 
@@ -15467,7 +15638,7 @@ msgstr "Sisäänkirjautumislista luotiin onnistuneesti. Jaa alla oleva linkki si
 msgid "Your checkout is held for you until"
 msgstr ""
 
-#: src/components/layouts/Checkout/index.tsx:445
+#: src/components/layouts/Checkout/index.tsx:452
 msgid "Your current order will be lost."
 msgstr "Nykyinen tilauksesi menetetään."
 
@@ -15519,7 +15690,7 @@ msgstr "Tilauksesi tiedot on päivitetty. Vahvistussähköposti on lähetetty uu
 msgid "Your order has been cancelled"
 msgstr "Tilauksesi on peruttu"
 
-#: src/components/layouts/Checkout/index.tsx:213
+#: src/components/layouts/Checkout/index.tsx:127
 msgid "Your order has been cancelled."
 msgstr "Tilauksesi on peruttu."
 
@@ -15568,7 +15739,7 @@ msgstr "Pakettisi"
 msgid "Your public room address. Leave blank to derive it from the name."
 msgstr ""
 
-#: src/components/modals/RefundOrderModal/index.tsx:66
+#: src/components/modals/RefundOrderModal/index.tsx:68
 msgid "Your refund is processing."
 msgstr "Hyvitystäsi käsitellään."
 
@@ -15596,6 +15767,10 @@ msgstr "Lippusi tapahtumaan"
 msgid "Your ticket is still valid — no action is needed unless the new time doesn't work for you. Please reply to this email if you have any questions."
 msgstr "Lippusi on edelleen voimassa — sinun ei tarvitse tehdä mitään, ellei uusi aika sovi sinulle. Vastaa tähän sähköpostiin, jos sinulla on kysyttävää."
 
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:156
+msgid "Your tickets are issued automatically as soon as the payment arrives. Keep this page open."
+msgstr ""
+
 #: src/components/routes/product-widget/CollectInformation/index.tsx:379
 msgid "Your tickets have been confirmed."
 msgstr "Lippusi on vahvistettu."
@@ -15612,7 +15787,7 @@ msgstr "ALV-tunnisteesi vahvistetaan tallennuksen yhteydessä"
 msgid "Your waitlist offer has expired and we were unable to complete your order. Please rejoin the waitlist to be notified when more spots become available."
 msgstr "Jonotuslistatarjouksesi on vanhentunut emmekä voineet viimeistellä tilaustasi. Liity uudelleen jonotuslistalle, jotta saat ilmoituksen uusien paikkojen vapautuessa."
 
-#: src/components/common/WidgetEditor/index.tsx:362
+#: src/components/common/WidgetEditor/index.tsx:381
 msgid "your-website.com"
 msgstr ""
 

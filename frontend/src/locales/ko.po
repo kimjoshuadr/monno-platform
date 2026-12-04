@@ -153,7 +153,7 @@ msgstr "{chipTime}, 매진"
 msgid "{chipTime}, Sold Out, waitlist available"
 msgstr "{chipTime}, 매진, 대기자 명단 이용 가능"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:209
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:211
 msgid "{completedCount} of {totalCount} steps complete"
 msgstr "{totalCount}단계 중 {completedCount}단계 완료"
 
@@ -207,7 +207,7 @@ msgstr "{minutes}분 {seconds}초"
 msgid "{organizerName}'s first event"
 msgstr "{organizerName}의 첫 번째 이벤트"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:93
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:95
 msgid "{productCount} ticket types configured"
 msgstr "티켓 유형 {productCount}개 설정됨"
 
@@ -240,7 +240,12 @@ msgstr "티켓 유형 {totalCount}개"
 msgid "{value}px"
 msgstr ""
 
-#: src/components/layouts/EventRoom/EventRoomChrome.tsx:171
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:144
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:151
+msgid "•••• saved"
+msgstr ""
+
+#: src/components/layouts/EventRoom/EventRoomChrome.tsx:172
 msgid "© 2026 monno. All rights reserved."
 msgstr ""
 
@@ -344,7 +349,7 @@ msgstr "티켓 1장"
 msgid "1 ticket type"
 msgstr "티켓 유형 1개"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:92
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:94
 msgid "1 ticket type configured"
 msgstr "티켓 유형 1개 설정됨"
 
@@ -418,7 +423,7 @@ msgstr "날짜 입력 항목입니다. 생년월일 등을 물어볼 때 적합�
 msgid "A default {type} is automaticaly applied to all new products. You can override this on a per product basis."
 msgstr "기본 {type}은(는) 모든 신규 상품에 자동으로 적용됩니다. 상품별로 재정의할 수 있습니다."
 
-#: src/components/common/WidgetEditor/index.tsx:312
+#: src/components/common/WidgetEditor/index.tsx:331
 msgid "A drop-in component. Render <MonnoEmbed /> where it should appear."
 msgstr ""
 
@@ -430,7 +435,7 @@ msgstr "드롭다운 입력은 하나만 선택할 수 있습니다"
 msgid "A fee, like a booking fee or a service fee"
 msgstr "예약 수수료나 서비스 수수료와 같은 수수료입니다"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:198
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:200
 msgid "A few quick steps and you're ready to start selling."
 msgstr "몇 가지 간단한 단계만 거치면 판매를 시작할 수 있습니다."
 
@@ -442,7 +447,7 @@ msgstr "상품당 고정 금액입니다. 예: 상품당 $0.50"
 msgid "A grid of images, each with alt text."
 msgstr ""
 
-#: src/components/layouts/EventRoom/EventRoomChrome.tsx:152
+#: src/components/layouts/EventRoom/EventRoomChrome.tsx:153
 msgid "A home for events worth showing up for. Find what's on, save the rooms you like, and show up knowing exactly where to go."
 msgstr ""
 
@@ -529,7 +534,7 @@ msgstr "중단됨"
 
 #: src/components/common/BlockBuilder/registry.ts:43
 #: src/components/layouts/EventHomepage/index.tsx:498
-#: src/components/layouts/OrganizerRoom/index.tsx:160
+#: src/components/layouts/OrganizerRoom/index.tsx:161
 msgid "About"
 msgstr "소개"
 
@@ -546,7 +551,7 @@ msgstr "수수료 부담"
 msgid "Absorb Fee"
 msgstr "수수료 부담"
 
-#: src/components/common/WidgetEditor/index.tsx:218
+#: src/components/common/WidgetEditor/index.tsx:237
 msgid "Accent"
 msgstr ""
 
@@ -563,9 +568,13 @@ msgstr "모두 허용"
 #~ msgid "Accept bank transfers, checks, or other offline payment methods"
 #~ msgstr "계좌이체, 수표 등 무통장 결제 수단을 허용합니다"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:89
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:93
 msgid "Accept credit card payments with Stripe"
 msgstr "Stripe로 신용카드 결제를 받습니다"
+
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:112
+msgid "Accept GCash, Maya and QR Ph payments through your own Ganap project. Payments settle to your Ganap account."
+msgstr ""
 
 #: src/components/routes/auth/AcceptInvitation/index.tsx:87
 msgid "Accept invitation"
@@ -575,7 +584,7 @@ msgstr "초대 수락"
 msgid "Accept Invitation"
 msgstr "초대 수락"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:99
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:108
 msgid "Accept payment outside the platform (bank transfer, invoice, e-wallet) and mark orders as paid manually."
 msgstr ""
 
@@ -741,7 +750,7 @@ msgstr "활동"
 msgid "Add {0} first"
 msgstr "먼저 {0}을(를) 추가하세요"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:145
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:147
 msgid "Add a cover image"
 msgstr ""
 
@@ -753,7 +762,7 @@ msgstr ""
 msgid "Add a date"
 msgstr "날짜 추가"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:136
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:138
 msgid "Add a description and venue so attendees know what to expect"
 msgstr "참가자가 미리 알 수 있도록 설명과 장소를 추가하세요"
 
@@ -809,7 +818,7 @@ msgstr "시간을 하나 이상 추가하세요"
 msgid "Add connection details for the online event."
 msgstr "온라인 이벤트의 접속 정보를 추가하세요."
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:149
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:151
 msgid "Add cover image"
 msgstr ""
 
@@ -821,7 +830,7 @@ msgstr "결제 시 추가 정보를 수집할 맞춤 질문을 추가하세요"
 msgid "Add Date"
 msgstr "날짜 추가"
 
-#: src/components/modals/PublishEventModal/index.tsx:128
+#: src/components/modals/PublishEventModal/index.tsx:133
 msgid "Add dates"
 msgstr "날짜 추가"
 
@@ -829,7 +838,7 @@ msgstr "날짜 추가"
 msgid "Add Dates"
 msgstr "날짜 추가"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:102
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:104
 msgid "Add dates and times for your recurring event"
 msgstr "반복 이벤트의 날짜와 시간을 추가하세요"
 
@@ -837,11 +846,11 @@ msgstr "반복 이벤트의 날짜와 시간을 추가하세요"
 msgid "Add description"
 msgstr "설명 추가"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:139
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:141
 msgid "Add details"
 msgstr "상세 정보 추가"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:135
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:137
 msgid "Add event details"
 msgstr "이벤트 상세 정보 추가"
 
@@ -849,7 +858,7 @@ msgstr "이벤트 상세 정보 추가"
 #~ msgid "Add image"
 #~ msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:168
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:182
 msgid "Add instructions for offline payments (e.g., bank transfer details, e-wallet details, payment deadlines)"
 msgstr ""
 
@@ -857,7 +866,7 @@ msgstr ""
 #~ msgid "Add instructions for offline payments (e.g., bank transfer details, where to send checks, payment deadlines)"
 #~ msgstr "무통장 입금 안내를 추가하세요 (예: 계좌 정보, 수표 발송처, 결제 기한)"
 
-#: src/components/common/WidgetEditor/index.tsx:291
+#: src/components/common/WidgetEditor/index.tsx:310
 msgid "Add it to your site"
 msgstr ""
 
@@ -913,9 +922,9 @@ msgstr "그래도 이 참가자 추가 (정원 무시)"
 msgid "Add this event to your calendar"
 msgstr "이 이벤트를 캘린더에 추가하세요"
 
-#: src/components/modals/PublishEventModal/index.tsx:116
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:89
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:95
+#: src/components/modals/PublishEventModal/index.tsx:121
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:91
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:97
 msgid "Add tickets"
 msgstr "티켓 추가"
 
@@ -978,7 +987,7 @@ msgstr "추가 정보"
 #: src/components/common/OrderDetails/index.tsx:116
 #: src/components/forms/QuestionForm/index.tsx:130
 #: src/components/modals/ManageOrderModal/index.tsx:163
-#: src/components/routes/organizer/Settings/index.tsx:46
+#: src/components/routes/organizer/Settings/index.tsx:47
 #: src/components/routes/organizer/Settings/Sections/AddressSettings/index.tsx:103
 msgid "Address"
 msgstr "주소"
@@ -1124,11 +1133,11 @@ msgstr "이 이벤트의 모든 참가자"
 msgid "All attendees of this occurrence"
 msgstr "이 회차의 모든 참가자"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:403
+#: src/components/layouts/OrganizerRoom/index.tsx:404
 msgid "All categories"
 msgstr ""
 
-#: src/components/layouts/OrganizerRoom/index.tsx:418
+#: src/components/layouts/OrganizerRoom/index.tsx:419
 msgid "All cities"
 msgstr ""
 
@@ -1207,7 +1216,7 @@ msgstr "예정된 모든 이벤트"
 msgid "All users"
 msgstr "모든 사용자"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:181
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:195
 msgid "Allow attendees associated with unpaid orders to check in"
 msgstr "미결제 주문에 연결된 참가자도 체크인할 수 있도록 허용"
 
@@ -1249,7 +1258,7 @@ msgstr "이미 계정이 있으신가요? <0>{0}</0>"
 msgid "Already in"
 msgstr "이미 포함됨"
 
-#: src/components/modals/RefundOrderModal/index.tsx:106
+#: src/components/modals/RefundOrderModal/index.tsx:114
 msgid "Already Refunded"
 msgstr "환불 완료됨"
 
@@ -1257,7 +1266,7 @@ msgstr "환불 완료됨"
 msgid "Already use Stripe on another organizer? Reuse that connection."
 msgstr "다른 주최자에서 이미 Stripe를 사용 중이신가요? 해당 연결을 재사용하세요."
 
-#: src/components/modals/RefundOrderModal/index.tsx:164
+#: src/components/modals/RefundOrderModal/index.tsx:172
 msgid "Also cancel this order"
 msgstr "이 주문도 취소"
 
@@ -1385,7 +1394,7 @@ msgstr "결제 시 제공된 답변 (예: 식사 선택)"
 msgid "Any dates you've manually customized will be kept."
 msgstr "수동으로 사용자 지정한 날짜는 유지됩니다."
 
-#: src/components/layouts/OrganizerRoom/index.tsx:433
+#: src/components/layouts/OrganizerRoom/index.tsx:434
 msgid "Any price"
 msgstr ""
 
@@ -1397,7 +1406,7 @@ msgstr "상품 소지자의 문의는 이 이메일 주소로 전송됩니다. �
 msgid "Any single date can differ: change its capacity in Edit Date, or a ticket's per-date quantity on that date's Products tab."
 msgstr "개별 날짜는 다르게 설정할 수 있습니다. 날짜 편집에서 수용 인원을 변경하거나, 해당 날짜의 상품 탭에서 티켓의 날짜별 수량을 변경하세요."
 
-#: src/components/common/WidgetEditor/index.tsx:203
+#: src/components/common/WidgetEditor/index.tsx:222
 msgid "Appearance"
 msgstr "화면 표시"
 
@@ -1595,7 +1604,7 @@ msgstr "이 템플릿을 삭제하시겠습니까? 이 작업은 되돌릴 수 �
 msgid "Are you sure you want to delete this webhook?"
 msgstr "이 웹훅을 삭제하시겠습니까?"
 
-#: src/components/layouts/Checkout/index.tsx:442
+#: src/components/layouts/Checkout/index.tsx:449
 msgid "Are you sure you want to leave?"
 msgstr "나가시겠습니까?"
 
@@ -1911,7 +1920,7 @@ msgstr "결제 완료 후 이용 가능"
 msgid "Available times on {dayName}"
 msgstr "{dayName} 이용 가능 시간"
 
-#: src/components/modals/RefundOrderModal/index.tsx:113
+#: src/components/modals/RefundOrderModal/index.tsx:121
 msgid "Available to Refund"
 msgstr "환불 가능 금액"
 
@@ -1939,7 +1948,7 @@ msgstr "결제 대기 중"
 
 #: src/components/layouts/CheckIn/AttendeeDetailSheet.tsx:117
 #: src/components/layouts/CheckIn/tabs/SearchTab.tsx:225
-#: src/components/layouts/Checkout/index.tsx:323
+#: src/components/layouts/Checkout/index.tsx:330
 #: src/components/routes/organizer/OrganizerDashboard/index.tsx:434
 msgid "Awaiting payment"
 msgstr "결제 대기 중"
@@ -1980,8 +1989,8 @@ msgstr "계정으로 돌아가기"
 msgid "Back to Event"
 msgstr "이벤트로 돌아가기"
 
-#: src/components/layouts/Checkout/index.tsx:309
-#: src/components/layouts/Checkout/index.tsx:310
+#: src/components/layouts/Checkout/index.tsx:316
+#: src/components/layouts/Checkout/index.tsx:317
 msgid "Back to event page"
 msgstr "이벤트 페이지로 돌아가기"
 
@@ -2054,7 +2063,7 @@ msgstr "기본 가격"
 msgid "Based on the global sale period above, not per date"
 msgstr "날짜별이 아닌 위의 전체 판매 기간 기준"
 
-#: src/components/routes/organizer/Settings/index.tsx:34
+#: src/components/routes/organizer/Settings/index.tsx:35
 #: src/components/routes/organizer/Settings/Sections/BasicSettings/index.tsx:65
 msgid "Basic Information"
 msgstr "기본 정보"
@@ -2073,7 +2082,7 @@ msgstr "이 계정에는 완료된 주문이 있으므로 거래 기록(금액, 
 msgid "Billing Address"
 msgstr "청구지 주소"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:191
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:205
 msgid "Billing Settings"
 msgstr "청구 설정"
 
@@ -2151,7 +2160,7 @@ msgstr "사업자명"
 msgid "Button"
 msgstr ""
 
-#: src/components/common/WidgetEditor/index.tsx:246
+#: src/components/common/WidgetEditor/index.tsx:265
 #: src/components/routes/admin/Announcements/index.tsx:455
 #: src/components/routes/event/Settings/Sections/RegistrationSettings/index.tsx:126
 msgid "Button label"
@@ -2161,7 +2170,7 @@ msgstr "버튼 라벨"
 msgid "Button Label"
 msgstr "버튼 레이블"
 
-#: src/components/common/WidgetEditor/index.tsx:248
+#: src/components/common/WidgetEditor/index.tsx:267
 msgid "Button style"
 msgstr ""
 
@@ -2185,8 +2194,12 @@ msgstr "구매자가 결제 시 이 상품을 선택하면 이 항목을 주문�
 #~ msgid "Buyers can now pay with crypto on your events."
 #~ msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:94
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:98
 msgid "Buyers pay in stablecoins on a hosted checkout. Funds settle to your wallet automatically, on-chain, once the payment confirms."
+msgstr ""
+
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:103
+msgid "Buyers scan a QR Ph code with GCash, Maya or their bank app. Payments settle to your own Ganap account."
 msgstr ""
 
 #: src/components/common/PlatformFeesSettings/index.tsx:235
@@ -2198,7 +2211,7 @@ msgid "By adding tracking pixels, you acknowledge that you and this platform are
 msgstr "추적 픽셀을 추가하면 귀하와 본 플랫폼이 수집된 데이터의 공동 관리자임에 동의하는 것입니다. 관련 개인정보 보호법(GDPR, CCPA 등)에 따라 이 처리에 대한 적법한 근거가 있는지 확인할 책임은 귀하에게 있습니다."
 
 #: src/components/routes/product-widget/CollectInformation/index.tsx:762
-#: src/components/routes/product-widget/Payment/index.tsx:192
+#: src/components/routes/product-widget/Payment/index.tsx:232
 msgid "By continuing, you agree to the <0>{0} Terms of Service</0>"
 msgstr "계속 진행하면 <0>{0} 서비스 약관</0>에 동의하는 것입니다"
 
@@ -2219,12 +2232,12 @@ msgid "Calculation Type"
 msgstr "계산 유형"
 
 #: src/components/common/WidgetEditor/index.tsx:55
-#: src/components/layouts/OrganizerRoom/index.tsx:367
+#: src/components/layouts/OrganizerRoom/index.tsx:368
 #: src/components/routes/event/OccurrencesTab/index.tsx:501
 msgid "Calendar"
 msgstr "캘린더"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:514
+#: src/components/layouts/OrganizerRoom/index.tsx:515
 msgid "Calendar tools"
 msgstr ""
 
@@ -2265,7 +2278,7 @@ msgstr "체크인할 수 없음"
 #: src/components/forms/ProductForm/ProductDrawer.tsx:134
 #: src/components/modals/ManageAttendeeModal/index.tsx:184
 #: src/components/modals/ManageOrderModal/index.tsx:209
-#: src/components/modals/PublishEventModal/index.tsx:231
+#: src/components/modals/PublishEventModal/index.tsx:236
 #: src/components/routes/admin/DeletionRequests/index.tsx:178
 #: src/components/routes/event/messages.tsx:80
 #: src/components/routes/event/OccurrencesTab/index.tsx:532
@@ -2287,7 +2300,7 @@ msgstr "취소"
 msgid "Cancel {count} date(s)"
 msgstr "{count}개 날짜 취소"
 
-#: src/components/modals/RefundOrderModal/index.tsx:165
+#: src/components/modals/RefundOrderModal/index.tsx:173
 msgid "Cancel all products and release them back to the pool"
 msgstr "모든 상품을 취소하고 재고 풀로 반환"
 
@@ -2412,7 +2425,7 @@ msgstr "정원 업데이트"
 msgid "Capacity Used"
 msgstr "사용된 정원"
 
-#: src/components/common/WidgetEditor/index.tsx:267
+#: src/components/common/WidgetEditor/index.tsx:286
 msgid "Cards"
 msgstr ""
 
@@ -2428,7 +2441,7 @@ msgstr "카테고리는 상품을 정리하는 데 도움이 됩니다. 이 제�
 msgid "Categories reordered successfully."
 msgstr "카테고리 순서가 성공적으로 변경되었습니다."
 
-#: src/components/layouts/OrganizerRoom/index.tsx:394
+#: src/components/layouts/OrganizerRoom/index.tsx:395
 #: src/components/routes/event/products.tsx:99
 #: src/components/routes/event/Settings/Sections/EventDetailsForm/index.tsx:107
 msgid "Category"
@@ -2505,7 +2518,7 @@ msgstr "체크아웃"
 msgid "Check out this event: {0}"
 msgstr "이 이벤트를 확인해 보세요: {0}"
 
-#: src/components/layouts/Checkout/index.tsx:357
+#: src/components/layouts/Checkout/index.tsx:364
 msgid "Check out this event!"
 msgstr "이 이벤트를 확인해 보세요!"
 
@@ -2650,9 +2663,17 @@ msgstr "체크인됨"
 msgid "Checkout"
 msgstr "결제"
 
-#: src/components/layouts/Checkout/index.tsx:329
+#: src/components/layouts/Checkout/index.tsx:336
 msgid "Checkout · step {stepNumber} of {stepCount}"
 msgstr "결제 · {stepCount}단계 중 {stepNumber}단계"
+
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:135
+msgid "Checkout project UUID"
+msgstr ""
+
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:142
+msgid "Checkout secret"
+msgstr ""
 
 #: src/components/routes/event/Settings/Sections/HomepageAndCheckoutSettings/index.tsx:84
 msgid "Checkout Settings"
@@ -2686,11 +2707,11 @@ msgstr "브랜드에 어울리는 서체를 선택하세요. 글꼴은 Bunny Fon
 msgid "Choose an account"
 msgstr "계정을 선택하세요"
 
-#: src/components/common/WidgetEditor/index.tsx:192
+#: src/components/common/WidgetEditor/index.tsx:211
 msgid "Choose an event"
 msgstr ""
 
-#: src/components/common/WidgetEditor/index.tsx:293
+#: src/components/common/WidgetEditor/index.tsx:312
 msgid "Choose an event to get the code."
 msgstr ""
 
@@ -2738,22 +2759,22 @@ msgstr "플랫폼 수수료를 누가 부담할지 선택하세요. 계정 설�
 msgid "Circle"
 msgstr "2층석"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:266
+#: src/components/layouts/OrganizerRoom/index.tsx:267
 msgid "cities"
 msgstr ""
 
 #: src/components/layouts/EventRoom/EventRoomChrome.tsx:51
-#: src/components/layouts/OrganizerRoom/index.tsx:542
+#: src/components/layouts/OrganizerRoom/index.tsx:543
 msgid "Cities"
 msgstr ""
 
-#: src/components/layouts/OrganizerRoom/index.tsx:266
+#: src/components/layouts/OrganizerRoom/index.tsx:267
 msgid "city"
 msgstr ""
 
 #: src/components/common/CheckoutQuestion/index.tsx:162
 #: src/components/common/LocationPicker/index.tsx:249
-#: src/components/layouts/OrganizerRoom/index.tsx:409
+#: src/components/layouts/OrganizerRoom/index.tsx:410
 #: src/components/modals/LocationEditModal/index.tsx:148
 #: src/components/routes/product-widget/CollectInformation/index.tsx:575
 #: src/components/routes/product-widget/CollectInformation/index.tsx:576
@@ -2769,7 +2790,7 @@ msgstr "티셔츠 추가 옵션이 있는 수업"
 msgid "Clear"
 msgstr "지우기"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:450
+#: src/components/layouts/OrganizerRoom/index.tsx:451
 msgid "Clear all"
 msgstr ""
 
@@ -2777,7 +2798,7 @@ msgstr ""
 msgid "Clear day filter"
 msgstr ""
 
-#: src/components/layouts/OrganizerRoom/index.tsx:490
+#: src/components/layouts/OrganizerRoom/index.tsx:491
 msgid "Clear filters"
 msgstr ""
 
@@ -2793,7 +2814,7 @@ msgstr "검색 지우기"
 msgid "Clear Search Text"
 msgstr "검색어 지우기"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:486
+#: src/components/layouts/OrganizerRoom/index.tsx:487
 msgid "Clear the day filter to see the rest of the calendar."
 msgstr ""
 
@@ -2831,13 +2852,13 @@ msgstr "닫기"
 #: src/components/layouts/EventRoom/index.tsx:605
 #: src/components/modals/JoinWaitlistModal/index.tsx:116
 #: src/components/modals/JoinWaitlistModal/index.tsx:143
-#: src/components/modals/RefundOrderModal/index.tsx:199
+#: src/components/modals/RefundOrderModal/index.tsx:207
 #: src/components/routes/event/OccurrencesTab/RecurrenceScheduleDrawer/index.tsx:873
 #: src/components/routes/product-widget/SelectProducts/index.tsx:967
 msgid "Close"
 msgstr "닫기"
 
-#: src/components/layouts/EventRoom/EventRoomChrome.tsx:100
+#: src/components/layouts/EventRoom/EventRoomChrome.tsx:101
 msgid "Close menu"
 msgstr ""
 
@@ -2957,7 +2978,7 @@ msgid "Complete Order"
 msgstr "주문 완료"
 
 #: src/components/routes/product-widget/CollectInformation/index.tsx:371
-#: src/components/routes/product-widget/Payment/index.tsx:188
+#: src/components/routes/product-widget/Payment/index.tsx:228
 msgid "Complete Payment"
 msgstr "결제 완료"
 
@@ -3170,6 +3191,10 @@ msgstr "Stripe로 연결"
 #~ msgid "Connect your bank to receive ticket sales straight to your account"
 #~ msgstr "티켓 판매 대금을 계좌로 바로 받으려면 은행을 연결하세요"
 
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:121
+msgid "Connected"
+msgstr ""
+
 #: src/components/routes/organizer/Settings/Sections/PayoutsSettings/index.tsx:298
 msgid "Connected the wrong Stripe account? Disconnect and start over."
 msgstr "잘못된 Stripe 계정을 연결하셨나요? 연결을 해제하고 다시 시작하세요."
@@ -3190,7 +3215,7 @@ msgstr "온라인 이벤트에는 접속 정보가 필요합니다"
 
 #: src/components/common/WaitlistTable/index.tsx:152
 #: src/components/layouts/EventHomepage/index.tsx:703
-#: src/components/layouts/OrganizerRoom/index.tsx:277
+#: src/components/layouts/OrganizerRoom/index.tsx:278
 msgid "Contact"
 msgstr "연락처"
 
@@ -3218,7 +3243,7 @@ msgstr "내용을 입력해 주세요"
 msgid "Continue"
 msgstr "계속"
 
-#: src/components/common/WidgetEditor/index.tsx:275
+#: src/components/common/WidgetEditor/index.tsx:294
 msgid "Continue button text"
 msgstr ""
 
@@ -3271,7 +3296,7 @@ msgstr "쿠키 설정"
 
 #: src/components/common/AttendeeTicket/index.tsx:188
 #: src/components/common/CopyButton/index.tsx:13
-#: src/components/common/WidgetEditor/index.tsx:443
+#: src/components/common/WidgetEditor/index.tsx:464
 #: src/components/modals/CheckInListSuccessModal/index.tsx:42
 #: src/components/modals/EventLiveCelebrationModal/index.tsx:75
 #: src/components/modals/ManageOrderModal/index.tsx:180
@@ -3298,7 +3323,7 @@ msgid "Copied!"
 msgstr "복사되었습니다!"
 
 #: src/components/common/CopyButton/index.tsx:13
-#: src/components/common/WidgetEditor/index.tsx:443
+#: src/components/common/WidgetEditor/index.tsx:464
 #: src/components/modals/CheckInListSuccessModal/index.tsx:42
 #: src/components/modals/EventLiveCelebrationModal/index.tsx:75
 #: src/components/modals/ManageOrderModal/index.tsx:180
@@ -3364,7 +3389,7 @@ msgstr "클립보드에 복사"
 msgid "Copy URL"
 msgstr "URL 복사"
 
-#: src/components/common/WidgetEditor/index.tsx:232
+#: src/components/common/WidgetEditor/index.tsx:251
 msgid "Corners"
 msgstr ""
 
@@ -3405,7 +3430,7 @@ msgstr "날짜를 저장할 수 없습니다"
 msgid "Could not sign you in automatically. Opening the console — use \"Forgot password\" if you don't have your login."
 msgstr ""
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:76
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:78
 msgid "Couldn't send verification email. Please try again."
 msgstr "인증 이메일을 보낼 수 없습니다. 다시 시도해 주세요."
 
@@ -3433,7 +3458,7 @@ msgstr ""
 msgid "Cover Image"
 msgstr "커버 이미지"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:147
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:149
 msgid "Cover image added"
 msgstr "커버 이미지 추가됨"
 
@@ -3497,6 +3522,10 @@ msgstr "프로모션 코드 생성"
 #: src/components/modals/CreateCheckInListModal/index.tsx:71
 msgid "Create a Ticket"
 msgstr "티켓 생성"
+
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:157
+msgid "Create a Webhook project in Ganap and paste this URL"
+msgstr ""
 
 #: src/components/modals/CreateOrganizerModal/index.tsx:24
 msgid "Create additional organizers to manage separate brands, departments, or event series under one account. Each organizer has its own events, settings, and public page."
@@ -3577,8 +3606,8 @@ msgstr "날짜 생성"
 msgid "Create discounts, access codes for hidden tickets, and special offers."
 msgstr "할인, 숨겨진 티켓용 접근 코드, 특별 프로모션을 생성하세요."
 
-#: src/components/layouts/EventRoom/EventRoomChrome.tsx:93
-#: src/components/layouts/EventRoom/EventRoomChrome.tsx:130
+#: src/components/layouts/EventRoom/EventRoomChrome.tsx:94
+#: src/components/layouts/EventRoom/EventRoomChrome.tsx:131
 #: src/components/routes/organizer/OrganizerDashboard/index.tsx:404
 msgid "Create event"
 msgstr "이벤트 생성"
@@ -3699,11 +3728,11 @@ msgstr "주최자 프로필을 생성하는 중입니다. 잠시만 기다려 �
 msgid "Crowd under red light"
 msgstr ""
 
-#: src/components/routes/product-widget/Payment/index.tsx:157
+#: src/components/routes/product-widget/Payment/index.tsx:185
 msgid "Crypto"
 msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:93
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:97
 msgid "Crypto (USDT / USDC)"
 msgstr ""
 
@@ -3715,11 +3744,11 @@ msgstr ""
 msgid "Crypto payments"
 msgstr ""
 
-#: src/components/routes/organizer/Settings/index.tsx:82
+#: src/components/routes/organizer/Settings/index.tsx:83
 msgid "Crypto Payments"
 msgstr ""
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:127
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:129
 msgid "Crypto payments active"
 msgstr ""
 
@@ -3814,7 +3843,7 @@ msgstr "고객"
 msgid "Customer link copied to clipboard"
 msgstr "고객 링크가 클립보드에 복사되었습니다"
 
-#: src/components/modals/RefundOrderModal/index.tsx:158
+#: src/components/modals/RefundOrderModal/index.tsx:166
 msgid "Customer will receive an email confirming the refund"
 msgstr "고객에게 환불 확인 이메일이 발송됩니다"
 
@@ -3923,16 +3952,16 @@ msgstr "위험 구역"
 #: src/components/routes/account/ManageAccount/sections/DangerZone/index.tsx:80
 #: src/components/routes/event/OccurrencesTab/OccurrenceEditModal/index.tsx:572
 #: src/components/routes/event/Settings/index.tsx:119
-#: src/components/routes/organizer/Settings/index.tsx:88
+#: src/components/routes/organizer/Settings/index.tsx:95
 msgid "Danger Zone"
 msgstr "위험 구역"
 
 #: src/components/common/ThemeColorControls/index.tsx:93
-#: src/components/common/WidgetEditor/index.tsx:211
+#: src/components/common/WidgetEditor/index.tsx:230
 msgid "Dark"
 msgstr "다크"
 
-#: src/components/common/WidgetEditor/index.tsx:354
+#: src/components/common/WidgetEditor/index.tsx:373
 msgid "Dark site"
 msgstr ""
 
@@ -4007,7 +4036,7 @@ msgstr "날짜의 판매가 재개되었습니다"
 msgid "Date updated successfully"
 msgstr "날짜가 성공적으로 수정되었습니다"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:539
+#: src/components/layouts/OrganizerRoom/index.tsx:540
 #: src/components/routes/event/OccurrencesTab/RecurrenceScheduleDrawer/index.tsx:809
 #: src/components/routes/event/OccurrencesTab/RecurrenceScheduleDrawer/index.tsx:1094
 msgid "dates"
@@ -4017,7 +4046,7 @@ msgstr "날짜"
 msgid "Dates are managed per occurrence"
 msgstr "날짜는 회차별로 관리됩니다"
 
-#: src/components/common/WidgetEditor/index.tsx:269
+#: src/components/common/WidgetEditor/index.tsx:288
 msgid "Dates to show"
 msgstr ""
 
@@ -4236,7 +4265,7 @@ msgstr ""
 msgid "Description"
 msgstr "설명"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:137
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:139
 msgid "Description and venue added"
 msgstr "설명 및 장소 추가됨"
 
@@ -4252,7 +4281,7 @@ msgstr "모두 선택 해제"
 msgid "Design Elements"
 msgstr "디자인 요소"
 
-#: src/components/common/WidgetEditor/index.tsx:345
+#: src/components/common/WidgetEditor/index.tsx:364
 msgid "Desktop"
 msgstr ""
 
@@ -4346,7 +4375,7 @@ msgstr "닫기"
 msgid "Dismiss announcement"
 msgstr "공지 닫기"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:185
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:187
 msgid "Dismiss setup checklist"
 msgstr "설정 체크리스트 닫기"
 
@@ -4374,7 +4403,7 @@ msgstr "표시 이름"
 msgid "Displayed behind your page. We recommend 1280x720 or larger."
 msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:214
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:228
 msgid "Document Label"
 msgstr "문서 레이블"
 
@@ -4414,7 +4443,7 @@ msgstr "CSV 다운로드"
 msgid "Download invoice"
 msgstr "인보이스 다운로드"
 
-#: src/components/layouts/Checkout/index.tsx:377
+#: src/components/layouts/Checkout/index.tsx:384
 msgid "Download Invoice"
 msgstr "인보이스 다운로드"
 
@@ -4426,7 +4455,7 @@ msgstr "QR 코드 다운로드"
 msgid "Download sales, attendee, and financial reports for all completed orders."
 msgstr "완료된 모든 주문의 판매, 참가자, 재무 보고서를 다운로드하세요."
 
-#: src/components/layouts/Checkout/index.tsx:187
+#: src/components/layouts/Checkout/index.tsx:230
 #: src/hooks/useOrderActions.tsx:76
 msgid "Downloading Invoice"
 msgstr "인보이스 다운로드 중"
@@ -4823,7 +4852,7 @@ msgid "Email Preview"
 msgstr "이메일 미리보기"
 
 #: src/components/common/EmailTemplateSettings/EmailTemplateSettingsBase.tsx:349
-#: src/components/routes/organizer/Settings/index.tsx:70
+#: src/components/routes/organizer/Settings/index.tsx:71
 msgid "Email Templates"
 msgstr "이메일 템플릿"
 
@@ -4831,7 +4860,7 @@ msgstr "이메일 템플릿"
 msgid "Email Verification Required"
 msgstr "이메일 인증 필요"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:159
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:161
 msgid "Email verified"
 msgstr "이메일 인증됨"
 
@@ -4848,7 +4877,7 @@ msgstr ""
 #~ msgid "Embed Code"
 #~ msgstr "임베드 코드"
 
-#: src/components/common/WidgetEditor/index.tsx:392
+#: src/components/common/WidgetEditor/index.tsx:411
 msgid "Embed preview"
 msgstr ""
 
@@ -4856,7 +4885,7 @@ msgstr ""
 #~ msgid "Embed Script"
 #~ msgstr "임베드 스크립트"
 
-#: src/components/common/WidgetEditor/index.tsx:171
+#: src/components/common/WidgetEditor/index.tsx:190
 msgid "Embed type"
 msgstr ""
 
@@ -4876,7 +4905,7 @@ msgstr "임베드 가능한 위젯"
 msgid "Embedded content"
 msgstr ""
 
-#: src/components/common/WidgetEditor/index.tsx:163
+#: src/components/common/WidgetEditor/index.tsx:182
 #: src/components/layouts/Event/index.tsx:144
 #: src/components/layouts/OrganizerLayout/index.tsx:134
 msgid "Embeds"
@@ -4898,7 +4927,7 @@ msgstr "참가자 셀프 서비스 활성화"
 msgid "Enable attendee self-service by default"
 msgstr "기본적으로 참가자 셀프 서비스 활성화"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:205
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:219
 msgid "Enable Invoicing"
 msgstr "인보이스 발행 활성화"
 
@@ -5039,6 +5068,10 @@ msgstr "성 입력"
 msgid "Enter new password"
 msgstr "새 비밀번호 입력"
 
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:53
+msgid "Enter the checkout project UUID from Ganap"
+msgstr ""
+
 #: src/components/forms/AffiliateForm/index.tsx:39
 msgid "Enter unique affiliate code"
 msgstr "고유한 제휴 코드 입력"
@@ -5082,7 +5115,7 @@ msgid "Entry"
 msgstr ""
 
 #: src/components/common/OrganizerWebhookTable/index.tsx:149
-#: src/components/layouts/Checkout/index.tsx:195
+#: src/components/layouts/Checkout/index.tsx:238
 #: src/hooks/useOrderActions.tsx:84
 msgid "Error"
 msgstr "오류"
@@ -5116,7 +5149,7 @@ msgstr "필수"
 msgid "EUR"
 msgstr "EUR"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:440
+#: src/components/layouts/OrganizerRoom/index.tsx:441
 #: src/components/layouts/OrganizerRoom/RoomDayPanel.tsx:42
 #: src/components/layouts/OrganizerRoom/RoomMonthPicker.tsx:129
 #: src/components/layouts/OrganizerRoom/RoomMonthView.tsx:164
@@ -5125,7 +5158,7 @@ msgid "event"
 msgstr ""
 
 #: src/components/common/AdminOrdersTable/index.tsx:72
-#: src/components/common/WidgetEditor/index.tsx:191
+#: src/components/common/WidgetEditor/index.tsx:210
 #: src/components/routes/admin/Dashboard/index.tsx:282
 #: src/components/routes/admin/Dashboard/index.tsx:331
 #: src/components/routes/admin/Messages/index.tsx:163
@@ -5168,7 +5201,7 @@ msgstr "이벤트가 스팸으로 확인되었습니다"
 msgid "Event Cover Image"
 msgstr "이벤트 커버 이미지"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:195
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:197
 msgid "Event created"
 msgstr "이벤트가 생성되었습니다"
 
@@ -5191,7 +5224,7 @@ msgid "Event date display"
 msgstr "이벤트 날짜 표시"
 
 #: src/components/routes/account/ManageAccount/sections/EventDefaultsSettings/index.tsx:5
-#: src/components/routes/organizer/Settings/index.tsx:40
+#: src/components/routes/organizer/Settings/index.tsx:41
 #: src/components/routes/organizer/Settings/Sections/EventDefaults/index.tsx:73
 msgid "Event Defaults"
 msgstr "이벤트 기본값"
@@ -5263,7 +5296,7 @@ msgstr "이벤트 설정"
 #: src/components/common/EventCard/index.tsx:69
 #: src/components/common/StatusToggle/index.tsx:62
 #: src/components/layouts/Event/index.tsx:199
-#: src/components/modals/PublishEventModal/index.tsx:148
+#: src/components/modals/PublishEventModal/index.tsx:153
 msgid "Event status update failed. Please try again later"
 msgstr "이벤트 상태 업데이트에 실패했습니다. 나중에 다시 시도해 주세요"
 
@@ -5281,7 +5314,7 @@ msgstr "이벤트 제목"
 msgid "Event Too New"
 msgstr "이벤트가 너무 최근에 생성됨"
 
-#: src/components/routes/event/EventDashboard/index.tsx:277
+#: src/components/routes/event/EventDashboard/index.tsx:281
 msgid "Event totals"
 msgstr "이벤트 합계"
 
@@ -5299,7 +5332,7 @@ msgstr "이벤트 수정됨"
 msgid "Event website"
 msgstr ""
 
-#: src/components/layouts/OrganizerRoom/index.tsx:440
+#: src/components/layouts/OrganizerRoom/index.tsx:441
 #: src/components/layouts/OrganizerRoom/RoomDayPanel.tsx:42
 #: src/components/layouts/OrganizerRoom/RoomMonthPicker.tsx:129
 #: src/components/layouts/OrganizerRoom/RoomMonthView.tsx:164
@@ -5429,7 +5462,7 @@ msgstr "만료일"
 msgid "Export"
 msgstr "내보내기"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:557
+#: src/components/layouts/OrganizerRoom/index.tsx:558
 msgid "Export .ics"
 msgstr ""
 
@@ -5492,7 +5525,7 @@ msgstr "실패 시각"
 msgid "Failed Jobs"
 msgstr "실패한 작업"
 
-#: src/components/layouts/Checkout/index.tsx:210
+#: src/components/layouts/Checkout/index.tsx:124
 msgid "Failed to abandon order. Please try again."
 msgstr "주문 중단 처리에 실패했습니다. 다시 시도해 주세요."
 
@@ -5607,7 +5640,7 @@ msgstr "질문 삭제에 실패했습니다"
 msgid "Failed to delete template"
 msgstr "템플릿 삭제에 실패했습니다"
 
-#: src/components/layouts/Checkout/index.tsx:196
+#: src/components/layouts/Checkout/index.tsx:239
 #: src/hooks/useOrderActions.tsx:85
 msgid "Failed to download invoice. Please try again."
 msgstr "인보이스 다운로드에 실패했습니다. 다시 시도해 주세요."
@@ -5957,7 +5990,7 @@ msgstr "첫 90일"
 msgid "First attendee"
 msgstr "첫 번째 참가자"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:230
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:244
 msgid "First Invoice Number"
 msgstr "첫 인보이스 번호"
 
@@ -5997,7 +6030,7 @@ msgstr "이름은 1자 이상 50자 이하여야 합니다"
 msgid "First Used"
 msgstr "최초 사용"
 
-#: src/components/common/WidgetEditor/index.tsx:284
+#: src/components/common/WidgetEditor/index.tsx:303
 msgid "Fit height to content"
 msgstr ""
 
@@ -6005,7 +6038,7 @@ msgstr ""
 msgid "Fitness"
 msgstr "피트니스"
 
-#: src/components/modals/PublishEventModal/index.tsx:221
+#: src/components/modals/PublishEventModal/index.tsx:226
 msgid "Fix issues to publish"
 msgstr "게시하려면 문제를 해결하세요"
 
@@ -6108,7 +6141,7 @@ msgstr "넷째"
 #: src/components/layouts/EventRoom/index.tsx:540
 #: src/components/layouts/EventRoom/index.tsx:617
 #: src/components/layouts/EventRoom/index.tsx:741
-#: src/components/layouts/OrganizerRoom/index.tsx:434
+#: src/components/layouts/OrganizerRoom/index.tsx:435
 #: src/components/routes/product-widget/SelectProducts/Prices/Tiered/index.tsx:157
 #: src/components/routes/product-widget/SelectProducts/Prices/Tiered/index.tsx:228
 msgid "Free"
@@ -6165,7 +6198,7 @@ msgstr "완전한 데이터 소유권"
 msgid "Full event"
 msgstr "전체 이벤트"
 
-#: src/components/modals/RefundOrderModal/index.tsx:130
+#: src/components/modals/RefundOrderModal/index.tsx:138
 msgid "Full refund"
 msgstr "전액 환불"
 
@@ -6184,6 +6217,58 @@ msgstr "예정된 날짜는 정원이 0으로 초기화되어 복사됩니다"
 #: src/components/common/BlockBuilder/registry.ts:125
 #: src/components/layouts/HomepageBlocks/index.tsx:89
 msgid "Gallery"
+msgstr ""
+
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:111
+msgid "Ganap"
+msgstr ""
+
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:102
+msgid "Ganap (GCash, Maya, QR Ph)"
+msgstr ""
+
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:99
+msgid "Ganap account removed."
+msgstr ""
+
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:58
+msgid "Ganap checkout could not be started. Please try again or pick another payment method."
+msgstr ""
+
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:172
+msgid "Ganap documentation"
+msgstr ""
+
+#: src/components/modals/RefundOrderModal/index.tsx:101
+msgid "Ganap has no refund API — refund the buyer in your Ganap dashboard or directly; this records the refund here."
+msgstr ""
+
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:151
+msgid "Ganap only handles Philippine pesos, and this event is priced in {eventCurrency}. Buyers will not be offered Ganap until the event currency is PHP."
+msgstr ""
+
+#: src/components/routes/organizer/Settings/index.tsx:89
+msgid "Ganap Payments"
+msgstr ""
+
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:129
+msgid "Ganap payments active"
+msgstr ""
+
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:103
+msgid "Ganap payments are not available for this event."
+msgstr ""
+
+#: src/components/modals/RefundOrderModal/index.tsx:67
+msgid "Ganap refund recorded successfully."
+msgstr ""
+
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:86
+msgid "Ganap settings saved."
+msgstr ""
+
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:125
+msgid "Ganap stays hidden at checkout until the project UUID and both secrets are saved."
 msgstr ""
 
 #: src/components/routes/organizer/Settings/Sections/PayRamSettings/index.tsx:231
@@ -6236,7 +6321,7 @@ msgid "Get started"
 msgstr "시작하기"
 
 #: src/components/common/WidgetEditor/index.tsx:93
-#: src/components/common/WidgetEditor/index.tsx:424
+#: src/components/common/WidgetEditor/index.tsx:445
 #: src/components/layouts/EventRoom/index.tsx:213
 #: src/components/routes/embed/EventCard.tsx:68
 msgid "Get tickets"
@@ -6253,7 +6338,7 @@ msgstr "티켓 구매하기"
 #~ msgid "Get Tickets Button Text"
 #~ msgstr "티켓 구매 버튼 문구"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:206
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:208
 msgid "Get your event ready"
 msgstr "이벤트 준비하기"
 
@@ -6412,7 +6497,7 @@ msgstr ""
 msgid "Hero band"
 msgstr ""
 
-#: src/components/routes/event/EventDashboard/index.tsx:218
+#: src/components/routes/event/EventDashboard/index.tsx:221
 msgid "Hi {0} 👋"
 msgstr "{0}님, 안녕하세요 👋"
 
@@ -6636,7 +6721,7 @@ msgstr ""
 msgid "How VAT is applied to the platform fees we charge you."
 msgstr "저희가 청구하는 플랫폼 수수료에 VAT가 적용되는 방식입니다."
 
-#: src/components/common/WidgetEditor/index.tsx:297
+#: src/components/common/WidgetEditor/index.tsx:316
 msgid "HTML"
 msgstr ""
 
@@ -6696,7 +6781,7 @@ msgstr "비워두면 주소를 사용하여 Google 지도 링크가 생성됩니
 msgid "If checked, this category will be hidden from the public."
 msgstr "선택하면 이 카테고리가 공개적으로 숨겨집니다."
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:182
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:196
 msgid "If enabled, check-in staff can either mark attendees as checked in or mark the order as paid and check in the attendees. If disabled, attendees associated with unpaid orders cannot be checked in."
 msgstr "활성화하면 체크인 스태프가 참가자를 체크인 처리하거나 주문을 결제 완료로 표시하고 참가자를 체크인할 수 있습니다. 비활성화하면 미결제 주문에 연결된 참가자는 체크인할 수 없습니다."
 
@@ -6740,7 +6825,7 @@ msgstr "이미지 URL"
 msgid "Images"
 msgstr "이미지"
 
-#: src/components/routes/organizer/Settings/index.tsx:52
+#: src/components/routes/organizer/Settings/index.tsx:53
 msgid "Images & Branding"
 msgstr ""
 
@@ -6797,7 +6882,7 @@ msgstr "오프라인 — 장소 설정"
 msgid "In progress"
 msgstr "진행 중"
 
-#: src/components/common/WidgetEditor/index.tsx:308
+#: src/components/common/WidgetEditor/index.tsx:327
 msgid "In the block editor add a \"Custom HTML\" block and paste this. Nothing to install."
 msgstr ""
 
@@ -6968,20 +7053,20 @@ msgstr "초대됨"
 msgid "Invoice"
 msgstr "인보이스"
 
-#: src/components/layouts/Checkout/index.tsx:192
+#: src/components/layouts/Checkout/index.tsx:235
 #: src/hooks/useOrderActions.tsx:81
 msgid "Invoice downloaded successfully"
 msgstr "인보이스가 성공적으로 다운로드되었습니다"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:276
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:290
 msgid "Invoice Notes"
 msgstr "인보이스 메모"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:221
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:235
 msgid "Invoice Numbering"
 msgstr "인보이스 번호 매기기"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:201
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:215
 msgid "Invoice Settings"
 msgstr "인보이스 설정"
 
@@ -6997,7 +7082,7 @@ msgstr ""
 msgid "It happens on more than one date"
 msgstr "여러 날짜에 진행됩니다"
 
-#: src/components/layouts/ProductWidget/index.tsx:75
+#: src/components/layouts/ProductWidget/index.tsx:85
 msgid "It may have been unpublished or removed. Please check the link and try again."
 msgstr "게시가 취소되었거나 삭제되었을 수 있습니다. 링크를 확인하고 다시 시도해 주세요."
 
@@ -7087,6 +7172,10 @@ msgstr "방금 전"
 #: src/components/routes/event/EventDashboard/NextOccurrenceHero/index.tsx:161
 msgid "Just wrapped"
 msgstr "방금 종료됨"
+
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:102
+msgid "Keep"
+msgstr ""
 
 #: src/components/routes/organizer/Settings/Sections/PayoutsSettings/index.tsx:120
 msgid "Keep connection"
@@ -7247,7 +7336,7 @@ msgstr "나중에"
 msgid "Latest check-ins"
 msgstr "최근 체크인"
 
-#: src/components/common/WidgetEditor/index.tsx:261
+#: src/components/common/WidgetEditor/index.tsx:280
 msgid "Layout"
 msgstr ""
 
@@ -7255,7 +7344,11 @@ msgstr ""
 msgid "Leave “from” as today to start right away."
 msgstr "바로 시작하려면 “시작”을 오늘로 두세요."
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:215
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:165
+msgid "Leave a secret blank to keep the one already saved."
+msgstr ""
+
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:229
 msgid "Leave blank to use the default word \"Invoice\""
 msgstr "기본 단어 \"인보이스\"를 사용하려면 비워 두세요"
 
@@ -7288,11 +7381,11 @@ msgid "Library"
 msgstr "라이브러리"
 
 #: src/components/common/ThemeColorControls/index.tsx:84
-#: src/components/common/WidgetEditor/index.tsx:210
+#: src/components/common/WidgetEditor/index.tsx:229
 msgid "Light"
 msgstr "라이트"
 
-#: src/components/common/WidgetEditor/index.tsx:354
+#: src/components/common/WidgetEditor/index.tsx:373
 msgid "Light site"
 msgstr ""
 
@@ -7310,7 +7403,7 @@ msgid "Lineup"
 msgstr ""
 
 #: src/components/common/BlockBuilder/index.tsx:436
-#: src/components/common/WidgetEditor/index.tsx:300
+#: src/components/common/WidgetEditor/index.tsx:319
 msgid "Link"
 msgstr ""
 
@@ -7334,8 +7427,8 @@ msgstr "LinkedIn"
 msgid "Links Allowed"
 msgstr "링크 허용됨"
 
-#: src/components/common/WidgetEditor/index.tsx:267
-#: src/components/layouts/OrganizerRoom/index.tsx:367
+#: src/components/common/WidgetEditor/index.tsx:286
+#: src/components/layouts/OrganizerRoom/index.tsx:368
 #: src/components/routes/event/OccurrencesTab/index.tsx:500
 msgid "List"
 msgstr "목록"
@@ -7343,7 +7436,7 @@ msgstr "목록"
 #: src/components/common/EventCard/index.tsx:89
 #: src/components/layouts/Event/index.tsx:225
 #: src/components/layouts/OrganizerLayout/index.tsx:239
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:113
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:115
 msgid "Live"
 msgstr "공개"
 
@@ -7475,11 +7568,11 @@ msgstr "내 티켓 조회"
 msgid "Main Office"
 msgstr "본사"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:194
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:208
 msgid "Make billing address mandatory during checkout"
 msgstr "결제 시 청구지 주소 필수 입력"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:112
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:114
 msgid "Make it visible so people can buy tickets"
 msgstr "사람들이 티켓을 구매할 수 있도록 공개하세요"
 
@@ -7525,7 +7618,7 @@ msgstr "Stripe에서 관리"
 msgid "Manage order"
 msgstr "주문 관리"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:107
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:116
 msgid "Manage payment and invoicing settings for this event."
 msgstr "이 이벤트의 결제 및 인보이스 설정을 관리하세요."
 
@@ -7533,7 +7626,7 @@ msgstr "이 이벤트의 결제 및 인보이스 설정을 관리하세요."
 msgid "Manage Profile"
 msgstr "프로필 관리"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:105
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:107
 #: src/components/routes/event/Settings/Sections/EventDetailsForm/index.tsx:134
 msgid "Manage schedule"
 msgstr "일정 관리"
@@ -7596,7 +7689,7 @@ msgstr "결제 완료로 표시"
 msgid "Mark as validated (admin override)"
 msgstr "검증됨으로 표시 (관리자 재정의)"
 
-#: src/components/common/WidgetEditor/index.tsx:212
+#: src/components/common/WidgetEditor/index.tsx:231
 msgid "Match visitor"
 msgstr ""
 
@@ -7736,8 +7829,8 @@ msgstr "기타 설정"
 msgid "mixed"
 msgstr "혼합"
 
-#: src/components/common/WidgetEditor/index.tsx:346
-#: src/components/layouts/EventRoom/EventRoomChrome.tsx:123
+#: src/components/common/WidgetEditor/index.tsx:365
+#: src/components/layouts/EventRoom/EventRoomChrome.tsx:124
 msgid "Mobile"
 msgstr ""
 
@@ -7819,7 +7912,7 @@ msgstr "매월"
 msgid "months"
 msgstr "개월"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:504
+#: src/components/layouts/OrganizerRoom/index.tsx:505
 #: src/components/layouts/OrganizerRoom/RoomMonthView.tsx:141
 #: src/components/routes/event/OccurrencesTab/CalendarView/index.tsx:270
 msgid "more"
@@ -7992,8 +8085,8 @@ msgstr "다음 달"
 msgid "Next occurrence"
 msgstr "다음 회차"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:333
-#: src/components/layouts/OrganizerRoom/index.tsx:546
+#: src/components/layouts/OrganizerRoom/index.tsx:334
+#: src/components/layouts/OrganizerRoom/index.tsx:547
 msgid "Next up"
 msgstr ""
 
@@ -8010,7 +8103,7 @@ msgstr "다음: 결제"
 #~ msgstr ""
 
 #: src/components/routes/product-widget/CollectInformation/index.tsx:438
-#: src/components/routes/product-widget/Payment/index.tsx:110
+#: src/components/routes/product-widget/Payment/index.tsx:132
 msgid "Next: review your order"
 msgstr "다음: 주문 확인"
 
@@ -8151,7 +8244,7 @@ msgstr "필터에 맞는 날짜가 없습니다"
 msgid "No dates match your search"
 msgstr "검색에 맞는 날짜가 없습니다"
 
-#: src/components/modals/PublishEventModal/index.tsx:126
+#: src/components/modals/PublishEventModal/index.tsx:131
 msgid "No dates scheduled"
 msgstr "예정된 날짜가 없습니다"
 
@@ -8276,7 +8369,7 @@ msgstr "결제된 주문 없음"
 #~ msgid "No past events"
 #~ msgstr "지난 이벤트가 없습니다"
 
-#: src/components/routes/product-widget/Payment/index.tsx:101
+#: src/components/routes/product-widget/Payment/index.tsx:123
 msgid "No payment methods are currently available. Please contact the event organizer for assistance."
 msgstr "현재 이용 가능한 결제 수단이 없습니다. 도움이 필요하시면 이벤트 주최자에게 문의해 주세요."
 
@@ -8376,7 +8469,7 @@ msgstr "추가된 세금이나 수수료가 없습니다."
 msgid "No Tickets Found"
 msgstr "티켓을 찾을 수 없습니다"
 
-#: src/components/modals/PublishEventModal/index.tsx:114
+#: src/components/modals/PublishEventModal/index.tsx:119
 msgid "No tickets to sell"
 msgstr "판매할 티켓이 없습니다"
 
@@ -8418,11 +8511,11 @@ msgstr "이 엔드포인트에 대해 기록된 웹훅 이벤트가 아직 없�
 msgid "No Webhooks"
 msgstr "웹훅 없음"
 
-#: src/components/common/WidgetEditor/index.tsx:316
+#: src/components/common/WidgetEditor/index.tsx:335
 msgid "No website? Share the page — or print the QR code."
 msgstr ""
 
-#: src/components/layouts/Checkout/index.tsx:452
+#: src/components/layouts/Checkout/index.tsx:459
 msgid "No, keep me here"
 msgstr "아니요, 여기 머무르겠습니다"
 
@@ -8464,9 +8557,9 @@ msgstr "체크인 안 됨"
 msgid "Not Checked In"
 msgstr "체크인 안 됨"
 
-#: src/components/routes/organizer/Settings/Sections/PayRamSettings/index.tsx:233
-#~ msgid "Not configured"
-#~ msgstr ""
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:121
+msgid "Not configured"
+msgstr ""
 
 #: src/components/common/CapacityHelp/index.tsx:65
 msgid "Not counted"
@@ -8492,11 +8585,11 @@ msgstr "아직 판매 전"
 msgid "Notes"
 msgstr "메모"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:483
+#: src/components/layouts/OrganizerRoom/index.tsx:484
 msgid "Nothing matches that yet"
 msgstr ""
 
-#: src/components/layouts/OrganizerRoom/index.tsx:483
+#: src/components/layouts/OrganizerRoom/index.tsx:484
 msgid "Nothing on that day"
 msgstr ""
 
@@ -8528,11 +8621,11 @@ msgstr "11월"
 msgid "Number of dates to create"
 msgstr "생성할 날짜 수"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:241
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:255
 msgid "Number of days allowed for payment (leave blank to omit payment terms from invoices)"
 msgstr "결제 허용 일수 (인보이스에서 결제 조건을 생략하려면 비워 두세요)"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:223
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:237
 msgid "Number Prefix"
 msgstr "번호 접두사"
 
@@ -8588,7 +8681,7 @@ msgstr "매월"
 msgid "Off"
 msgstr "끄기"
 
-#: src/components/common/WidgetEditor/index.tsx:285
+#: src/components/common/WidgetEditor/index.tsx:304
 msgid "Off: the embed fills the height of its container."
 msgstr ""
 
@@ -8625,19 +8718,19 @@ msgstr "제안은 {timeoutHours}시간 후 만료됩니다."
 #: src/components/common/OrdersTable/index.tsx:300
 #: src/components/layouts/CheckIn/index.tsx:573
 #: src/components/layouts/CheckIn/index.tsx:575
-#: src/components/routes/product-widget/Payment/index.tsx:168
+#: src/components/routes/product-widget/Payment/index.tsx:207
 msgid "Offline"
 msgstr "오프라인"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:160
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:174
 msgid "Offline orders are not reflected in event statistics until the order is marked as paid."
 msgstr "무통장 주문은 결제 완료로 표시되기 전까지 이벤트 통계에 반영되지 않습니다."
 
-#: src/components/routes/product-widget/Payment/index.tsx:91
+#: src/components/routes/product-widget/Payment/index.tsx:113
 msgid "Offline payment failed. Please try again or contact the event organizer."
 msgstr "무통장 결제에 실패했습니다. 다시 시도하시거나 이벤트 주최자에게 문의해 주세요."
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:166
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:180
 msgid "Offline Payment Instructions"
 msgstr "무통장 입금 안내"
 
@@ -8645,11 +8738,11 @@ msgstr "무통장 입금 안내"
 #~ msgid "Offline Payments"
 #~ msgstr "무통장 결제"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:154
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:168
 msgid "Offline Payments Information"
 msgstr "무통장 결제 정보"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:149
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:163
 msgid "Offline Payments Settings"
 msgstr "무통장 결제 설정"
 
@@ -8739,7 +8832,7 @@ msgstr "진행 중"
 #: src/components/routes/product-widget/OccurrenceSelector/index.tsx:122
 #: src/components/routes/product-widget/OccurrenceSelector/index.tsx:248
 #: src/components/routes/product-widget/OccurrenceSelector/index.tsx:346
-#: src/components/routes/product-widget/Payment/index.tsx:146
+#: src/components/routes/product-widget/Payment/index.tsx:174
 msgid "Online"
 msgstr "온라인"
 
@@ -8763,7 +8856,7 @@ msgstr "온라인 및 오프라인 — 일정 참조"
 #~ msgid "Online card payments are unavailable in this region. Take payment outside the platform and mark each order as paid once the money arrives. Add your payment instructions below so buyers know how to pay."
 #~ msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:116
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:125
 msgid "Online card payments are unavailable in this region. You can accept crypto payments directly, or take payment outside the platform and mark each order as paid once the money arrives — add your payment instructions below so buyers know how to pay."
 msgstr ""
 
@@ -8866,7 +8959,7 @@ msgstr "체크인 열기"
 msgid "Open Check-In Page"
 msgstr "체크인 페이지 열기"
 
-#: src/components/layouts/EventRoom/EventRoomChrome.tsx:100
+#: src/components/layouts/EventRoom/EventRoomChrome.tsx:101
 msgid "Open menu"
 msgstr ""
 
@@ -8874,7 +8967,7 @@ msgstr ""
 msgid "Open occurrence"
 msgstr "회차 열기"
 
-#: src/components/common/WidgetEditor/index.tsx:325
+#: src/components/common/WidgetEditor/index.tsx:344
 msgid "Open page"
 msgstr ""
 
@@ -8882,11 +8975,15 @@ msgstr ""
 msgid "Open sidebar"
 msgstr "사이드바 열기"
 
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:149
+msgid "Open test payment page"
+msgstr ""
+
 #: src/components/forms/QuestionForm/index.tsx:45
 msgid "Option {i}"
 msgstr "옵션 {i}"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:277
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:291
 msgid "Optional additional information to appear on all invoices (e.g., payment terms, late payment fees, return policy)"
 msgstr "모든 인보이스에 표시할 선택적 추가 정보입니다 (예: 결제 조건, 연체료, 환불 정책)"
 
@@ -8898,7 +8995,7 @@ msgstr "선택 사항 행동 유도 문구"
 msgid "Optional nickname shown in pickers, e.g. \"HQ Conference Room\""
 msgstr "선택 사항 — 선택기에 표시되는 별칭, 예: \"HQ Conference Room\\"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:224
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:238
 msgid "Optional prefix for invoice numbers (e.g., INV-)"
 msgstr "인보이스 번호의 선택적 접두사입니다 (예: INV-)"
 
@@ -8922,7 +9019,7 @@ msgstr "또는"
 msgid "or add a single date"
 msgstr "또는 단일 날짜 추가"
 
-#: src/components/modals/PublishEventModal/index.tsx:104
+#: src/components/modals/PublishEventModal/index.tsx:109
 msgid "Or configure payment methods in Event Settings"
 msgstr ""
 
@@ -8963,7 +9060,7 @@ msgstr "주문이 취소되었습니다"
 msgid "Order Cancelled"
 msgstr "주문 취소됨"
 
-#: src/components/layouts/Checkout/index.tsx:323
+#: src/components/layouts/Checkout/index.tsx:330
 #: src/components/routes/product-widget/CollectInformation/index.tsx:378
 #: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:387
 msgid "Order complete"
@@ -9077,7 +9174,7 @@ msgstr "주문 요약"
 msgid "Order timeout"
 msgstr "주문 제한 시간"
 
-#: src/components/modals/RefundOrderModal/index.tsx:99
+#: src/components/modals/RefundOrderModal/index.tsx:107
 msgid "Order Total"
 msgstr "주문 총액"
 
@@ -9135,16 +9232,16 @@ msgstr "주문:"
 msgid "Organic Accounts"
 msgstr "자연 유입 계정"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:259
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:273
 msgid "Organization Address"
 msgstr "조직 주소"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:250
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:264
 msgid "Organization Details"
 msgstr "조직 정보"
 
 #: src/components/forms/OrganizerForm/index.tsx:28
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:252
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:266
 msgid "Organization Name"
 msgstr "조직명"
 
@@ -9194,7 +9291,7 @@ msgstr "주최자를 찾을 수 없습니다"
 msgid "Organizer restored successfully"
 msgstr "주최자가 성공적으로 복원되었습니다"
 
-#: src/components/routes/organizer/Settings/index.tsx:168
+#: src/components/routes/organizer/Settings/index.tsx:175
 msgid "Organizer Settings"
 msgstr "주최자 설정"
 
@@ -9242,7 +9339,7 @@ msgstr "아웃도어"
 msgid "Outgoing Messages"
 msgstr "발신 메시지"
 
-#: src/components/common/WidgetEditor/index.tsx:254
+#: src/components/common/WidgetEditor/index.tsx:273
 msgid "Outline"
 msgstr ""
 
@@ -9303,7 +9400,7 @@ msgid "paid"
 msgstr "결제 완료"
 
 #: src/components/forms/ProductForm/index.tsx:288
-#: src/components/layouts/OrganizerRoom/index.tsx:435
+#: src/components/layouts/OrganizerRoom/index.tsx:436
 #: src/components/routes/organizer/OrganizerDashboard/index.tsx:431
 msgid "Paid"
 msgstr "결제 완료"
@@ -9316,7 +9413,7 @@ msgstr "유료 계정"
 msgid "paid by you"
 msgstr ""
 
-#: src/components/modals/RefundOrderModal/index.tsx:130
+#: src/components/modals/RefundOrderModal/index.tsx:138
 msgid "Partial refund"
 msgstr "부분 환불"
 
@@ -9370,7 +9467,7 @@ msgstr "비밀번호가 성공적으로 재설정되었습니다. 새 비밀번�
 msgid "Passwords are not the same"
 msgstr "비밀번호가 일치하지 않습니다"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:389
+#: src/components/layouts/OrganizerRoom/index.tsx:390
 #: src/components/routes/event/OccurrencesTab/index.tsx:514
 #: src/components/routes/organizer/Reports/EventsPerformanceReport/index.tsx:30
 msgid "Past"
@@ -9392,7 +9489,7 @@ msgstr "기한 초과"
 msgid "Paste URL"
 msgstr "URL 붙여넣기"
 
-#: src/components/common/WidgetEditor/index.tsx:304
+#: src/components/common/WidgetEditor/index.tsx:323
 msgid "Paste where the embed should appear. The script line can go once in your page's <head>."
 msgstr ""
 
@@ -9409,11 +9506,11 @@ msgstr "patrick@acme.com"
 msgid "Paused"
 msgstr "일시중지됨"
 
-#: src/components/routes/product-widget/Payment/index.tsx:186
+#: src/components/routes/product-widget/Payment/index.tsx:226
 msgid "Pay"
 msgstr "결제"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:98
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:107
 msgid "Pay via invoice or bank transfer"
 msgstr ""
 
@@ -9425,6 +9522,10 @@ msgstr "원하는 금액 지불"
 msgid "Pay with crypto"
 msgstr ""
 
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:163
+msgid "Pay with GCash, Maya or QR Ph"
+msgstr ""
+
 #: src/components/modals/OrganizerWebhookLogsModal/index.tsx:107
 #: src/components/routes/admin/FailedJobs/index.tsx:273
 msgid "Payload"
@@ -9432,7 +9533,7 @@ msgstr "페이로드"
 
 #: src/components/common/OrdersTable/index.tsx:286
 #: src/components/common/ProgressStepper/index.tsx:19
-#: src/components/routes/product-widget/Payment/index.tsx:110
+#: src/components/routes/product-widget/Payment/index.tsx:132
 msgid "Payment"
 msgstr "결제"
 
@@ -9440,7 +9541,7 @@ msgstr "결제"
 msgid "Payment & Invoicing"
 msgstr "결제 및 인보이스"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:106
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:115
 msgid "Payment & Invoicing Settings"
 msgstr "결제 및 인보이스 설정"
 
@@ -9448,7 +9549,7 @@ msgstr "결제 및 인보이스 설정"
 msgid "Payment Date"
 msgstr "결제일"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:240
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:254
 msgid "Payment Due Period"
 msgstr "결제 기한"
 
@@ -9462,15 +9563,15 @@ msgstr "결제 실패"
 msgid "Payment Instructions"
 msgstr "결제 안내"
 
-#: src/components/routes/product-widget/Payment/index.tsx:136
+#: src/components/routes/product-widget/Payment/index.tsx:164
 msgid "Payment method"
 msgstr "결제 수단"
 
-#: src/components/modals/PublishEventModal/index.tsx:100
+#: src/components/modals/PublishEventModal/index.tsx:105
 msgid "Payment method required to publish"
 msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:113
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:122
 msgid "Payment Methods"
 msgstr "결제 수단"
 
@@ -9483,7 +9584,7 @@ msgstr "결제 수단"
 msgid "Payment provider"
 msgstr "결제 제공업체"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:127
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:129
 msgid "Payment provider connected"
 msgstr ""
 
@@ -9504,10 +9605,11 @@ msgstr "결제 상태"
 msgid "Payment succeeded!"
 msgstr "결제가 완료되었습니다!"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:238
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:252
 msgid "Payment Terms"
 msgstr "결제 조건"
 
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:112
 #: src/components/routes/product-widget/Payment/PaymentMethods/PayRam/index.tsx:54
 msgid "Payment unavailable"
 msgstr ""
@@ -9536,7 +9638,7 @@ msgstr "결제를 이용할 수 없습니다"
 #~ msgid "Payout wallet not confirmed yet"
 #~ msgstr ""
 
-#: src/components/routes/organizer/Settings/index.tsx:100
+#: src/components/routes/organizer/Settings/index.tsx:107
 #: src/components/routes/organizer/Settings/Sections/PayoutsSettings/index.tsx:407
 #: src/components/routes/organizer/Settings/Sections/PayoutsSettings/index.tsx:463
 msgid "Payouts"
@@ -9561,7 +9663,7 @@ msgstr ""
 msgid "Pending"
 msgstr "대기 중"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:113
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:115
 msgid "Pending review"
 msgstr "검토 대기 중"
 
@@ -9725,7 +9827,7 @@ msgstr "정산 금액에서 플랫폼 수수료 {0}이(가) 차감됩니다"
 #: src/components/routes/event/Settings/index.tsx:130
 #: src/components/routes/event/Settings/Sections/PlatformFeesSettings/index.tsx:48
 #: src/components/routes/organizer/Reports/index.tsx:42
-#: src/components/routes/organizer/Settings/index.tsx:106
+#: src/components/routes/organizer/Settings/index.tsx:113
 #: src/components/routes/organizer/Settings/Sections/PlatformFeesSettings/index.tsx:42
 msgid "Platform Fees"
 msgstr "플랫폼 수수료"
@@ -9817,7 +9919,7 @@ msgstr "이미지를 제공해 주세요."
 msgid "Please restart the checkout process."
 msgstr "결제 절차를 다시 시작해 주세요."
 
-#: src/components/layouts/Checkout/index.tsx:421
+#: src/components/layouts/Checkout/index.tsx:428
 msgid "Please return to the event page to start over."
 msgstr "처음부터 다시 시작하려면 이벤트 페이지로 돌아가세요."
 
@@ -9859,7 +9961,7 @@ msgstr "제휴사 내보내기를 준비하는 동안 잠시 기다려 주세요
 msgid "Please wait while we prepare your attendees for export..."
 msgstr "참가자 내보내기를 준비하는 동안 잠시 기다려 주세요..."
 
-#: src/components/layouts/Checkout/index.tsx:188
+#: src/components/layouts/Checkout/index.tsx:231
 #: src/hooks/useOrderActions.tsx:77
 msgid "Please wait while we prepare your invoice..."
 msgstr "인보이스를 준비하는 동안 잠시 기다려 주세요..."
@@ -9900,12 +10002,16 @@ msgstr "제공:"
 msgid "Pre Checkout message"
 msgstr "결제 전 메시지"
 
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:165
+msgid "Press Pay and we'll show you a QR code to scan with GCash, Maya or your bank app."
+msgstr ""
+
 #: src/components/routes/event/CapacityAssignments/index.tsx:33
 msgid "Prevent overselling by sharing inventory across multiple ticket types."
 msgstr "여러 티켓 유형 간에 재고를 공유하여 초과 판매를 방지하세요."
 
 #: src/components/common/EmailTemplateEditor/EmailTemplateEditor.tsx:143
-#: src/components/common/WidgetEditor/index.tsx:337
+#: src/components/common/WidgetEditor/index.tsx:356
 #: src/components/layouts/Event/index.tsx:305
 #: src/components/routes/admin/Announcements/index.tsx:495
 #: src/components/routes/event/Settings/Sections/RegistrationSettings/index.tsx:134
@@ -9937,7 +10043,7 @@ msgstr "이전 달"
 #: src/components/common/ProductsTable/SortableProduct/index.tsx:429
 #: src/components/forms/ProductForm/index.tsx:312
 #: src/components/forms/ProductForm/ProductPriceTierForm.tsx:167
-#: src/components/layouts/OrganizerRoom/index.tsx:424
+#: src/components/layouts/OrganizerRoom/index.tsx:425
 msgid "Price"
 msgstr "가격"
 
@@ -9965,7 +10071,7 @@ msgstr "가격 등급"
 msgid "Pricing"
 msgstr "가격 책정"
 
-#: src/components/layouts/EventRoom/EventRoomChrome.tsx:66
+#: src/components/layouts/EventRoom/EventRoomChrome.tsx:67
 msgid "Primary"
 msgstr ""
 
@@ -9989,7 +10095,7 @@ msgstr "인쇄 미리보기"
 msgid "Print Ticket"
 msgstr "티켓 인쇄"
 
-#: src/components/layouts/Checkout/index.tsx:365
+#: src/components/layouts/Checkout/index.tsx:372
 #: src/components/routes/my-tickets/index.tsx:136
 msgid "Print Tickets"
 msgstr "티켓 인쇄"
@@ -10000,7 +10106,7 @@ msgstr "PDF로 인쇄"
 
 #: src/components/common/CookieConsentBanner/index.tsx:82
 #: src/components/layouts/EventHomepage/index.tsx:719
-#: src/components/layouts/EventRoom/EventRoomChrome.tsx:174
+#: src/components/layouts/EventRoom/EventRoomChrome.tsx:175
 #: src/components/layouts/OrganizerRoom/OrganizerRoomFooter.tsx:17
 msgid "Privacy Policy"
 msgstr "개인정보 처리방침"
@@ -10009,7 +10115,7 @@ msgstr "개인정보 처리방침"
 msgid "Private — only your team"
 msgstr ""
 
-#: src/components/modals/RefundOrderModal/index.tsx:187
+#: src/components/modals/RefundOrderModal/index.tsx:195
 msgid "Process Refund"
 msgstr "환불 처리"
 
@@ -10218,7 +10324,7 @@ msgid "Public URL"
 msgstr ""
 
 #: src/components/common/StatusToggle/index.tsx:107
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:115
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:117
 msgid "Publish"
 msgstr "게시"
 
@@ -10226,15 +10332,15 @@ msgstr "게시"
 msgid "Publish an event to get a public link"
 msgstr ""
 
-#: src/components/modals/PublishEventModal/index.tsx:222
+#: src/components/modals/PublishEventModal/index.tsx:227
 msgid "Publish Anyway"
 msgstr "그래도 게시"
 
-#: src/components/modals/PublishEventModal/index.tsx:222
+#: src/components/modals/PublishEventModal/index.tsx:227
 msgid "Publish Event"
 msgstr "이벤트 게시"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:111
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:113
 msgid "Publish your event"
 msgstr "이벤트 게시"
 
@@ -10243,7 +10349,7 @@ msgstr "이벤트 게시"
 msgid "Published"
 msgstr "게시됨"
 
-#: src/components/modals/PublishEventModal/index.tsx:170
+#: src/components/modals/PublishEventModal/index.tsx:175
 msgid "Publishing makes your event page public and opens it up for registrations."
 msgstr "게시하면 이벤트 페이지가 공개되고 등록을 받을 수 있습니다."
 
@@ -10273,6 +10379,18 @@ msgstr "QR 코드"
 #: src/components/layouts/AuthLayout/index.tsx:18
 msgid "QR code check-in"
 msgstr "QR 코드 체크인"
+
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:118
+msgid "QR code expired"
+msgstr ""
+
+#: src/components/routes/product-widget/Payment/index.tsx:196
+msgid "QR Ph"
+msgstr ""
+
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:143
+msgid "QR Ph code"
+msgstr ""
 
 #: src/components/modals/OfferWaitlistModal/index.tsx:170
 msgid "Qty"
@@ -10356,7 +10474,7 @@ msgstr "요청 한도를 초과했습니다. 나중에 다시 시도해 주세�
 msgid "Re-offer Spot"
 msgstr "자리 다시 제안"
 
-#: src/components/common/WidgetEditor/index.tsx:299
+#: src/components/common/WidgetEditor/index.tsx:318
 msgid "React"
 msgstr ""
 
@@ -10369,7 +10487,7 @@ msgstr "이 날짜를 재활성화하시겠습니까? 향후 판매를 위해 �
 msgid "Read-only preview of where your room lives."
 msgstr ""
 
-#: src/components/modals/PublishEventModal/index.tsx:166
+#: src/components/modals/PublishEventModal/index.tsx:171
 msgid "Ready to go live?"
 msgstr "공개할 준비가 되셨나요?"
 
@@ -10442,11 +10560,15 @@ msgstr "수신자는 메시지 발송 후 확인할 수 있습니다"
 msgid "Recommended"
 msgstr "추천"
 
-#: src/components/modals/RefundOrderModal/index.tsx:187
+#: src/components/modals/RefundOrderModal/index.tsx:195
 msgid "Record Crypto Refund"
 msgstr ""
 
-#: src/components/modals/RefundOrderModal/index.tsx:187
+#: src/components/modals/RefundOrderModal/index.tsx:195
+msgid "Record Ganap Refund"
+msgstr ""
+
+#: src/components/modals/RefundOrderModal/index.tsx:195
 msgid "Record Refund"
 msgstr "환불 기록"
 
@@ -10503,7 +10625,7 @@ msgstr "이 날짜들의 모든 주문 환불"
 msgid "Refund all orders for this date"
 msgstr "이 날짜의 모든 주문 환불"
 
-#: src/components/modals/RefundOrderModal/index.tsx:128
+#: src/components/modals/RefundOrderModal/index.tsx:136
 msgid "Refund amount"
 msgstr "환불 금액"
 
@@ -10523,7 +10645,7 @@ msgstr "주문 환불"
 #~ msgid "Refund Order {0}"
 #~ msgstr "주문 {0} 환불"
 
-#: src/components/modals/RefundOrderModal/index.tsx:230
+#: src/components/modals/RefundOrderModal/index.tsx:238
 msgid "Refund Order {orderPublicId}"
 msgstr ""
 
@@ -10545,7 +10667,7 @@ msgstr "환불이 기록되었습니다."
 msgid "Refund Status"
 msgstr "환불 상태"
 
-#: src/components/modals/RefundOrderModal/index.tsx:147
+#: src/components/modals/RefundOrderModal/index.tsx:155
 msgid "Refund transaction hash (optional)"
 msgstr ""
 
@@ -10621,11 +10743,13 @@ msgstr "제거"
 #: src/components/common/WaitlistTable/index.tsx:79
 #: src/components/common/WaitlistTable/index.tsx:114
 #: src/components/routes/event/Settings/Sections/AgendaSettings/index.tsx:121
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:102
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:185
 #: src/components/routes/product-widget/SelectProducts/index.tsx:936
 msgid "Remove"
 msgstr "제거"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:462
+#: src/components/layouts/OrganizerRoom/index.tsx:463
 msgid "Remove filter"
 msgstr ""
 
@@ -10645,6 +10769,10 @@ msgstr ""
 #: src/components/routes/event/Settings/Sections/RecurringEventSettings/index.tsx:67
 msgid "Remove sold out dates and times from the event page entirely. When disabled, they remain visible and are labelled as sold out."
 msgstr "매진된 날짜와 시간을 이벤트 페이지에서 완전히 제거합니다. 비활성화하면 계속 표시되며 매진으로 표기됩니다."
+
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:96
+msgid "Remove this organizer's Ganap account? Buyers will no longer be able to pay with GCash, Maya or QR Ph until it is set up again."
+msgstr ""
 
 #: src/components/routes/event/OccurrencesTab/RecurrenceScheduleDrawer/index.tsx:1032
 msgid "Remove time"
@@ -10694,7 +10822,7 @@ msgstr "요청됨"
 msgid "Requested by"
 msgstr "요청자"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:193
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:207
 msgid "Require Billing Address"
 msgstr "청구지 주소 필수"
 
@@ -10719,7 +10847,7 @@ msgid "Resend Confirmation Email"
 msgstr "확인 이메일 재발송"
 
 #: src/components/layouts/Event/index.tsx:316
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:161
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:163
 msgid "Resend email"
 msgstr "이메일 재발송"
 
@@ -10768,7 +10896,7 @@ msgstr "재설정"
 msgid "Reset password"
 msgstr "비밀번호 재설정"
 
-#: src/components/common/WidgetEditor/index.tsx:228
+#: src/components/common/WidgetEditor/index.tsx:247
 msgid "Reset to the event's colour"
 msgstr ""
 
@@ -10832,7 +10960,7 @@ msgstr "작업 재시도"
 msgid "Return to Event"
 msgstr "이벤트로 돌아가기"
 
-#: src/components/layouts/Checkout/index.tsx:428
+#: src/components/layouts/Checkout/index.tsx:435
 msgid "Return to Event Page"
 msgstr "이벤트 페이지로 돌아가기"
 
@@ -10887,7 +11015,7 @@ msgstr "제안 취소"
 msgid "Role"
 msgstr "역할"
 
-#: src/components/common/WidgetEditor/index.tsx:239
+#: src/components/common/WidgetEditor/index.tsx:258
 msgid "Round"
 msgstr ""
 
@@ -10999,7 +11127,7 @@ msgstr "토요일"
 #: src/components/routes/event/Settings/Sections/HomepageAndCheckoutSettings/index.tsx:141
 #: src/components/routes/event/Settings/Sections/LocationSettings/index.tsx:193
 #: src/components/routes/event/Settings/Sections/MiscSettings/index.tsx:94
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:289
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:303
 #: src/components/routes/event/Settings/Sections/RecurringEventSettings/index.tsx:72
 #: src/components/routes/event/Settings/Sections/RegistrationSettings/index.tsx:145
 #: src/components/routes/event/Settings/Sections/SeoSettings/index.tsx:123
@@ -11007,6 +11135,7 @@ msgstr "토요일"
 #: src/components/routes/organizer/Settings/Sections/AddressSettings/index.tsx:119
 #: src/components/routes/organizer/Settings/Sections/BasicSettings/index.tsx:152
 #: src/components/routes/organizer/Settings/Sections/EventDefaults/index.tsx:103
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:188
 #: src/components/routes/organizer/Settings/Sections/SeoSettings/index.tsx:109
 #: src/components/routes/organizer/Settings/Sections/TrackingPixelSettings/index.tsx:262
 #: src/components/routes/product-widget/OrderSummaryAndProducts/EditAttendeeModal/index.tsx:86
@@ -11103,6 +11232,14 @@ msgstr "스캔"
 msgid "Scan a ticket to check in an attendee"
 msgstr "티켓을 스캔하여 참가자를 체크인하세요"
 
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:138
+msgid "Scan to pay"
+msgstr ""
+
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:139
+msgid "Scan with GCash, Maya or your bank app"
+msgstr ""
+
 #: src/components/layouts/CheckIn/tabs/ScanTab.tsx:109
 msgid "Scanned tickets will appear here"
 msgstr "스캔한 티켓이 여기에 표시됩니다"
@@ -11119,7 +11256,7 @@ msgstr "예시 상황"
 msgid "Schedule"
 msgstr "일정"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:103
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:105
 msgid "Schedule added"
 msgstr "일정이 추가되었습니다"
 
@@ -11256,10 +11393,10 @@ msgstr "날짜 검색..."
 msgid "Search dates…"
 msgstr "날짜 검색…"
 
-#: src/components/layouts/EventRoom/EventRoomChrome.tsx:83
 #: src/components/layouts/EventRoom/EventRoomChrome.tsx:84
-#: src/components/layouts/EventRoom/EventRoomChrome.tsx:119
+#: src/components/layouts/EventRoom/EventRoomChrome.tsx:85
 #: src/components/layouts/EventRoom/EventRoomChrome.tsx:120
+#: src/components/layouts/EventRoom/EventRoomChrome.tsx:121
 msgid "Search events"
 msgstr ""
 
@@ -11283,8 +11420,8 @@ msgstr "검색 결과"
 msgid "Search saved locations or find an address..."
 msgstr "저장된 위치를 검색하거나 주소를 찾으세요..."
 
-#: src/components/layouts/OrganizerRoom/index.tsx:344
-#: src/components/layouts/OrganizerRoom/index.tsx:353
+#: src/components/layouts/OrganizerRoom/index.tsx:345
+#: src/components/layouts/OrganizerRoom/index.tsx:354
 msgid "Search this calendar"
 msgstr ""
 
@@ -11514,7 +11651,7 @@ msgstr "선택됨"
 msgid "Selected"
 msgstr "선택됨"
 
-#: src/components/common/WidgetEditor/index.tsx:165
+#: src/components/common/WidgetEditor/index.tsx:184
 msgid "Sell from your own website. Checkout opens right on your page, and buyers get monno tickets."
 msgstr ""
 
@@ -11596,7 +11733,7 @@ msgstr "주문 확인 및 티켓 이메일 발송"
 msgid "Send real-time order and attendee data to your external systems."
 msgstr "실시간 주문 및 참가자 데이터를 외부 시스템으로 전송하세요."
 
-#: src/components/modals/RefundOrderModal/index.tsx:157
+#: src/components/modals/RefundOrderModal/index.tsx:165
 msgid "Send refund notification email"
 msgstr "환불 알림 이메일 발송"
 
@@ -11642,7 +11779,7 @@ msgid "Sent to each attendee with their ticket details"
 msgstr "각 참가자에게 티켓 정보와 함께 발송됨"
 
 #: src/components/routes/event/Settings/index.tsx:89
-#: src/components/routes/organizer/Settings/index.tsx:64
+#: src/components/routes/organizer/Settings/index.tsx:65
 msgid "SEO"
 msgstr "SEO"
 
@@ -11682,7 +11819,7 @@ msgstr "세션 취소됨"
 msgid "sessions · {dateCount} dates × {timesPerDay} times"
 msgstr "세션 · {dateCount}개 날짜 × {timesPerDay}개 시간"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:146
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:148
 msgid "Set a cover image in settings for link previews and listings"
 msgstr ""
 
@@ -11722,7 +11859,7 @@ msgstr "날짜 레이블 설정 또는 지우기"
 msgid "Set the end time of each date to be this long after its start time."
 msgstr "각 날짜의 종료 시간을 시작 시간으로부터 이 시간 후로 설정합니다."
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:231
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:245
 msgid "Set the starting number for invoice numbering. This cannot be changed once invoices have been generated."
 msgstr "인보이스 번호의 시작 번호를 설정하세요. 인보이스가 생성된 후에는 변경할 수 없습니다."
 
@@ -11743,11 +11880,12 @@ msgstr "입구, 세션, 날짜별로 체크인 목록을 설정하세요."
 #~ msgstr ""
 
 #: src/components/modals/PublishEventModal/index.tsx:102
-msgid "Set up Crypto payments"
-msgstr ""
+#~ msgid "Set up Crypto payments"
+#~ msgstr ""
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:125
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:129
+#: src/components/modals/PublishEventModal/index.tsx:107
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:127
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:131
 msgid "Set up payments"
 msgstr ""
 
@@ -11755,7 +11893,7 @@ msgstr ""
 msgid "Set up payouts"
 msgstr "정산 설정"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:105
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:107
 msgid "Set up schedule"
 msgstr "일정 설정"
 
@@ -11764,7 +11902,7 @@ msgstr "일정 설정"
 msgid "Set Up Schedule"
 msgstr "일정 설정"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:90
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:92
 msgid "Set up the tickets you'll sell and their prices"
 msgstr "판매할 티켓과 가격을 설정하세요"
 
@@ -11776,7 +11914,11 @@ msgstr ""
 msgid "Set up your organization"
 msgstr "조직 설정하기"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:101
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:128
+msgid "Set up your payment provider to receive ticket sales"
+msgstr ""
+
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:103
 #: src/components/routes/event/OccurrencesTab/RecurrenceScheduleDrawer/index.tsx:867
 msgid "Set up your schedule"
 msgstr "일정을 설정하세요"
@@ -11786,8 +11928,8 @@ msgid "Set up your schedule in the next steps"
 msgstr "다음 단계에서 일정을 설정하세요"
 
 #: src/components/routes/event/EventDashboard/SetupChecklist.tsx:126
-msgid "Set up your wallets in the PayRam console to receive ticket sales"
-msgstr ""
+#~ msgid "Set up your wallets in the PayRam console to receive ticket sales"
+#~ msgstr ""
 
 #: src/components/routes/event/OccurrencesTab/OccurrenceBulkEditModal/index.tsx:38
 msgid "Set, change, or remove the date's location or online details"
@@ -11875,7 +12017,7 @@ msgstr "시간 이동"
 msgid "Shifted times for {count} date(s)"
 msgstr "{count}개 날짜의 시간을 이동했습니다"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:504
+#: src/components/layouts/OrganizerRoom/index.tsx:505
 #: src/components/routes/event/OccurrencesTab/OccurrenceEditModal/index.tsx:549
 msgid "Show"
 msgstr "표시"
@@ -11997,7 +12139,7 @@ msgstr "국가를 포함한 일반적인 주소 필드를 표시합니다"
 msgid "Shows remaining"
 msgstr "남은 수량 표시"
 
-#: src/components/layouts/EventRoom/EventRoomChrome.tsx:90
+#: src/components/layouts/EventRoom/EventRoomChrome.tsx:91
 msgid "Sign in"
 msgstr ""
 
@@ -12008,6 +12150,10 @@ msgstr ""
 #: src/components/routes/admin/Dashboard/index.tsx:428
 msgid "Signed Up"
 msgstr "가입됨"
+
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:143
+msgid "Signs the checkout requests we send to Ganap"
+msgstr ""
 
 #: src/components/modals/ManageAttendeeModal/index.tsx:205
 #: src/components/modals/ManageOrderModal/index.tsx:236
@@ -12047,7 +12193,7 @@ msgstr "Snapchat"
 msgid "Social"
 msgstr "소셜"
 
-#: src/components/routes/organizer/Settings/index.tsx:58
+#: src/components/routes/organizer/Settings/index.tsx:59
 msgid "Social Links"
 msgstr "소셜 링크"
 
@@ -12055,7 +12201,7 @@ msgstr "소셜 링크"
 msgid "Social Links & Website"
 msgstr "소셜 링크 및 웹사이트"
 
-#: src/components/common/WidgetEditor/index.tsx:240
+#: src/components/common/WidgetEditor/index.tsx:259
 msgid "Soft"
 msgstr ""
 
@@ -12100,7 +12246,7 @@ msgstr "매진"
 msgid "Sold Out, waitlist available"
 msgstr "매진, 대기자 명단 이용 가능"
 
-#: src/components/common/WidgetEditor/index.tsx:254
+#: src/components/common/WidgetEditor/index.tsx:273
 msgid "Solid"
 msgstr ""
 
@@ -12322,7 +12468,7 @@ msgstr "상태"
 msgid "Still needed"
 msgstr "아직 필요함"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:506
+#: src/components/layouts/OrganizerRoom/index.tsx:507
 msgid "still to come"
 msgstr ""
 
@@ -12336,7 +12482,7 @@ msgstr ""
 
 #: src/components/common/OrdersTable/index.tsx:295
 #: src/components/routes/admin/Dashboard/index.tsx:450
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:88
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:92
 msgid "Stripe"
 msgstr "Stripe"
 
@@ -12380,7 +12526,7 @@ msgstr "Stripe에서 곧 몇 가지 추가 정보가 필요합니다"
 msgid "Stripe will walk you through a few quick questions to finish setup."
 msgstr "Stripe에서 몇 가지 간단한 질문을 통해 설정을 완료하도록 안내합니다."
 
-#: src/components/common/WidgetEditor/index.tsx:202
+#: src/components/common/WidgetEditor/index.tsx:221
 msgid "Style"
 msgstr ""
 
@@ -12403,11 +12549,11 @@ msgstr "제목이 여기에 표시됩니다"
 msgid "Subject:"
 msgstr "제목:"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:294
+#: src/components/layouts/OrganizerRoom/index.tsx:295
 msgid "Subscribe"
 msgstr ""
 
-#: src/components/layouts/OrganizerRoom/index.tsx:290
+#: src/components/layouts/OrganizerRoom/index.tsx:291
 msgid "Subscribed"
 msgstr ""
 
@@ -12417,7 +12563,7 @@ msgid "Subtotal"
 msgstr "소계"
 
 #: src/components/common/OrganizerWebhookTable/index.tsx:149
-#: src/components/layouts/Checkout/index.tsx:191
+#: src/components/layouts/Checkout/index.tsx:234
 #: src/hooks/useOrderActions.tsx:80
 msgid "Success"
 msgstr "성공"
@@ -12533,7 +12679,7 @@ msgstr "주문이 성공적으로 수정되었습니다"
 msgid "Successfully Updated Organizer"
 msgstr "주최자가 성공적으로 수정되었습니다"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:77
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:81
 msgid "Successfully Updated Payment & Invoicing Settings"
 msgstr "결제 및 인보이스 설정이 성공적으로 수정되었습니다"
 
@@ -12697,11 +12843,11 @@ msgstr "세금 및 수수료"
 msgid "Tax collected grouped by tax type and event"
 msgstr "세금 유형 및 이벤트별로 그룹화된 징수 세금"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:267
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:281
 msgid "Tax Details"
 msgstr "세금 상세 정보"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:268
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:282
 msgid "Tax information to appear at the bottom of all invoices (e.g., VAT number, tax registration)"
 msgstr "모든 인보이스 하단에 표시할 세금 정보입니다 (예: 부가가치세 번호, 세무 등록 정보)"
 
@@ -12789,7 +12935,7 @@ msgid "Term"
 msgstr "기간"
 
 #: src/components/layouts/EventHomepage/index.tsx:725
-#: src/components/layouts/EventRoom/EventRoomChrome.tsx:177
+#: src/components/layouts/EventRoom/EventRoomChrome.tsx:178
 #: src/components/layouts/OrganizerRoom/OrganizerRoomFooter.tsx:20
 msgid "Terms of Service"
 msgstr "서비스 약관"
@@ -12916,7 +13062,7 @@ msgstr ""
 msgid "The media fills the whole page behind the content"
 msgstr ""
 
-#: src/components/modals/RefundOrderModal/index.tsx:149
+#: src/components/modals/RefundOrderModal/index.tsx:157
 msgid "The on-chain transaction hash for the refund transfer"
 msgstr ""
 
@@ -12956,6 +13102,10 @@ msgstr "고객에게 표시되는 가격에는 세금과 수수료가 포함되�
 #: src/components/common/ThemeColorControls/index.tsx:52
 msgid "The primary brand color used for buttons and highlights"
 msgstr "버튼과 강조 표시에 사용되는 기본 브랜드 색상"
+
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:136
+msgid "The project UUID from your Ganap checkout project"
+msgstr ""
 
 #: src/components/common/ThemeFontControl/index.tsx:81
 msgid "The quick brown fox jumps over the lazy dog."
@@ -13064,7 +13214,7 @@ msgstr "이 카테고리에는 이용 가능한 상품이 없습니다"
 msgid "There are no upcoming dates for this event"
 msgstr "이 이벤트에 예정된 날짜가 없습니다"
 
-#: src/components/modals/RefundOrderModal/index.tsx:211
+#: src/components/modals/RefundOrderModal/index.tsx:219
 msgid "There is a refund pending. Please wait for it to complete before requesting another refund."
 msgstr "대기 중인 환불이 있습니다. 완료될 때까지 기다린 후 다른 환불을 요청해 주세요."
 
@@ -13132,7 +13282,7 @@ msgstr "현재 표시되지 않는 날짜를 포함하여 이벤트의 모든 �
 msgid "This attendee has an unpaid order."
 msgstr "이 참가자는 미결제 주문이 있습니다."
 
-#: src/components/layouts/OrganizerRoom/index.tsx:535
+#: src/components/layouts/OrganizerRoom/index.tsx:536
 msgid "This calendar"
 msgstr ""
 
@@ -13210,15 +13360,19 @@ msgstr "이 주최자에서 {stripeAccountId} 연결을 해제합니다. Stripe 
 msgid "This event has ended"
 msgstr "이 이벤트는 종료되었습니다"
 
-#: src/components/modals/PublishEventModal/index.tsx:115
+#: src/components/modals/PublishEventModal/index.tsx:120
 msgid "This event has no tickets or products yet, so attendees won't be able to register."
 msgstr "이 이벤트에는 아직 티켓이나 상품이 없어 참가자가 등록할 수 없습니다."
 
-#: src/components/modals/PublishEventModal/index.tsx:101
-msgid "This event has paid tickets, but no active payment method (Crypto, Stripe, or Offline Payments) is configured."
+#: src/components/modals/PublishEventModal/index.tsx:106
+msgid "This event has paid tickets, but no active payment method (Crypto, Ganap, Stripe, or Offline Payments) is configured."
 msgstr ""
 
-#: src/components/layouts/ProductWidget/index.tsx:74
+#: src/components/modals/PublishEventModal/index.tsx:101
+#~ msgid "This event has paid tickets, but no active payment method (Crypto, Stripe, or Offline Payments) is configured."
+#~ msgstr ""
+
+#: src/components/layouts/ProductWidget/index.tsx:84
 msgid "This event is not available"
 msgstr "이 이벤트는 이용할 수 없습니다"
 
@@ -13254,7 +13408,7 @@ msgstr "이 이벤트는 매진되었습니다"
 msgid "This event's dates and times are set on the occurrence schedule."
 msgstr "이 이벤트의 날짜와 시간은 회차 일정에서 설정됩니다."
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:167
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:181
 msgid "This information will be shown on the payment page, order summary page, and order confirmation email."
 msgstr "이 정보는 결제 페이지, 주문 요약 페이지, 주문 확인 이메일에 표시됩니다."
 
@@ -13307,7 +13461,7 @@ msgstr "이 회차는 정원이 가득 찼습니다"
 msgid "This order has already been paid."
 msgstr "이 주문은 이미 결제되었습니다."
 
-#: src/components/modals/RefundOrderModal/index.tsx:215
+#: src/components/modals/RefundOrderModal/index.tsx:223
 msgid "This order has already been refunded."
 msgstr "이 주문은 이미 환불되었습니다."
 
@@ -13343,11 +13497,11 @@ msgstr "이 주문은 중단되었습니다. 언제든지 새 주문을 시작�
 msgid "This order was cancelled. You can start a new order anytime."
 msgstr "이 주문은 취소되었습니다. 언제든지 새 주문을 시작할 수 있습니다."
 
-#: src/components/modals/RefundOrderModal/index.tsx:88
+#: src/components/modals/RefundOrderModal/index.tsx:91
 msgid "This order was paid offline. Refunding it will only update your reporting — you will need to return the payment to the customer yourself."
 msgstr "이 주문은 오프라인으로 결제되었습니다. 환불 처리는 보고서만 업데이트하며, 고객에게 결제 금액을 직접 돌려주셔야 합니다."
 
-#: src/components/modals/RefundOrderModal/index.tsx:93
+#: src/components/modals/RefundOrderModal/index.tsx:96
 msgid "This order was paid with cryptocurrency via PayRam. Funds settled directly to your wallet. Please return the funds to the customer's wallet directly, then record the refund here. Note: If the customer paid from an exchange, confirm their personal receiving wallet address first."
 msgstr ""
 
@@ -13379,7 +13533,11 @@ msgstr "이 상품은 매진되었습니다"
 msgid "This product won't appear on the event page on its own — buyers only see it as an add-on to the products it's attached to."
 msgstr "이 상품은 이벤트 페이지에 단독으로 표시되지 않습니다. 구매자는 연결된 상품의 추가 옵션으로만 볼 수 있습니다."
 
-#: src/components/modals/PublishEventModal/index.tsx:127
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:121
+msgid "This QR Ph code has expired. Ganap only holds a code for 10 minutes."
+msgstr ""
+
+#: src/components/modals/PublishEventModal/index.tsx:132
 msgid "This recurring event has no dates yet, so there's nothing for attendees to book."
 msgstr "이 반복 이벤트에는 아직 날짜가 없어 참가자가 예약할 수 있는 항목이 없습니다."
 
@@ -13615,7 +13773,7 @@ msgstr "TikTok"
 msgid "Time"
 msgstr "시간"
 
-#: src/components/layouts/Checkout/index.tsx:339
+#: src/components/layouts/Checkout/index.tsx:346
 msgid "Time left"
 msgstr "남은 시간"
 
@@ -13798,7 +13956,7 @@ msgstr "투어"
 msgid "Track account growth and performance by attribution source"
 msgstr "유입 경로별 계정 성장 및 성과를 추적하세요"
 
-#: src/components/routes/organizer/Settings/index.tsx:76
+#: src/components/routes/organizer/Settings/index.tsx:77
 #: src/components/routes/organizer/Settings/Sections/TrackingPixelSettings/index.tsx:172
 msgid "Tracking & Analytics"
 msgstr "추적 및 분석"
@@ -13815,7 +13973,11 @@ msgstr "다른 검색어나 필터를 시도해 보세요"
 msgid "Try adjusting your filters to see more dates."
 msgstr "필터를 조정하여 더 많은 날짜를 확인하세요."
 
-#: src/components/layouts/OrganizerRoom/index.tsx:487
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:129
+msgid "Try again"
+msgstr ""
+
+#: src/components/layouts/OrganizerRoom/index.tsx:488
 msgid "Try another category or city — or clear the filters and start again."
 msgstr ""
 
@@ -14051,18 +14213,18 @@ msgstr "날짜당 최대 {perDateAllocation}"
 
 #: src/components/common/EventsDashboardStatusButtons/index.tsx:20
 #: src/components/common/EventStatusBadge/index.tsx:16
-#: src/components/layouts/OrganizerRoom/index.tsx:381
-#: src/components/layouts/OrganizerRoom/index.tsx:538
+#: src/components/layouts/OrganizerRoom/index.tsx:382
+#: src/components/layouts/OrganizerRoom/index.tsx:539
 #: src/components/routes/event/OccurrencesTab/index.tsx:513
 #: src/components/routes/organizer/Reports/EventsPerformanceReport/index.tsx:33
 msgid "Upcoming"
 msgstr "예정됨"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:263
+#: src/components/layouts/OrganizerRoom/index.tsx:264
 msgid "upcoming date"
 msgstr ""
 
-#: src/components/layouts/OrganizerRoom/index.tsx:263
+#: src/components/layouts/OrganizerRoom/index.tsx:264
 msgid "upcoming dates"
 msgstr ""
 
@@ -14263,7 +14425,7 @@ msgstr "이 주소 사용"
 msgid "Used for borders, highlights, and QR code styling"
 msgstr "테두리, 강조 표시, QR 코드 스타일링에 사용됨"
 
-#: src/components/common/WidgetEditor/index.tsx:219
+#: src/components/common/WidgetEditor/index.tsx:238
 msgid "Used on the button and selected tickets. Text colour adjusts itself."
 msgstr ""
 
@@ -14424,7 +14586,7 @@ msgstr "인증"
 msgid "Verification code"
 msgstr "인증 코드"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:75
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:77
 msgid "Verification email sent. Check your inbox."
 msgstr "인증 이메일을 보냈습니다. 받은 편지함을 확인하세요."
 
@@ -14442,17 +14604,21 @@ msgstr ""
 #~ msgid "Verified accounts can send messages to attendees and manage email templates. Connecting Stripe verifies an account automatically."
 #~ msgstr "인증된 계정은 참가자에게 메시지를 보내고 이메일 템플릿을 관리할 수 있습니다. Stripe를 연결하면 계정이 자동으로 인증됩니다."
 
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:150
+msgid "Verifies the payment notifications Ganap sends us"
+msgstr ""
+
 #: src/components/routes/welcome/index.tsx:212
 msgid "Verify Email"
 msgstr "이메일 인증"
 
 #: src/components/layouts/Event/index.tsx:313
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:155
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:157
 #: src/components/routes/verify-email/index.tsx:52
 msgid "Verify your email"
 msgstr "이메일을 인증하세요"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:158
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:160
 msgid "Verify your email so attendees can receive tickets"
 msgstr "참가자가 티켓을 받을 수 있도록 이메일을 인증하세요"
 
@@ -14472,7 +14638,7 @@ msgstr ""
 msgid "Vietnamese"
 msgstr "베트남어"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:358
+#: src/components/layouts/OrganizerRoom/index.tsx:359
 msgid "View"
 msgstr ""
 
@@ -14761,7 +14927,7 @@ msgstr "1950px x 650px 크기, 3:1 비율, 최대 5MB 파일 크기를 권장합
 msgid "We recommend dimensions of 400px by 400px, and a maximum file size of 5MB"
 msgstr "400px x 400px 크기와 최대 5MB 파일 크기를 권장합니다"
 
-#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:157
+#: src/components/routes/event/EventDashboard/SetupChecklist.tsx:159
 msgid "We sent a verification link to {0}"
 msgstr "{0}(으)로 인증 링크를 보냈습니다"
 
@@ -14837,12 +15003,17 @@ msgstr "웹훅 연동"
 msgid "Webhook Logs"
 msgstr "웹훅 로그"
 
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:149
+msgid "Webhook secret"
+msgstr ""
+
 #: src/components/modals/CreateOrganizerWebhookModal/index.tsx:61
 #: src/components/modals/CreateWebhookModal/index.tsx:61
 msgid "Webhook Signing Secret"
 msgstr "웹훅 서명 비밀 키"
 
 #: src/components/forms/WebhookForm/index.tsx:144
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:156
 msgid "Webhook URL"
 msgstr "웹훅 URL"
 
@@ -14903,7 +15074,7 @@ msgstr "환영합니다! 계속하려면 로그인해 주세요."
 msgid "Welcome back"
 msgstr "다시 오신 것을 환영합니다"
 
-#: src/components/routes/event/EventDashboard/index.tsx:212
+#: src/components/routes/event/EventDashboard/index.tsx:215
 msgid "Welcome back{0} 👋"
 msgstr "다시 오신 것을 환영합니다{0} 👋"
 
@@ -14943,7 +15114,7 @@ msgstr "이 정원은 어떤 상품에 적용되어야 하나요?"
 msgid "What time will you be arriving?"
 msgstr "몇 시에 도착하시나요?"
 
-#: src/components/common/WidgetEditor/index.tsx:170
+#: src/components/common/WidgetEditor/index.tsx:189
 msgid "What to embed"
 msgstr ""
 
@@ -14968,7 +15139,7 @@ msgstr ""
 msgid "WhatsApp"
 msgstr "WhatsApp"
 
-#: src/components/layouts/OrganizerRoom/index.tsx:374
+#: src/components/layouts/OrganizerRoom/index.tsx:375
 msgid "When"
 msgstr ""
 
@@ -15064,7 +15235,7 @@ msgstr "고객이 티켓을 구매하면 주문이 여기에 표시됩니다."
 msgid "When enabled, buyers can copy their own name and email onto all attendees at once. Turn this off to remove the \"All attendees\" option; buyers can still copy to the first attendee, and the rest must be entered individually."
 msgstr "활성화하면 구매자가 자신의 이름과 이메일을 모든 참가자에게 한 번에 복사할 수 있습니다. 비활성화하면 \"모든 참가자\" 옵션이 제거됩니다. 구매자는 여전히 첫 번째 참가자에게는 복사할 수 있으며, 나머지는 개별적으로 입력해야 합니다."
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:206
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:220
 msgid "When enabled, invoices will be generated for ticket orders. Invoices will sent along with the order confirmation email. Attendees can also download their invoices from the order confirmation page."
 msgstr "활성화하면 티켓 주문에 대한 인보이스가 생성됩니다. 인보이스는 주문 확인 이메일과 함께 발송됩니다. 참가자는 주문 확인 페이지에서도 인보이스를 다운로드할 수 있습니다."
 
@@ -15084,7 +15255,7 @@ msgstr "활성화하면 신규 이벤트의 결제 과정에서 마케팅 수신
 msgid "When enabled, no application fees will be charged on ticket sales. Use this for countries where application fees are not supported."
 msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:156
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:170
 msgid "When offline payments are enabled, users will be able to complete their orders and receive their tickets. Their tickets will clearly indicate the order is not paid, and the check-in tool will notify the check-in staff if an order requires payment."
 msgstr "무통장 입금이 활성화되면 사용자는 주문을 완료하고 티켓을 받을 수 있습니다. 티켓에는 주문이 미결제 상태임이 명확히 표시되며, 체크인 도구는 결제가 필요한 주문에 대해 체크인 스태프에게 알립니다."
 
@@ -15144,7 +15315,7 @@ msgstr ""
 #~ msgid "Widget Settings"
 #~ msgstr "위젯 설정"
 
-#: src/components/common/WidgetEditor/index.tsx:298
+#: src/components/common/WidgetEditor/index.tsx:317
 msgid "WordPress"
 msgstr ""
 
@@ -15212,7 +15383,7 @@ msgstr "예"
 msgid "Yes - I have a valid EU VAT registration number"
 msgstr "예 - 유효한 EU 부가가치세 등록 번호가 있습니다"
 
-#: src/components/layouts/Checkout/index.tsx:460
+#: src/components/layouts/Checkout/index.tsx:467
 msgid "Yes, cancel my order"
 msgstr "예, 주문을 취소합니다"
 
@@ -15236,7 +15407,7 @@ msgstr "<0>{0}</0>({1})님으로 대리 로그인 중입니다"
 #~ msgid "You are issuing a partial refund. The customer will be refunded {0} {1}."
 #~ msgstr "부분 환불을 진행하고 있습니다. 고객에게 {0} {1}이(가) 환불됩니다."
 
-#: src/components/modals/RefundOrderModal/index.tsx:175
+#: src/components/modals/RefundOrderModal/index.tsx:183
 msgid "You are issuing a partial refund. The customer will be refunded {partialRefundAmount} {orderCurrency}."
 msgstr ""
 
@@ -15286,7 +15457,7 @@ msgstr "이 가격 등급으로 판매된 상품이 있어 삭제할 수 없습�
 msgid "You cannot edit the role or status of the account owner."
 msgstr "계정 소유자의 역할이나 상태는 수정할 수 없습니다."
 
-#: src/components/modals/RefundOrderModal/index.tsx:206
+#: src/components/modals/RefundOrderModal/index.tsx:214
 msgid "You cannot refund a manually created order."
 msgstr "수동으로 생성된 주문은 환불할 수 없습니다."
 
@@ -15310,7 +15481,7 @@ msgstr "대기 중인 이메일 변경이 없습니다."
 msgid "You have reached your messaging limit."
 msgstr "메시지 한도에 도달했습니다."
 
-#: src/components/layouts/Checkout/index.tsx:418
+#: src/components/layouts/Checkout/index.tsx:425
 msgid "You have run out of time to complete your order."
 msgstr "주문을 완료할 시간이 초과되었습니다."
 
@@ -15367,7 +15538,7 @@ msgstr "메시지를 보내려면 먼저 계정 이메일을 인증해야 합니
 msgid "You receive"
 msgstr "받는 금액"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:158
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:172
 msgid "You will have to mark an order as paid manually. This can be done on the manage order page."
 msgstr "주문을 수동으로 결제 완료 처리해야 합니다. 주문 관리 페이지에서 가능합니다."
 
@@ -15467,7 +15638,7 @@ msgstr "체크인 목록이 성공적으로 생성되었습니다. 아래 링크
 msgid "Your checkout is held for you until"
 msgstr ""
 
-#: src/components/layouts/Checkout/index.tsx:445
+#: src/components/layouts/Checkout/index.tsx:452
 msgid "Your current order will be lost."
 msgstr "현재 주문이 사라집니다."
 
@@ -15519,7 +15690,7 @@ msgstr "주문 정보가 업데이트되었습니다. 새 이메일 주소로 �
 msgid "Your order has been cancelled"
 msgstr "주문이 취소되었습니다"
 
-#: src/components/layouts/Checkout/index.tsx:213
+#: src/components/layouts/Checkout/index.tsx:127
 msgid "Your order has been cancelled."
 msgstr "주문이 취소되었습니다."
 
@@ -15568,7 +15739,7 @@ msgstr "내 요금제"
 msgid "Your public room address. Leave blank to derive it from the name."
 msgstr ""
 
-#: src/components/modals/RefundOrderModal/index.tsx:66
+#: src/components/modals/RefundOrderModal/index.tsx:68
 msgid "Your refund is processing."
 msgstr "환불이 처리 중입니다."
 
@@ -15596,6 +15767,10 @@ msgstr "티켓 대상:"
 msgid "Your ticket is still valid — no action is needed unless the new time doesn't work for you. Please reply to this email if you have any questions."
 msgstr "티켓은 여전히 유효합니다. 변경된 시간이 맞지 않는 경우가 아니라면 별도의 조치가 필요하지 않습니다. 문의 사항이 있으시면 이 이메일에 회신해 주세요."
 
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:156
+msgid "Your tickets are issued automatically as soon as the payment arrives. Keep this page open."
+msgstr ""
+
 #: src/components/routes/product-widget/CollectInformation/index.tsx:379
 msgid "Your tickets have been confirmed."
 msgstr "티켓이 확정되었습니다."
@@ -15612,7 +15787,7 @@ msgstr "저장하면 부가가치세 번호가 검증됩니다"
 msgid "Your waitlist offer has expired and we were unable to complete your order. Please rejoin the waitlist to be notified when more spots become available."
 msgstr "대기자 명단 제안이 만료되어 주문을 완료할 수 없습니다. 자리가 더 생기면 알림을 받으시려면 대기자 명단에 다시 등록해 주세요."
 
-#: src/components/common/WidgetEditor/index.tsx:362
+#: src/components/common/WidgetEditor/index.tsx:381
 msgid "your-website.com"
 msgstr ""
 

@@ -8,13 +8,13 @@ import {Currency} from "../../common/Currency";
 import {useRefundOrder} from "../../../mutations/useRefundOrder.ts";
 import {RefundOrderPayload} from "../../../api/order.client.ts";
 import {useFormErrorResponseHandler} from "../../../hooks/useFormErrorResponseHandler.tsx";
-import {IconCash, IconCreditCard, IconWallet} from "@tabler/icons-react";
+import {IconCash, IconCreditCard, IconQrcode, IconWallet} from "@tabler/icons-react";
 import {Callout} from "../../common/Callout";
 import {showSuccess} from "../../../utilites/notifications.tsx";
 import {Modal} from "../../common/Modal";
 import classes from './RefundOrderModal.module.scss';
 import {t} from "@lingui/macro";
-import {isOfflineOrder, isPayRamOrder} from "../../../utilites/orderHelper.ts";
+import {isGanapOrder, isOfflineOrder, isPayRamOrder} from "../../../utilites/orderHelper.ts";
 
 interface RefundOrderModalProps extends GenericModalProps {
     orderId: IdParam;
@@ -63,6 +63,8 @@ export const RefundOrderModal = ({onClose, orderId}: RefundOrderModalProps) => {
                     ? t`Refund recorded successfully.`
                     : isPayRamOrder(order)
                     ? t`Crypto refund recorded successfully.`
+                    : isGanapOrder(order)
+                    ? t`Ganap refund recorded successfully.`
                     : t`Your refund is processing.`;
                 showSuccess(successMessage);
                 form.reset();
@@ -79,6 +81,7 @@ export const RefundOrderModal = ({onClose, orderId}: RefundOrderModalProps) => {
         const isPartialRefund = form.values.amount < remainingAmount;
         const isOffline = isOfflineOrder(order);
         const isCrypto = isPayRamOrder(order);
+        const isGanap = isGanapOrder(order);
 
         return (
             <form onSubmit={form.onSubmit(handleSubmit)}>
@@ -91,6 +94,11 @@ export const RefundOrderModal = ({onClose, orderId}: RefundOrderModalProps) => {
                     {isCrypto && (
                         <Callout variant="warning">
                             {t`This order was paid with cryptocurrency via PayRam. Funds settled directly to your wallet. Please return the funds to the customer's wallet directly, then record the refund here. Note: If the customer paid from an exchange, confirm their personal receiving wallet address first.`}
+                        </Callout>
+                    )}
+                    {isGanap && (
+                        <Callout variant="warning">
+                            {t`Ganap has no refund API — refund the buyer in your Ganap dashboard or directly; this records the refund here.`}
                         </Callout>
                     )}
                     <Paper radius="md" p="md" withBorder>
@@ -182,9 +190,9 @@ export const RefundOrderModal = ({onClose, orderId}: RefundOrderModalProps) => {
                         fullWidth
                         size="md"
                         type={'submit'}
-                        leftSection={isOffline ? <IconCash size={20}/> : isCrypto ? <IconWallet size={20}/> : <IconCreditCard size={20}/>}
+                        leftSection={isOffline ? <IconCash size={20}/> : isCrypto ? <IconWallet size={20}/> : isGanap ? <IconQrcode size={20}/> : <IconCreditCard size={20}/>}
                     >
-                        {isOffline ? t`Record Refund` : isCrypto ? t`Record Crypto Refund` : t`Process Refund`}
+                        {isOffline ? t`Record Refund` : isCrypto ? t`Record Crypto Refund` : isGanap ? t`Record Ganap Refund` : t`Process Refund`}
                     </Button>
                 </Stack>
             </form>);
@@ -226,7 +234,7 @@ export const RefundOrderModal = ({onClose, orderId}: RefundOrderModalProps) => {
             onClose={onClose}
             heading={
                 <Group gap="xs">
-                    {isPayRamOrder(order) ? <IconWallet size={24}/> : isOfflineOrder(order) ? <IconCash size={24}/> : <IconCreditCard size={24}/>}
+                    {isPayRamOrder(order) ? <IconWallet size={24}/> : isOfflineOrder(order) ? <IconCash size={24}/> : isGanapOrder(order) ? <IconQrcode size={24}/> : <IconCreditCard size={24}/>}
                     <Title order={4}>{t`Refund Order ${orderPublicId}`}</Title>
                 </Group>
             }

@@ -11,6 +11,7 @@ interface SetupChecklistProps {
     event: Event;
     isStripeConnected: boolean;
     isPayRamReady?: boolean;
+    isGanapReady?: boolean;
     productCount: number;
     hasOccurrences: boolean;
     eventImages: Image[] | undefined;
@@ -52,6 +53,7 @@ export const SetupChecklist = ({
                                    event,
                                    isStripeConnected,
                                    isPayRamReady = false,
+                                   isGanapReady = false,
                                    productCount,
                                    hasOccurrences,
                                    eventImages,
@@ -123,10 +125,10 @@ export const SetupChecklist = ({
         ...(isSaasMode ? [{
             key: 'payouts',
             title: t`Set up payments`,
-            helperIncomplete: t`Set up your wallets in the PayRam console to receive ticket sales`,
-            helperComplete: isPayRamReady ? t`Crypto payments active` : t`Payment provider connected`,
-            complete: isStripeConnected || !!isPayRamReady,
-            actionLabel: (isStripeConnected || isPayRamReady) ? undefined : t`Set up payments`,
+            helperIncomplete: t`Set up your payment provider to receive ticket sales`,
+            helperComplete: isPayRamReady ? t`Crypto payments active` : isGanapReady ? t`Ganap payments active` : t`Payment provider connected`,
+            complete: isStripeConnected || !!isPayRamReady || !!isGanapReady,
+            actionLabel: (isStripeConnected || isPayRamReady || isGanapReady) ? undefined : t`Set up payments`,
             actionStyle: 'primary',
             onAction: onConnectCrypto || onConnectStripe,
         } as Step] : []),
