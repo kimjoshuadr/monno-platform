@@ -26,6 +26,11 @@ class Order extends BaseModel
         return $this->hasOne(PayramPayment::class);
     }
 
+    public function ganap_payment(): HasOne
+    {
+        return $this->hasOne(GanapPayment::class);
+    }
+
     public function order_items(): HasMany
     {
         return $this->hasMany(OrderItem::class);

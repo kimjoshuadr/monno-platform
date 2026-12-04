@@ -9,4 +9,5 @@ enum PaymentProviders: string
     case STRIPE = 'STRIPE';
     case OFFLINE = 'OFFLINE';
     case PAYRAM = 'PAYRAM';
+    case GANAP = 'GANAP';
 }
