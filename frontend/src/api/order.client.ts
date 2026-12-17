@@ -1,5 +1,6 @@
 import {publicApi} from "./public-client.ts";
 import {
+    GanapPaymentSession,
     GenericDataResponse,
     GenericPaginatedResponse,
     IdParam,
@@ -174,6 +175,13 @@ export const orderClientPublic = {
             expires_at: string,
         }>(`events/${eventId}/order/${orderShortId}/payram/payment`);
         return response.data;
+    },
+
+    createGanapPayment: async (eventId: number, orderShortId: string) => {
+        const response = await publicApi.post<GenericDataResponse<GanapPaymentSession>>(
+            `events/${eventId}/order/${orderShortId}/ganap/payment`,
+        );
+        return response.data.data;
     },
 
     finaliseOrder: async (

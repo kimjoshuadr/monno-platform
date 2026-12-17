@@ -92,6 +92,7 @@ use HiEvents\Http\Actions\CheckInLists\Public\GetCheckInListStatsPublicAction;
 use HiEvents\Http\Actions\CheckInLists\UpdateCheckInListAction;
 use HiEvents\Http\Actions\Common\GetColorThemesAction;
 use HiEvents\Http\Actions\Common\GetEventCategoriesPublicAction;
+use HiEvents\Http\Actions\Common\Webhooks\GanapIncomingWebhookAction;
 use HiEvents\Http\Actions\Common\Webhooks\PayRamIncomingWebhookAction;
 use HiEvents\Http\Actions\Common\Webhooks\StripeIncomingWebhookAction;
 use HiEvents\Http\Actions\EmailTemplates\CreateEventEmailTemplateAction;
@@ -170,6 +171,7 @@ use HiEvents\Http\Actions\Orders\GetOrderAction;
 use HiEvents\Http\Actions\Orders\GetOrdersAction;
 use HiEvents\Http\Actions\Orders\MarkOrderAsPaidAction;
 use HiEvents\Http\Actions\Orders\MessageOrderAction;
+use HiEvents\Http\Actions\Orders\Payment\Ganap\CreateGanapPaymentActionPublic;
 use HiEvents\Http\Actions\Orders\Payment\PayRam\CreatePayRamPaymentActionPublic;
 use HiEvents\Http\Actions\Orders\Payment\PayRam\PayRamCancelAction;
 use HiEvents\Http\Actions\Orders\Payment\PayRam\PayRamReturnAction;
@@ -186,6 +188,9 @@ use HiEvents\Http\Actions\Orders\ResendOrderConfirmationAction;
 use HiEvents\Http\Actions\Organizers\CreateOrganizerAction;
 use HiEvents\Http\Actions\Organizers\DeleteOrganizerAction;
 use HiEvents\Http\Actions\Organizers\EditOrganizerAction;
+use HiEvents\Http\Actions\Organizers\Ganap\DeleteGanapAccountAction;
+use HiEvents\Http\Actions\Organizers\Ganap\GetGanapAccountAction;
+use HiEvents\Http\Actions\Organizers\Ganap\UpdateGanapAccountAction;
 use HiEvents\Http\Actions\Organizers\GetOrganizerAction;
 use HiEvents\Http\Actions\Organizers\GetOrganizerDeletionStatusAction;
 use HiEvents\Http\Actions\Organizers\GetOrganizerEventsAction;
@@ -421,6 +426,11 @@ $router->middleware(['auth:api', 'email.verified'])->group(
         $router->get('/organizers/{organizerId}/payram/account', GetPayRamAccountAction::class);
         $router->post('/organizers/{organizerId}/payram/account', GetOrProvisionPayRamAccountAction::class);
         $router->post('/organizers/{organizerId}/payram/sso-token', CreatePayRamSsoTokenAction::class);
+
+        // Ganap merchant account - organizer level
+        $router->get('/organizers/{organizerId}/ganap/account', GetGanapAccountAction::class);
+        $router->put('/organizers/{organizerId}/ganap/account', UpdateGanapAccountAction::class);
+        $router->delete('/organizers/{organizerId}/ganap/account', DeleteGanapAccountAction::class);
 
         $router->post('/organizers/{organizerId}/stripe/connect', CreateStripeConnectAccountAction::class);
         $router->post('/organizers/{organizerId}/stripe/copy_from/{sourceOrganizerId}', CopyStripeConnectAccountAction::class);
@@ -728,12 +738,16 @@ $router->prefix('/public')->group(
         $router->post('/payram/sso-exchange', ExchangePayRamSsoCodeAction::class)
             ->middleware('throttle:60,1');
 
+        // Ganap payment gateway (QR Ph)
+        $router->post('/events/{event_id}/order/{order_short_id}/ganap/payment', CreateGanapPaymentActionPublic::class);
+
         // Questions
         $router->get('/events/{event_id}/questions', GetQuestionsPublicAction::class);
 
         // Webhooks
         $router->post('/webhooks/stripe', StripeIncomingWebhookAction::class);
         $router->post('/webhooks/payram', PayRamIncomingWebhookAction::class);
+        $router->post('/webhooks/ganap/{organizerId}', GanapIncomingWebhookAction::class);
 
         // Check-In
         $router->get('/check-in-lists/{check_in_list_short_id}', GetCheckInListPublicAction::class);

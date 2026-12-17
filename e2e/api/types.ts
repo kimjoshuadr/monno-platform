@@ -342,3 +342,17 @@ export interface RecurrenceRule {
   duration_minutes?: number;
   default_capacity?: number;
 }
+
+export interface GanapAccount {
+  configured: boolean;
+  checkout_project_uuid: string | null;
+  has_checkout_secret: boolean;
+  has_webhook_secret: boolean;
+  webhook_url: string;
+}
+
+export interface UpsertGanapAccountPayload {
+  checkout_project_uuid: string;
+  checkout_secret?: string;
+  webhook_secret?: string;
+}

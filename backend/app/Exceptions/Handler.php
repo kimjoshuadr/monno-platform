@@ -2,6 +2,8 @@
 
 namespace HiEvents\Exceptions;
 
+use HiEvents\Exceptions\Ganap\GanapApiException;
+use HiEvents\Exceptions\Ganap\GanapPaymentUnavailableException;
 use HiEvents\Exceptions\PayRam\PayRamApiException;
 use Illuminate\Foundation\Exceptions\Handler as ExceptionHandler;
 use Illuminate\Http\JsonResponse;
@@ -87,6 +89,8 @@ class Handler extends ExceptionHandler
         if ($exception instanceof CannotPublishEventWithoutPaymentMethodException
             || $exception instanceof ValidationException
             || $exception instanceof PayRamApiException
+            || $exception instanceof GanapApiException
+            || $exception instanceof GanapPaymentUnavailableException
         ) {
             return response()->json([
                 'message' => $exception->getMessage(),

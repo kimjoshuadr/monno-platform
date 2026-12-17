@@ -30,6 +30,7 @@ import {PublishEventModal} from "../../../modals/PublishEventModal";
 import {EventLiveCelebrationModal} from "../../../modals/EventLiveCelebrationModal";
 import {websiteEventUrl} from "../../../../utilites/urlHelper.ts";
 import {useGetPayRamAccount} from "../../../../queries/useGetPayRamAccount.ts";
+import {useGetGanapAccount} from "../../../../queries/useGetGanapAccount.ts";
 
 export const DashBoardSkeleton = () => {
     return (
@@ -83,6 +84,8 @@ export const EventDashboard = () => {
     const isPayRamReady = payramAccount?.status === 'READY'
         && payramAccount?.gateway?.available === true
         && payramAccount.gateway.cold_wallet_configured === true;
+    const {data: ganapAccount} = useGetGanapAccount(organizerId);
+    const isGanapReady = ganapAccount?.configured === true;
     const {data: productCategoriesResponse} = useGetEventProductCategories(eventId);
     const productCount = productCategoriesResponse?.data?.reduce(
         (sum, category) => sum + (category.products?.length ?? 0),
@@ -251,6 +254,7 @@ export const EventDashboard = () => {
                         event={event}
                         isStripeConnected={isStripeConnected}
                         isPayRamReady={isPayRamReady}
+                        isGanapReady={isGanapReady}
                         productCount={productCount}
                         hasOccurrences={hasOccurrences}
                         eventImages={eventImages}

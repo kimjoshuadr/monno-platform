@@ -1,6 +1,6 @@
 import {t} from "@lingui/macro";
 import {Alert, Button, Card as MantineCard, Checkbox, NumberInput, Paper, Stack, Switch, Text, TextInput} from "@mantine/core";
-import {IconInfoCircle} from "@tabler/icons-react";
+import {IconAlertCircle, IconInfoCircle} from "@tabler/icons-react";
 import {useForm} from "@mantine/form";
 import {useParams} from "react-router";
 import {useEffect} from "react";
@@ -15,11 +15,15 @@ import {Editor} from "../../../../../common/Editor";
 import {LiquidTokenControl} from "../../../../../common/Editor/Controls/LiquidTokenControl";
 import {InputLabelWithHelp} from "../../../../../common/InputLabelWithHelp";
 import {isEmptyHtml} from "../../../../../../utilites/helpers.ts";
-import {PAYRAM_ENABLED, resolvePaymentProviders, STRIPE_ENABLED} from "../../../../../../utilites/paymentProviders.ts";
+import {GANAP_ENABLED, PAYRAM_ENABLED, resolvePaymentProviders, STRIPE_ENABLED} from "../../../../../../utilites/paymentProviders.ts";
+import {GANAP_CURRENCY} from "../../../../../../utilites/ganap.ts";
+import {useGetEvent} from "../../../../../../queries/useGetEvent.ts";
 
 export const PaymentAndInvoicingSettings = () => {
     const {eventId} = useParams();
     const eventSettingsQuery = useGetEventSettings(eventId);
+    const {data: event} = useGetEvent(eventId);
+    const eventCurrency = event?.currency;
     const updateMutation = useUpdateEventSettings();
     const form = useForm({
         initialValues: {
@@ -93,6 +97,11 @@ export const PaymentAndInvoicingSettings = () => {
             label: t`Crypto (USDT / USDC)`,
             description: t`Buyers pay in stablecoins on a hosted checkout. Funds settle to your wallet automatically, on-chain, once the payment confirms.`
         }] : []),
+        ...(GANAP_ENABLED ? [{
+            value: "GANAP",
+            label: t`Ganap (GCash, Maya, QR Ph)`,
+            description: t`Buyers scan a QR Ph code with GCash, Maya or their bank app. Payments settle to your own Ganap account.`
+        }] : []),
         {
             value: "OFFLINE",
             label: t`Pay via invoice or bank transfer`,
@@ -137,6 +146,11 @@ export const PaymentAndInvoicingSettings = () => {
                                     />
                                 );
                             })}
+                            {form.values.payment_providers?.includes("GANAP") && eventCurrency !== GANAP_CURRENCY && (
+                                <Alert variant="light" color="orange" icon={<IconAlertCircle size={18}/>} mb="md">
+                                    {t`Ganap only handles Philippine pesos, and this event is priced in ${eventCurrency}. Buyers will not be offered Ganap until the event currency is PHP.`}
+                                </Alert>
+                            )}
                             {form.errors["payment_providers"] && (
                                 <Text c="red">{form.errors["payment_providers"]}</Text>
                             )}
