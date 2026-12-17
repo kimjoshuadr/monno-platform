@@ -64,7 +64,8 @@ export const GanapSettings = ({organizerId}: GanapSettingsProps) => {
             checkout_secret: '',
             webhook_secret: '',
         });
-    }, [data, form]);
+        // eslint-disable-next-line react-hooks/exhaustive-deps
+    }, [data]);
 
     const handleSubmit = (values: GanapSettingsFormValues) => {
         const payload: GanapAccountPayload = {

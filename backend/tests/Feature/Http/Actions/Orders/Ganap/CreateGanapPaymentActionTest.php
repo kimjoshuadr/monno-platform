@@ -6,6 +6,10 @@ use HiEvents\DomainObjects\Enums\PaymentProviders;
 use HiEvents\Models\Account;
 use HiEvents\Models\User;
 use Illuminate\Foundation\Testing\DatabaseTransactions;
+use Illuminate\Http\Client\Request;
+use Illuminate\Http\Client\Response;
+use Illuminate\Support\Collection;
+use Illuminate\Support\Facades\Bus;
 use Illuminate\Support\Facades\Crypt;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Http;
@@ -135,6 +139,39 @@ class CreateGanapPaymentActionTest extends TestCase
         ]);
     }
 
+    private function fakeTwoCheckouts(): void
+    {
+        Http::fakeSequence('api.ganap.net/*')
+            ->push(['referenceNumber' => 'GANAP-REF-1', 'redirectUrl' => 'https://ganap.net/pay/GANAP-REF-1'])
+            ->push(['referenceNumber' => 'GANAP-REF-2', 'redirectUrl' => 'https://ganap.net/pay/GANAP-REF-2']);
+    }
+
+    private function postWebhook(string $body): TestResponse
+    {
+        return $this->call(
+            method: 'POST',
+            uri: sprintf('/public/webhooks/ganap/%d', $this->organizerId),
+            parameters: [],
+            cookies: [],
+            files: [],
+            server: [
+                'CONTENT_TYPE' => 'application/json',
+                'HTTP_ACCEPT' => 'application/json',
+                'HTTP_X_GANAP_EVENT' => 'transaction.paid',
+                'HTTP_X_GANAP_SIGNATURE' => hash_hmac('sha256', $body, self::WEBHOOK_SECRET),
+            ],
+            content: $body,
+        );
+    }
+
+    /**
+     * @return Collection<int, array{0: Request, 1: Response}>
+     */
+    private function recordedCheckouts(): Collection
+    {
+        return Http::recorded();
+    }
+
     public function test_it_opens_a_ganap_checkout_and_records_the_payment(): void
     {
         $this->configureGanapAccount();
@@ -175,6 +212,61 @@ class CreateGanapPaymentActionTest extends TestCase
 
         Http::assertSentCount(1);
         $this->assertSame(1, DB::table('ganap_payments')->where('order_id', $order['id'])->count());
+    }
+
+    public function test_a_retry_after_the_hold_opens_a_second_checkout_under_a_new_key(): void
+    {
+        $this->configureGanapAccount();
+        $this->fakeTwoCheckouts();
+
+        $order = $this->makeReservedOrder();
+
+        $this->pay($order)->assertStatus(200)->assertJsonPath('data.reference_number', 'GANAP-REF-1');
+
+        $this->travel(11)->minutes();
+
+        $this->pay($order)->assertStatus(200)->assertJsonPath('data.reference_number', 'GANAP-REF-2');
+
+        Http::assertSentCount(2);
+
+        $keys = $this->recordedCheckouts()
+            ->map(static fn (array $pair): mixed => $pair[0]->data()['idempotencyKey'] ?? null)
+            ->all();
+        $this->assertSame([$order['short_id'].'-1', $order['short_id'].'-2'], $keys);
+
+        $references = DB::table('ganap_payments')
+            ->where('order_id', $order['id'])
+            ->orderBy('id')
+            ->pluck('reference_number')
+            ->all();
+        $this->assertSame(['GANAP-REF-1', 'GANAP-REF-2'], $references);
+        $this->assertSame('PENDING', DB::table('ganap_payments')->where('reference_number', 'GANAP-REF-1')->value('status'));
+    }
+
+    public function test_a_webhook_for_the_first_reference_still_settles_the_order_after_a_retry(): void
+    {
+        Bus::fake();
+        $this->configureGanapAccount();
+        $this->fakeTwoCheckouts();
+
+        $order = $this->makeReservedOrder();
+
+        $this->pay($order)->assertStatus(200);
+        $this->travel(11)->minutes();
+        $this->pay($order)->assertStatus(200);
+
+        $body = json_encode([
+            'event' => 'transaction.paid',
+            'referenceNumber' => 'GANAP-REF-1',
+            'externalReference' => $order['short_id'],
+            'amount' => 250.00,
+        ]);
+
+        $this->postWebhook($body)->assertStatus(200);
+
+        $this->assertSame('COMPLETED', DB::table('orders')->where('id', $order['id'])->value('status'));
+        $this->assertSame('PAID', DB::table('ganap_payments')->where('reference_number', 'GANAP-REF-1')->value('status'));
+        $this->assertSame('PENDING', DB::table('ganap_payments')->where('reference_number', 'GANAP-REF-2')->value('status'));
     }
 
     public function test_the_test_placeholder_is_returned_as_a_payload_with_a_pay_link(): void

@@ -78,10 +78,7 @@ class GanapPaymentSettlementHandler
             }
 
             if ($order->getStatus() === OrderStatus::COMPLETED->name) {
-                $this->logger->info('Order already completed for Ganap payment', [
-                    'reference_number' => $referenceNumber,
-                    'order_id' => $order->getId(),
-                ]);
+                $this->logAlreadyCompletedPayment($order->getId(), $payment);
 
                 return null;
             }
@@ -132,6 +129,30 @@ class GanapPaymentSettlementHandler
                 orderId: $result['order']->getId(),
             ),
         );
+    }
+
+    private function logAlreadyCompletedPayment(int $orderId, GanapPaymentDomainObject $payment): void
+    {
+        $settled = $this->ganapPaymentsRepository->findFirstWhere([
+            GanapPaymentDomainObjectAbstract::ORDER_ID => $orderId,
+            GanapPaymentDomainObjectAbstract::STATUS => GanapPaymentStatus::PAID->value,
+        ]);
+
+        if ($settled === null || $settled->getReferenceNumber() === $payment->getReferenceNumber()) {
+            $this->logger->info('Order already completed for Ganap payment', [
+                'reference_number' => $payment->getReferenceNumber(),
+                'order_id' => $orderId,
+            ]);
+
+            return;
+        }
+
+        $this->logger->warning('Ganap was paid twice for an already completed order', [
+            'order_id' => $orderId,
+            'settled_reference_number' => $settled->getReferenceNumber(),
+            'reference_number' => $payment->getReferenceNumber(),
+            'amount' => $payment->getAmount(),
+        ]);
     }
 
     /**
