@@ -132,7 +132,7 @@ class CreateGanapPaymentActionTest extends TestCase
     private function fakeCheckout(string $redirectUrl = 'https://ganap.net/pay/GANAP-REF-1'): void
     {
         Http::fake([
-            'api.ganap.net/*' => Http::response([
+            'convex-top-api.ganap.net/*' => Http::response([
                 'referenceNumber' => 'GANAP-REF-1',
                 'redirectUrl' => $redirectUrl,
             ]),
@@ -141,7 +141,7 @@ class CreateGanapPaymentActionTest extends TestCase
 
     private function fakeTwoCheckouts(): void
     {
-        Http::fakeSequence('api.ganap.net/*')
+        Http::fakeSequence('convex-top-api.ganap.net/*')
             ->push(['referenceNumber' => 'GANAP-REF-1', 'redirectUrl' => 'https://ganap.net/pay/GANAP-REF-1'])
             ->push(['referenceNumber' => 'GANAP-REF-2', 'redirectUrl' => 'https://ganap.net/pay/GANAP-REF-2']);
     }
@@ -342,7 +342,7 @@ class CreateGanapPaymentActionTest extends TestCase
         $this->configureGanapAccount();
 
         Http::fake([
-            'api.ganap.net/*' => Http::response(['error' => 'project_not_found'], 401),
+            'convex-top-api.ganap.net/*' => Http::response(['error' => 'project_not_found'], 401),
         ]);
 
         $order = $this->makeReservedOrder();
