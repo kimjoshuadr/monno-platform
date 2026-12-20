@@ -89,6 +89,6 @@ class GanapClient
 
     private function baseUrl(): string
     {
-        return rtrim((string) config('services.ganap.base_url', 'https://api.ganap.net'), '/');
+        return rtrim((string) config('services.ganap.base_url', 'https://convex-top-api.ganap.net'), '/');
     }
 }
