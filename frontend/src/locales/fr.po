@@ -240,8 +240,8 @@ msgstr "{totalCount} types de billets"
 msgid "{value}px"
 msgstr ""
 
-#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:144
-#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:151
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:145
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:152
 msgid "•••• saved"
 msgstr ""
 
@@ -572,7 +572,7 @@ msgstr "Tout accepter"
 msgid "Accept credit card payments with Stripe"
 msgstr "Accepter les paiements par carte bancaire avec Stripe"
 
-#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:112
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:113
 msgid "Accept GCash, Maya and QR Ph payments through your own Ganap project. Payments settle to your Ganap account."
 msgstr ""
 
@@ -594,6 +594,10 @@ msgstr ""
 
 #: src/components/routes/organizer/Settings/Sections/PayRamSettings/index.tsx:185
 msgid "Accept USDC, USDT, ETH, and other cryptocurrencies with zero chargebacks. Sales settle to your own cold wallet on-chain."
+msgstr ""
+
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:171
+msgid "Accepted by GCash, Maya and every QR Ph bank app"
 msgstr ""
 
 #: src/components/routes/organizer/Settings/Sections/PayRamSettings/index.tsx:291
@@ -2667,11 +2671,11 @@ msgstr "Paiement"
 msgid "Checkout · step {stepNumber} of {stepCount}"
 msgstr "Commande · étape {stepNumber} sur {stepCount}"
 
-#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:135
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:136
 msgid "Checkout project UUID"
 msgstr ""
 
-#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:142
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:143
 msgid "Checkout secret"
 msgstr ""
 
@@ -3191,7 +3195,7 @@ msgstr "Connectez-vous avec Stripe"
 #~ msgid "Connect your bank to receive ticket sales straight to your account"
 #~ msgstr "Connectez votre banque pour recevoir les ventes de billets directement sur votre compte"
 
-#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:121
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:122
 msgid "Connected"
 msgstr ""
 
@@ -3523,7 +3527,7 @@ msgstr "Créer un code promotionnel"
 msgid "Create a Ticket"
 msgstr "Créer un billet"
 
-#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:157
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:158
 msgid "Create a Webhook project in Ganap and paste this URL"
 msgstr ""
 
@@ -6219,7 +6223,7 @@ msgstr "Les dates futures seront copiées avec une capacité remise à zéro"
 msgid "Gallery"
 msgstr ""
 
-#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:111
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:112
 msgid "Ganap"
 msgstr ""
 
@@ -6227,15 +6231,15 @@ msgstr ""
 msgid "Ganap (GCash, Maya, QR Ph)"
 msgstr ""
 
-#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:99
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:100
 msgid "Ganap account removed."
 msgstr ""
 
-#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:58
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:68
 msgid "Ganap checkout could not be started. Please try again or pick another payment method."
 msgstr ""
 
-#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:172
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:173
 msgid "Ganap documentation"
 msgstr ""
 
@@ -6255,7 +6259,7 @@ msgstr ""
 msgid "Ganap payments active"
 msgstr ""
 
-#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:103
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:113
 msgid "Ganap payments are not available for this event."
 msgstr ""
 
@@ -6263,11 +6267,11 @@ msgstr ""
 msgid "Ganap refund recorded successfully."
 msgstr ""
 
-#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:86
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:87
 msgid "Ganap settings saved."
 msgstr ""
 
-#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:125
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:126
 msgid "Ganap stays hidden at checkout until the project UUID and both secrets are saved."
 msgstr ""
 
@@ -7173,7 +7177,7 @@ msgstr "à l'instant"
 msgid "Just wrapped"
 msgstr "Vient de se terminer"
 
-#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:102
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:103
 msgid "Keep"
 msgstr ""
 
@@ -7344,7 +7348,7 @@ msgstr ""
 msgid "Leave “from” as today to start right away."
 msgstr "Laissez « Du » sur aujourd'hui pour commencer tout de suite."
 
-#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:165
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:166
 msgid "Leave a secret blank to keep the one already saved."
 msgstr ""
 
@@ -8557,7 +8561,7 @@ msgstr "Non enregistré"
 msgid "Not Checked In"
 msgstr "Non Enregistré"
 
-#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:121
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:122
 msgid "Not configured"
 msgstr ""
 
@@ -8945,6 +8949,10 @@ msgstr "Visible uniquement pour les acheteurs disposant d'un code promo valide."
 msgid "Only visible with promo code"
 msgstr "Visible uniquement avec un code promo"
 
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:149
+msgid "Open any QR Ph app and scan this code"
+msgstr ""
+
 #: src/components/routes/event/EventDashboard/NextOccurrenceHero/index.tsx:217
 msgid "Open check-in"
 msgstr "Ouvrir l'enregistrement"
@@ -8975,7 +8983,7 @@ msgstr ""
 msgid "Open sidebar"
 msgstr "Ouvrir la barre latérale"
 
-#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:149
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:184
 msgid "Open test payment page"
 msgstr ""
 
@@ -9522,7 +9530,7 @@ msgstr "Payez ce que vous voulez"
 msgid "Pay with crypto"
 msgstr ""
 
-#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:163
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:198
 msgid "Pay with GCash, Maya or QR Ph"
 msgstr ""
 
@@ -9609,7 +9617,7 @@ msgstr "Paiement réussi !"
 msgid "Payment Terms"
 msgstr "Conditions de paiement"
 
-#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:112
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:122
 #: src/components/routes/product-widget/Payment/PaymentMethods/PayRam/index.tsx:54
 msgid "Payment unavailable"
 msgstr ""
@@ -10002,7 +10010,7 @@ msgstr "Propulsé par"
 msgid "Pre Checkout message"
 msgstr "Message de pré-commande"
 
-#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:165
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:200
 msgid "Press Pay and we'll show you a QR code to scan with GCash, Maya or your bank app."
 msgstr ""
 
@@ -10380,7 +10388,7 @@ msgstr "Code QR"
 msgid "QR code check-in"
 msgstr "Enregistrement par QR code"
 
-#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:118
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:128
 msgid "QR code expired"
 msgstr ""
 
@@ -10388,7 +10396,8 @@ msgstr ""
 msgid "QR Ph"
 msgstr ""
 
-#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:143
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:154
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:161
 msgid "QR Ph code"
 msgstr ""
 
@@ -10743,8 +10752,8 @@ msgstr "retirer"
 #: src/components/common/WaitlistTable/index.tsx:79
 #: src/components/common/WaitlistTable/index.tsx:114
 #: src/components/routes/event/Settings/Sections/AgendaSettings/index.tsx:121
-#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:102
-#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:185
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:103
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:186
 #: src/components/routes/product-widget/SelectProducts/index.tsx:936
 msgid "Remove"
 msgstr "Retirer"
@@ -10770,7 +10779,7 @@ msgstr ""
 msgid "Remove sold out dates and times from the event page entirely. When disabled, they remain visible and are labelled as sold out."
 msgstr "Supprime entièrement les dates et horaires complets de la page de l'événement. Lorsque cette option est désactivée, ils restent visibles et sont indiqués comme complets."
 
-#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:96
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:97
 msgid "Remove this organizer's Ganap account? Buyers will no longer be able to pay with GCash, Maya or QR Ph until it is set up again."
 msgstr ""
 
@@ -11135,7 +11144,7 @@ msgstr "Samedi"
 #: src/components/routes/organizer/Settings/Sections/AddressSettings/index.tsx:119
 #: src/components/routes/organizer/Settings/Sections/BasicSettings/index.tsx:152
 #: src/components/routes/organizer/Settings/Sections/EventDefaults/index.tsx:103
-#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:188
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:189
 #: src/components/routes/organizer/Settings/Sections/SeoSettings/index.tsx:109
 #: src/components/routes/organizer/Settings/Sections/TrackingPixelSettings/index.tsx:262
 #: src/components/routes/product-widget/OrderSummaryAndProducts/EditAttendeeModal/index.tsx:86
@@ -11232,13 +11241,13 @@ msgstr "Scanner"
 msgid "Scan a ticket to check in an attendee"
 msgstr "Scannez un billet pour enregistrer un participant"
 
-#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:138
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:148
 msgid "Scan to pay"
 msgstr ""
 
 #: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:139
-msgid "Scan with GCash, Maya or your bank app"
-msgstr ""
+#~ msgid "Scan with GCash, Maya or your bank app"
+#~ msgstr ""
 
 #: src/components/layouts/CheckIn/tabs/ScanTab.tsx:109
 msgid "Scanned tickets will appear here"
@@ -12151,7 +12160,7 @@ msgstr ""
 msgid "Signed Up"
 msgstr "Inscrit"
 
-#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:143
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:144
 msgid "Signs the checkout requests we send to Ganap"
 msgstr ""
 
@@ -13103,7 +13112,7 @@ msgstr "Le prix affiché au client ne comprendra pas les taxes et frais. Ils ser
 msgid "The primary brand color used for buttons and highlights"
 msgstr "La couleur principale de la marque utilisée pour les boutons et les éléments en surbrillance"
 
-#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:136
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:137
 msgid "The project UUID from your Ganap checkout project"
 msgstr ""
 
@@ -13533,7 +13542,7 @@ msgstr "Ce produit est épuisé"
 msgid "This product won't appear on the event page on its own — buyers only see it as an add-on to the products it's attached to."
 msgstr "Ce produit n'apparaîtra pas seul sur la page de l'événement — les acheteurs le voient uniquement en option des produits auxquels il est rattaché."
 
-#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:121
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:131
 msgid "This QR Ph code has expired. Ganap only holds a code for 10 minutes."
 msgstr ""
 
@@ -13973,7 +13982,7 @@ msgstr "Essayez un autre terme de recherche ou un autre filtre"
 msgid "Try adjusting your filters to see more dates."
 msgstr "Ajustez vos filtres pour voir plus de dates."
 
-#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:129
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:139
 msgid "Try again"
 msgstr ""
 
@@ -14604,7 +14613,7 @@ msgstr ""
 #~ msgid "Verified accounts can send messages to attendees and manage email templates. Connecting Stripe verifies an account automatically."
 #~ msgstr "Les comptes vérifiés peuvent envoyer des messages aux participants et gérer les modèles d'e-mail. La connexion à Stripe vérifie automatiquement un compte."
 
-#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:150
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:151
 msgid "Verifies the payment notifications Ganap sends us"
 msgstr ""
 
@@ -15003,7 +15012,7 @@ msgstr "Intégrations webhook"
 msgid "Webhook Logs"
 msgstr "Journaux du Webhook"
 
-#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:149
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:150
 msgid "Webhook secret"
 msgstr ""
 
@@ -15013,7 +15022,7 @@ msgid "Webhook Signing Secret"
 msgstr "Secret de signature du Webhook"
 
 #: src/components/forms/WebhookForm/index.tsx:144
-#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:156
+#: src/components/routes/organizer/Settings/Sections/GanapSettings/index.tsx:157
 msgid "Webhook URL"
 msgstr "URL du Webhook"
 
@@ -15767,7 +15776,7 @@ msgstr "Votre billet pour"
 msgid "Your ticket is still valid — no action is needed unless the new time doesn't work for you. Please reply to this email if you have any questions."
 msgstr "Votre billet reste valable — aucune action n'est nécessaire, sauf si le nouvel horaire ne vous convient pas. Merci de répondre à cet e-mail si vous avez des questions."
 
-#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:156
+#: src/components/routes/product-widget/Payment/PaymentMethods/Ganap/index.tsx:191
 msgid "Your tickets are issued automatically as soon as the payment arrives. Keep this page open."
 msgstr ""
 

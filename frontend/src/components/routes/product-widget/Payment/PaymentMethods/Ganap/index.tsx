@@ -14,6 +14,16 @@ import {
     isGanapQrKind,
 } from "../../../../../../utilites/ganap.ts";
 import {GanapPaymentSession} from "../../../../../../types.ts";
+import classes from "./Ganap.module.scss";
+
+// The marks buyers recognise; any QR Ph app works, these are the common ones.
+const QR_PH_APPS = [
+    {name: 'GCash', file: 'gcash.svg'},
+    {name: 'Maya', file: 'maya.svg'},
+    {name: 'BPI', file: 'bpi.svg'},
+    {name: 'BDO', file: 'bdo.svg'},
+    {name: 'UnionBank', file: 'unionbank.svg'},
+];
 
 type ApiErrorResponse = {
     response?: {data?: {message?: string}};
@@ -136,12 +146,37 @@ export const GanapPaymentMethod = ({enabled, setSubmitHandler}: GanapPaymentMeth
                     <Stack gap="md" align="center">
                         <div style={{textAlign: 'center'}}>
                             <Text fw={600} mb={4}>{t`Scan to pay`}</Text>
-                            <Text size="sm" c="dimmed">{t`Scan with GCash, Maya or your bank app`}</Text>
+                            <Text size="sm" c="dimmed">{t`Open any QR Ph app and scan this code`}</Text>
                         </div>
 
-                        {payment.redirect_kind === 'qr_image'
-                            ? <img src={payment.redirect_value} alt={t`QR Ph code`} width={220} height={220}/>
-                            : <QRCode value={payment.redirect_value} size={220}/>}
+                        <div className={classes.qrFrame}>
+                            {payment.redirect_kind === 'qr_image'
+                                ? <img src={payment.redirect_value} alt={t`QR Ph code`} width={220} height={220}/>
+                                : (
+                                    <>
+                                        <QRCode
+                                            value={payment.redirect_value}
+                                            size={220}
+                                            level="H"
+                                            title={t`QR Ph code`}
+                                        />
+                                        <span className={classes.qrMark}>
+                                            <img src="/images/payments/qrph.svg" alt="QR Ph"/>
+                                        </span>
+                                    </>
+                                )}
+                        </div>
+
+                        <Stack gap={6} align="center">
+                            <Text size="xs" c="dimmed">{t`Accepted by GCash, Maya and every QR Ph bank app`}</Text>
+                            <div className={classes.apps}>
+                                {QR_PH_APPS.map((app) => (
+                                    <span className={classes.app} key={app.file}>
+                                        <img src={`/images/payments/${app.file}`} alt={app.name}/>
+                                    </span>
+                                ))}
+                            </div>
+                        </Stack>
 
                         {payment.pay_url && (
                             <a href={payment.pay_url} target="_blank" rel="noopener noreferrer">
