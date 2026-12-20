@@ -120,7 +120,7 @@ return [
     | configured here.
     */
     'ganap' => [
-        'base_url' => env('GANAP_BASE_URL', 'https://api.ganap.net'),
+        'base_url' => env('GANAP_BASE_URL', 'https://convex-top-api.ganap.net'),
         'timeout' => (int) env('GANAP_TIMEOUT', 20),
     ],
     'open_exchange_rates' => [

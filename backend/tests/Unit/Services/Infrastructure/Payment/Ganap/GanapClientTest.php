@@ -23,7 +23,7 @@ class GanapClientTest extends TestCase
         parent::setUp();
 
         config([
-            'services.ganap.base_url' => 'https://api.ganap.net',
+            'services.ganap.base_url' => 'https://convex-top-api.ganap.net',
             'services.ganap.timeout' => 20,
         ]);
 
@@ -57,7 +57,7 @@ class GanapClientTest extends TestCase
     public function test_the_signature_is_the_hmac_of_the_exact_body_bytes_sent(): void
     {
         Http::fake([
-            'api.ganap.net/*' => Http::response([
+            'convex-top-api.ganap.net/*' => Http::response([
                 'referenceNumber' => 'GANAP-REF-1',
                 'redirectUrl' => 'https://ganap.net/pay/GANAP-REF-1',
             ]),
@@ -85,7 +85,7 @@ class GanapClientTest extends TestCase
             'The signature must be computed over the bytes actually transmitted.',
         );
         $this->assertSame('application/json', $request->header('Content-Type')[0]);
-        $this->assertSame('https://api.ganap.net/v1/checkout', $request->url());
+        $this->assertSame('https://convex-top-api.ganap.net/v1/checkout', $request->url());
         $this->assertSame('GANAP-REF-1', $checkout->referenceNumber);
         $this->assertSame(GanapRedirectKind::URL, $checkout->redirect->kind);
     }
@@ -93,7 +93,7 @@ class GanapClientTest extends TestCase
     public function test_the_body_carries_the_pesos_amount_and_the_identifiers_ganap_needs(): void
     {
         Http::fake([
-            'api.ganap.net/*' => Http::response([
+            'convex-top-api.ganap.net/*' => Http::response([
                 'referenceNumber' => 'GANAP-REF-2',
                 'redirectUrl' => 'https://ganap.net/pay/GANAP-REF-2',
             ]),
@@ -119,7 +119,7 @@ class GanapClientTest extends TestCase
     public function test_a_rejected_checkout_throws_with_the_ganap_error_code(): void
     {
         Http::fake([
-            'api.ganap.net/*' => Http::response(['error' => 'amount_below_minimum'], 422),
+            'convex-top-api.ganap.net/*' => Http::response(['error' => 'amount_below_minimum'], 422),
         ]);
 
         try {
@@ -134,7 +134,7 @@ class GanapClientTest extends TestCase
     public function test_a_response_without_a_reference_or_redirect_is_an_error(): void
     {
         Http::fake([
-            'api.ganap.net/*' => Http::response(['referenceNumber' => 'GANAP-REF-3']),
+            'convex-top-api.ganap.net/*' => Http::response(['referenceNumber' => 'GANAP-REF-3']),
         ]);
 
         $this->expectException(GanapApiException::class);
