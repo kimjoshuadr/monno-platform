@@ -1,0 +1,55 @@
+// QR codes need a light ground and a quiet zone to scan, whatever the theme.
+.qrFrame {
+  position: relative;
+  padding: 14px;
+  border-radius: 16px;
+  background: #fff;
+  border: 1px solid var(--mantine-color-gray-3);
+  line-height: 0;
+}
+
+// Error correction H tolerates ~30% loss; the mark covers about 5%.
+.qrMark {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 52px;
+  height: 52px;
+  transform: translate(-50%, -50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 0 0 4px #fff;
+
+  img {
+    width: 46px;
+    height: auto;
+  }
+}
+
+.apps {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+// Marks keep their brand colours on a white tile in either theme.
+.app {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 32px;
+  padding: 0 10px;
+  border-radius: 8px;
+  background: #fff;
+  border: 1px solid var(--mantine-color-gray-3);
+
+  img {
+    height: 16px;
+    width: auto;
+    max-width: 72px;
+  }
+}
