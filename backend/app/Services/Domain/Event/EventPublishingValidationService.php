@@ -6,6 +6,7 @@ namespace HiEvents\Services\Domain\Event;
 
 use HiEvents\DomainObjects\Enums\PaymentProviders;
 use HiEvents\Exceptions\CannotPublishEventWithoutPaymentMethodException;
+use HiEvents\Services\Domain\Payment\Ganap\GanapCredentialResolver;
 use HiEvents\Services\Domain\Payment\PayRam\PayRamGatewayStatusService;
 use Illuminate\Support\Facades\DB;
 
@@ -13,7 +14,7 @@ class EventPublishingValidationService
 {
     /**
      * An event with paid tickets (price > 0) MUST have at least one active payment
-     * provider (PAYRAM, STRIPE, or OFFLINE) properly configured before it can be published.
+     * provider (PAYRAM, GANAP, STRIPE, or OFFLINE) properly configured before it can be published.
      * Events with only free tickets can be published freely.
      *
      * @throws CannotPublishEventWithoutPaymentMethodException
@@ -77,6 +78,11 @@ class EventPublishingValidationService
                     return;
                 }
             }
+        }
+
+        $hasGanap = in_array(PaymentProviders::GANAP->value, $providers, true);
+        if ($hasGanap && $organizerId !== null && app(GanapCredentialResolver::class)->isConfigured($organizerId)) {
+            return;
         }
 
         $hasStripe = in_array(PaymentProviders::STRIPE->value, $providers, true);

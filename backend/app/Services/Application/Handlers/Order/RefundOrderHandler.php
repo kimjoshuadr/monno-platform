@@ -8,6 +8,7 @@ use HiEvents\DomainObjects\OrderDomainObject;
 use HiEvents\Exceptions\RefundNotPossibleException;
 use HiEvents\Repository\Interfaces\OrderRepositoryInterface;
 use HiEvents\Services\Application\Handlers\Order\DTO\RefundOrderDTO;
+use HiEvents\Services\Application\Handlers\Order\Payment\Ganap\RefundGanapOrderHandler;
 use HiEvents\Services\Application\Handlers\Order\Payment\Offline\RefundOfflineOrderHandler;
 use HiEvents\Services\Application\Handlers\Order\Payment\PayRam\RefundPayRamOrderHandler;
 use HiEvents\Services\Application\Handlers\Order\Payment\Stripe\RefundOrderHandler as RefundStripeOrderHandler;
@@ -21,6 +22,7 @@ class RefundOrderHandler
         private readonly RefundStripeOrderHandler $refundStripeOrderHandler,
         private readonly RefundOfflineOrderHandler $refundOfflineOrderHandler,
         private readonly RefundPayRamOrderHandler $refundPayRamOrderHandler,
+        private readonly RefundGanapOrderHandler $refundGanapOrderHandler,
     ) {}
 
     /**
@@ -47,6 +49,10 @@ class RefundOrderHandler
 
         if ($order->getPaymentProvider() === PaymentProviders::PAYRAM->name || $order->getPaymentProvider() === PaymentProviders::PAYRAM->value) {
             return $this->refundPayRamOrderHandler->handle($refundOrderDTO);
+        }
+
+        if ($order->getPaymentProvider() === PaymentProviders::GANAP->name || $order->getPaymentProvider() === PaymentProviders::GANAP->value) {
+            return $this->refundGanapOrderHandler->handle($refundOrderDTO);
         }
 
         return $this->refundStripeOrderHandler->handle($refundOrderDTO);

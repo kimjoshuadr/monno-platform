@@ -9,12 +9,13 @@ import { PlatformFeesSettings } from "./Sections/PlatformFeesSettings";
 import { DangerZoneSettings } from "./Sections/DangerZoneSettings";
 import { TrackingPixelSettings } from "./Sections/TrackingPixelSettings";
 import { PayRamSettings } from "./Sections/PayRamSettings";
+import { GanapSettings } from "./Sections/GanapSettings";
 import ImageAssetSettings from "./Sections/ImageAssetSettings";
 import { PageBody } from "../../../common/PageBody";
 import { PageTitle } from "../../../common/PageTitle";
 import { t } from "@lingui/macro";
 import { Box, Group, NavLink as MantineNavLink, Stack } from "@mantine/core";
-import { IconAlertTriangle, IconBrandGoogleAnalytics, IconBrandStripe, IconInfoCircle, IconMapPin, IconShare, IconMail, IconCalendarEvent, IconPercentage, IconChartBar, IconPhoto, IconCurrencyBitcoin } from "@tabler/icons-react";
+import { IconAlertTriangle, IconBrandGoogleAnalytics, IconBrandStripe, IconInfoCircle, IconMapPin, IconShare, IconMail, IconCalendarEvent, IconPercentage, IconChartBar, IconPhoto, IconCurrencyBitcoin, IconQrcode } from "@tabler/icons-react";
 import { useMediaQuery } from "@mantine/hooks";
 import { useEffect, useMemo, useState } from "react";
 import { Card } from "../../../common/Card";
@@ -82,6 +83,12 @@ const Settings = () => {
                 label: t`Crypto Payments`,
                 icon: IconCurrencyBitcoin,
                 component: () => <PayRamSettings organizerId={organizerId!}/>,
+            },
+            {
+                id: 'ganap-payments',
+                label: t`Ganap Payments`,
+                icon: IconQrcode,
+                component: () => <GanapSettings organizerId={organizerId!}/>,
             },
             {
                 id: 'danger-zone',

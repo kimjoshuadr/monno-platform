@@ -36,6 +36,7 @@ interface SeedOptions {
   productType?: ProductPriceType;
   eventType?: EventType;
   category?: string;
+  currency?: string;
   title?: string;
   productTitle?: string;
   productDescription?: string;
@@ -91,7 +92,7 @@ export async function createLiveEventWithProduct(api: ApiClient, opts: SeedOptio
     organizer_id: organizerId,
     start_date: opts.startDate ?? futureStartDate(),
     category,
-    currency: 'USD',
+    currency: opts.currency ?? 'USD',
     timezone: 'UTC',
   });
 
@@ -189,7 +190,8 @@ export const createLiveEventWithPaidTicket = (
   api: ApiClient,
   organizerId: number,
   price = 25,
-): Promise<SeededEvent> => createLiveEventWithProduct(api, { organizerId, price });
+  currency = 'USD',
+): Promise<SeededEvent> => createLiveEventWithProduct(api, { organizerId, price, currency });
 
 export interface SeededOrder {
   orderShortId: string;
